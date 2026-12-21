@@ -8,16 +8,16 @@
 | Length | about 18-19 s, 9:16, 1080x1920 |
 | Template | Country comparison, "X FROM:" (on Lugan3d this template got 29-32M views, three times) |
 | Characters | ARGENTINE FAN, MASCOT, NEIGHBOURS |
-| Reference images to attach | mascot_ref.png |
+| Reference images | Optional: your mascot image (mascot_ref.png). Everyone else is created by Muse from the description in the prompt. |
 | Why people will comment | Bangladeshi viewers feel proud and add their own stories; Argentine viewers react to the love; Brazil supporters ask for their own episode (that is Video 05). |
 
 
 ## How to make this video
 
-1. Make sure you have the reference images from `00_START_HERE.md` (Step 0).
-2. **Try Option A first:** paste the MASTER PROMPT into Muse AI, attach the reference images, and generate the whole video. Make 2-3 versions.
-3. Watch the best version with the checklist in `00_START_HERE.md`. If one shot is weak (face changed, broken hands, random text), regenerate **only that shot** with its clip prompt from Option B and swap it in CapCut.
-4. If Muse cannot make the whole video in one go, or the characters keep changing, make all the clips with Option B. Best results: first make the START FRAME as an image, then animate it with the MOTION text (image-to-video).
+1. **No reference images are needed:** every character is described inside the prompt, and Muse creates them from the text. Optional: attach your mascot image (mascot_ref.png) so the MASCOT matches your earlier videos.
+2. **Try Option A first:** paste the MASTER PROMPT into Muse AI and generate the whole video. Make 2-3 versions.
+3. Watch the best version with the checklist in `00_START_HERE.md`. If one shot is weak (face changed, broken hands, random text), regenerate **only that shot** with its clip prompt from Option B. Attach screenshots of the characters from your Option A video, so they look the same, and swap the shot in CapCut.
+4. If Muse cannot make the whole video in one go, make all the clips with Option B: make Clip 1 first, then attach screenshots of its characters to the next clips. Best results: first make the START FRAME as an image, then animate it with the MOTION text (image-to-video).
 5. Edit in CapCut with the tables below (text, sound, music), then post with the captions at the end.
 
 
@@ -25,7 +25,7 @@
 
 ## Option A: MASTER PROMPT (try this first)
 
-Attach: mascot_ref.png
+Attach (optional): your mascot image (mascot_ref.png). Every other character is created from the description.
 
 ```
 Create a 20-second vertical 9:16 (1080x1920) full-screen comedy short for YouTube Shorts and Facebook Reels. No dialogue.
@@ -34,12 +34,12 @@ WHAT HAPPENS (the joke)
 Same team, two countries. First, a fan in Argentina celebrates a goal in a cafe in the normal, passionate way. Then we see a fan of the same team on the other side of the world, in Bangladesh (the MASCOT): his whole house is painted in sky-blue-and-white stripes, a giant striped banner hangs from the roof, and when the goal comes his whole neighbourhood explodes in celebration. In the final shot the Argentine fan sees this on his phone, is moved to tears and salutes. The joke: the fan far away is even crazier than the local one.
 
 STYLE
-Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy timing: quick setup, clear punchline. Start mid-action in the very first frame (no slow intro). A camera move or a cut every 2-3 seconds, no static frames, no intro card, no logo. Every shot shows ONE clear action, so the joke works with the sound off.
+Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy timing: quick setup, clear punchline. Start mid-action in the very first frame (no slow intro). A camera move or a cut every 2-3 seconds, no static frames, no intro card, no logo. Every shot shows ONE clear action, so the joke works with the sound off. Characters look clearly different from each other on purpose (different faces, body shapes, ages, skin tones and colours); the MASCOT is the only round-headed mascot character.
 
-CHARACTERS (keep them identical in every shot; use the attached reference images)
-- ARGENTINE FAN: an ordinary fictional adult man in the same cartoon style, round white head, large black eyes, thick dark moustache, plain sky-blue-and-white vertically striped shirt with no logo and no number.
-- MASCOT: a cute cartoon character with a big, perfectly round white head, no hair, large glossy black eyes, a small simple mouth and no nose; teal hoodie, orange baseball cap worn facing forward, sky-blue-and-white striped knitted scarf (he supports Argentina); small body, short arms, white hands, dark grey sneakers.
-- NEIGHBOURS: background characters in the same round-white-head cartoon style, mixed ages, everyday Bangladeshi clothes (lungi and shirt, salwar kameez, sarees, t-shirts).
+CHARACTERS (create each one exactly as described and keep them identical in every shot; if a reference image is attached, match it)
+- ARGENTINE FAN (a one-off character): a tall, thin, middle-aged man in Pixar-like 3D style; light olive skin, slicked-back grey hair, a huge curled black moustache, bushy eyebrows, plain sky-blue-and-white vertically striped shirt (no logo, no number). Very dramatic and emotional. An ordinary fictional man, not a real person.
+- MASCOT (the channel's mascot): a small, cute cartoon character with a big, perfectly round white head, no hair, large glossy black eyes, a small simple mouth and no nose; teal hoodie, orange baseball cap worn facing forward, sky-blue-and-white striped knitted scarf (he supports Argentina); small body, short arms, white hands, dark grey sneakers. Very expressive.
+- NEIGHBOURS (background crowd): a lively mix of Bangladeshi people in Pixar-like 3D style, every one different: a tiny grandmother in a white saree, a big-bellied uncle in a checked lungi and vest, a skinny teenager with spiky hair, aunties in colourful salwar kameez, little kids; warm brown skin tones.
 
 RULES
 - TV and phone screens always face away from the camera: we only see their coloured glow on the faces. Never show football footage.
@@ -77,13 +77,13 @@ If Muse has a separate *negative prompt* box, move the AVOID line there.
 
 ### Clip 1 (0-5 s): Argentina: the normal fan
 
-Attach: nothing (new one-off character)
+Attach (optional, keeps the characters the same): a screenshot of ARGENTINE FAN from your Option A video (or their reference image, if you made one)
 
 ```
-Vertical 9:16, 1080x1920, 5 seconds. Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy short, no dialogue.
+Vertical 9:16, 1080x1920, 5 seconds. Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy short, no dialogue. Characters look clearly different from each other on purpose (different faces, body shapes, ages, skin tones and colours); the MASCOT is the only round-headed mascot character.
 
-Characters (match the attached reference images exactly):
-- ARGENTINE FAN: an ordinary fictional adult man in the same cartoon style, round white head, large black eyes, thick dark moustache, plain sky-blue-and-white vertically striped shirt with no logo and no number.
+Characters (create each one exactly as described; if a reference image or screenshot is attached, match it):
+- ARGENTINE FAN (a one-off character): a tall, thin, middle-aged man in Pixar-like 3D style; light olive skin, slicked-back grey hair, a huge curled black moustache, bushy eyebrows, plain sky-blue-and-white vertically striped shirt (no logo, no number). Very dramatic and emotional. An ordinary fictional man, not a real person.
 
 START FRAME: A cosy small cafe on a Buenos Aires-style street at night: old European-style buildings with iron balconies visible through the window, warm yellow lamps, other guests in the background. The ARGENTINE FAN sits at a small round table with a coffee cup, leaning toward a TV mounted high on the wall; the TV faces away from the camera and only its blue glow lights his face.
 
@@ -99,13 +99,13 @@ AVOID: no text, letters, numbers or subtitles; no logos, crests, badges or flag 
 
 ### Clip 2 (5-10 s): Bangladesh: the house
 
-Attach: mascot_ref.png
+Attach (optional, keeps the characters the same): your mascot image (mascot_ref.png)
 
 ```
-Vertical 9:16, 1080x1920, 5 seconds. Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy short, no dialogue.
+Vertical 9:16, 1080x1920, 5 seconds. Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy short, no dialogue. Characters look clearly different from each other on purpose (different faces, body shapes, ages, skin tones and colours); the MASCOT is the only round-headed mascot character.
 
-Characters (match the attached reference images exactly):
-- MASCOT: a cute cartoon character with a big, perfectly round white head, no hair, large glossy black eyes, a small simple mouth and no nose; teal hoodie, orange baseball cap worn facing forward, sky-blue-and-white striped knitted scarf (he supports Argentina); small body, short arms, white hands, dark grey sneakers.
+Characters (create each one exactly as described; if a reference image or screenshot is attached, match it):
+- MASCOT (the channel's mascot): a small, cute cartoon character with a big, perfectly round white head, no hair, large glossy black eyes, a small simple mouth and no nose; teal hoodie, orange baseball cap worn facing forward, sky-blue-and-white striped knitted scarf (he supports Argentina); small body, short arms, white hands, dark grey sneakers. Very expressive.
 
 START FRAME: Aerial view at golden hour over a Bangladeshi neighbourhood: narrow lanes, small concrete houses with flat roofs and water tanks, tangled black overhead electric wires, coconut palms. One house stands out: it is painted entirely in sky-blue and white stripes (walls, gate and water tank), with a giant sky-blue-and-white striped banner hanging from the roof down to the ground.
 
@@ -121,14 +121,14 @@ AVOID: no text, letters, numbers or subtitles; no logos, crests, badges or flag 
 
 ### Clip 3 (10-15 s): Bangladesh: the goal
 
-Attach: mascot_ref.png
+Attach (optional, keeps the characters the same): your mascot image (mascot_ref.png)
 
 ```
-Vertical 9:16, 1080x1920, 5 seconds. Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy short, no dialogue.
+Vertical 9:16, 1080x1920, 5 seconds. Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy short, no dialogue. Characters look clearly different from each other on purpose (different faces, body shapes, ages, skin tones and colours); the MASCOT is the only round-headed mascot character.
 
-Characters (match the attached reference images exactly):
-- MASCOT: a cute cartoon character with a big, perfectly round white head, no hair, large glossy black eyes, a small simple mouth and no nose; teal hoodie, orange baseball cap worn facing forward, sky-blue-and-white striped knitted scarf (he supports Argentina); small body, short arms, white hands, dark grey sneakers.
-- NEIGHBOURS: background characters in the same round-white-head cartoon style, mixed ages, everyday Bangladeshi clothes (lungi and shirt, salwar kameez, sarees, t-shirts).
+Characters (create each one exactly as described; if a reference image or screenshot is attached, match it):
+- MASCOT (the channel's mascot): a small, cute cartoon character with a big, perfectly round white head, no hair, large glossy black eyes, a small simple mouth and no nose; teal hoodie, orange baseball cap worn facing forward, sky-blue-and-white striped knitted scarf (he supports Argentina); small body, short arms, white hands, dark grey sneakers. Very expressive.
+- NEIGHBOURS (background crowd): a lively mix of Bangladeshi people in Pixar-like 3D style, every one different: a tiny grandmother in a white saree, a big-bellied uncle in a checked lungi and vest, a skinny teenager with spiky hair, aunties in colourful salwar kameez, little kids; warm brown skin tones.
 
 START FRAME: Inside the striped house at night: a small living room with a ceiling fan, packed with family and NEIGHBOURS in sky-blue-and-white striped scarves on the sofa, plastic chairs and the floor, all leaning toward a TV that faces away from the camera; its glow lights their faces. The MASCOT stands in front holding his scarf above his head with both hands, frozen with hope. A grandmother in a saree holds a small hand fan.
 
@@ -144,13 +144,13 @@ AVOID: no text, letters, numbers or subtitles; no logos, crests, badges or flag 
 
 ### Clip 4 (15-20 s): Argentina: the reaction (punchline)
 
-Attach: a screenshot of the ARGENTINE FAN from your best Clip 1 (so he looks the same)
+Attach (optional, keeps the characters the same): a screenshot of ARGENTINE FAN from your Option A video (or their reference image, if you made one)
 
 ```
-Vertical 9:16, 1080x1920, 5 seconds. Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy short, no dialogue.
+Vertical 9:16, 1080x1920, 5 seconds. Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy short, no dialogue. Characters look clearly different from each other on purpose (different faces, body shapes, ages, skin tones and colours); the MASCOT is the only round-headed mascot character.
 
-Characters (match the attached reference images exactly):
-- ARGENTINE FAN: an ordinary fictional adult man in the same cartoon style, round white head, large black eyes, thick dark moustache, plain sky-blue-and-white vertically striped shirt with no logo and no number.
+Characters (create each one exactly as described; if a reference image or screenshot is attached, match it):
+- ARGENTINE FAN (a one-off character): a tall, thin, middle-aged man in Pixar-like 3D style; light olive skin, slicked-back grey hair, a huge curled black moustache, bushy eyebrows, plain sky-blue-and-white vertically striped shirt (no logo, no number). Very dramatic and emotional. An ordinary fictional man, not a real person.
 
 START FRAME: Back in the same Argentine cafe at night. The ARGENTINE FAN stands by his table holding a smartphone; the screen faces him, we only see its glow on his face.
 

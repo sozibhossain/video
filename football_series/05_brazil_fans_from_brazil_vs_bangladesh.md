@@ -8,16 +8,16 @@
 | Length | about 20-22 s, 9:16, 1080x1920 |
 | Template | Country comparison, "X FROM:" (the sequel to Video 01) |
 | Characters | BRAZILIAN FAN, BUDDY, NEIGHBOURS, MASCOT |
-| Reference images to attach | buddy_ref.png, mascot_ref.png |
+| Reference images | Optional: your mascot image (mascot_ref.png). Everyone else is created by Muse from the description in the prompt. |
 | Why people will comment | Brazil supporters in Bangladesh get their own episode; Brazilian viewers react; the MASCOT cameo keeps the rivalry going. |
 
 
 ## How to make this video
 
-1. Make sure you have the reference images from `00_START_HERE.md` (Step 0).
-2. **Try Option A first:** paste the MASTER PROMPT into Muse AI, attach the reference images, and generate the whole video. Make 2-3 versions.
-3. Watch the best version with the checklist in `00_START_HERE.md`. If one shot is weak (face changed, broken hands, random text), regenerate **only that shot** with its clip prompt from Option B and swap it in CapCut.
-4. If Muse cannot make the whole video in one go, or the characters keep changing, make all the clips with Option B. Best results: first make the START FRAME as an image, then animate it with the MOTION text (image-to-video).
+1. **No reference images are needed:** every character is described inside the prompt, and Muse creates them from the text. Optional: attach your mascot image (mascot_ref.png) so the MASCOT matches your earlier videos.
+2. **Try Option A first:** paste the MASTER PROMPT into Muse AI and generate the whole video. Make 2-3 versions.
+3. Watch the best version with the checklist in `00_START_HERE.md`. If one shot is weak (face changed, broken hands, random text), regenerate **only that shot** with its clip prompt from Option B. Attach screenshots of the characters from your Option A video, so they look the same, and swap the shot in CapCut.
+4. If Muse cannot make the whole video in one go, make all the clips with Option B: make Clip 1 first, then attach screenshots of its characters to the next clips. Best results: first make the START FRAME as an image, then animate it with the MOTION text (image-to-video).
 5. Edit in CapCut with the tables below (text, sound, music), then post with the captions at the end.
 
 
@@ -25,7 +25,7 @@
 
 ## Option A: MASTER PROMPT (try this first)
 
-Attach: buddy_ref.png, mascot_ref.png
+Attach (optional): your mascot image (mascot_ref.png). Every other character is created from the description.
 
 ```
 Create a 23-second vertical 9:16 (1080x1920) full-screen comedy short for YouTube Shorts and Facebook Reels. No dialogue.
@@ -34,13 +34,13 @@ WHAT HAPPENS (the joke)
 Same team, two countries. A fan in Brazil celebrates a goal with a drum and a samba step in a colourful street. Then we see BUDDY in a Bangladeshi village: his house is painted yellow and green, a giant banner covers a rice field, and when the goal comes the whole village parades down the road banging pots and pans. The Brazilian fan sees it on his phone and starts copying the pot-banging dance. Last beat: the MASCOT, an Argentina fan, watches the parade from his window, unimpressed, and closes the curtain.
 
 STYLE
-Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy timing: quick setup, clear punchline. Start mid-action in the very first frame (no slow intro). A camera move or a cut every 2-3 seconds, no static frames, no intro card, no logo. Every shot shows ONE clear action, so the joke works with the sound off.
+Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy timing: quick setup, clear punchline. Start mid-action in the very first frame (no slow intro). A camera move or a cut every 2-3 seconds, no static frames, no intro card, no logo. Every shot shows ONE clear action, so the joke works with the sound off. Characters look clearly different from each other on purpose (different faces, body shapes, ages, skin tones and colours); the MASCOT is the only round-headed mascot character.
 
-CHARACTERS (keep them identical in every shot; use the attached reference images)
-- BRAZILIAN FAN: an ordinary fictional adult man in the same cartoon style, round white head, large black eyes, short curly dark hair, plain yellow shirt with a green collar, no logo and no number, a small hand drum on a strap.
-- BUDDY: the mascot's best friend and football rival, same round white head and big black eyes, a little taller and rounder; bright yellow hoodie, green bucket hat, green-and-yellow striped knitted scarf (he supports Brazil), dark grey trousers, white sneakers; cheeky, confident face.
-- NEIGHBOURS: background characters in the same round-white-head cartoon style, mixed ages, everyday Bangladeshi clothes (lungi and shirt, salwar kameez, sarees, t-shirts).
-- MASCOT: a cute cartoon character with a big, perfectly round white head, no hair, large glossy black eyes, a small simple mouth and no nose; teal hoodie, orange baseball cap worn facing forward, sky-blue-and-white striped knitted scarf (he supports Argentina); small body, short arms, white hands, dark grey sneakers.
+CHARACTERS (create each one exactly as described and keep them identical in every shot; if a reference image is attached, match it)
+- BRAZILIAN FAN (a one-off character): a short, round, cheerful old grandpa in Pixar-like 3D style; tan skin, white curly hair, bushy white eyebrows, a straw hat, plain yellow shirt with a green collar (no logo, no number), a small hand drum on a strap. Full of energy, dances like a young man. An ordinary fictional man, not a real person.
+- BUDDY (the MASCOT's next-door neighbour, best friend and football rival): a tall, chubby young Bangladeshi man in Pixar-like 3D style, much bigger than the MASCOT; warm brown skin, round cheeks, a big mop of curly black hair, a thin moustache, a wide grin with a small gap between his front teeth; bright yellow football shirt with a green collar (no logo, no number), green-and-yellow striped scarf, dark green shorts, rubber sandals. Loud, cheeky and confident (he supports Brazil).
+- NEIGHBOURS (background crowd): a lively mix of Bangladeshi people in Pixar-like 3D style, every one different: a tiny grandmother in a white saree, a big-bellied uncle in a checked lungi and vest, a skinny teenager with spiky hair, aunties in colourful salwar kameez, little kids; warm brown skin tones.
+- MASCOT (the channel's mascot): a small, cute cartoon character with a big, perfectly round white head, no hair, large glossy black eyes, a small simple mouth and no nose; teal hoodie, orange baseball cap worn facing forward, sky-blue-and-white striped knitted scarf (he supports Argentina); small body, short arms, white hands, dark grey sneakers. Very expressive.
 
 RULES
 - TV and phone screens always face away from the camera: we only see their coloured glow on the faces. Never show football footage.
@@ -80,13 +80,13 @@ If Muse has a separate *negative prompt* box, move the AVOID line there.
 
 ### Clip 1 (0-5 s): Brazil: the normal fan
 
-Attach: nothing (new one-off character)
+Attach (optional, keeps the characters the same): a screenshot of BRAZILIAN FAN from your Option A video (or their reference image, if you made one)
 
 ```
-Vertical 9:16, 1080x1920, 5 seconds. Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy short, no dialogue.
+Vertical 9:16, 1080x1920, 5 seconds. Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy short, no dialogue. Characters look clearly different from each other on purpose (different faces, body shapes, ages, skin tones and colours); the MASCOT is the only round-headed mascot character.
 
-Characters (match the attached reference images exactly):
-- BRAZILIAN FAN: an ordinary fictional adult man in the same cartoon style, round white head, large black eyes, short curly dark hair, plain yellow shirt with a green collar, no logo and no number, a small hand drum on a strap.
+Characters (create each one exactly as described; if a reference image or screenshot is attached, match it):
+- BRAZILIAN FAN (a one-off character): a short, round, cheerful old grandpa in Pixar-like 3D style; tan skin, white curly hair, bushy white eyebrows, a straw hat, plain yellow shirt with a green collar (no logo, no number), a small hand drum on a strap. Full of energy, dances like a young man. An ordinary fictional man, not a real person.
 
 START FRAME: A colourful hillside neighbourhood in Brazil at sunset: brightly painted houses stacked on a green hill, string lights over a narrow street. The BRAZILIAN FAN stands in the street with his small hand drum, surrounded by happy neighbours in plain yellow and green shirts.
 
@@ -102,13 +102,13 @@ AVOID: no text, letters, numbers or subtitles; no logos, crests, badges or flag 
 
 ### Clip 2 (5-10 s): Bangladesh: Buddy's village
 
-Attach: buddy_ref.png
+Attach (optional, keeps the characters the same): a screenshot of BUDDY from your Option A video (or their reference image, if you made one)
 
 ```
-Vertical 9:16, 1080x1920, 5 seconds. Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy short, no dialogue.
+Vertical 9:16, 1080x1920, 5 seconds. Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy short, no dialogue. Characters look clearly different from each other on purpose (different faces, body shapes, ages, skin tones and colours); the MASCOT is the only round-headed mascot character.
 
-Characters (match the attached reference images exactly):
-- BUDDY: the mascot's best friend and football rival, same round white head and big black eyes, a little taller and rounder; bright yellow hoodie, green bucket hat, green-and-yellow striped knitted scarf (he supports Brazil), dark grey trousers, white sneakers; cheeky, confident face.
+Characters (create each one exactly as described; if a reference image or screenshot is attached, match it):
+- BUDDY (the MASCOT's next-door neighbour, best friend and football rival): a tall, chubby young Bangladeshi man in Pixar-like 3D style, much bigger than the MASCOT; warm brown skin, round cheeks, a big mop of curly black hair, a thin moustache, a wide grin with a small gap between his front teeth; bright yellow football shirt with a green collar (no logo, no number), green-and-yellow striped scarf, dark green shorts, rubber sandals. Loud, cheeky and confident (he supports Brazil).
 
 START FRAME: A Bangladeshi village at golden hour: green rice fields, a dirt road, tin-roof houses, coconut and banana trees, a pond. One tin-roof house is painted completely bright yellow and green, and a giant plain yellow banner with a green border stretches across an entire rice field.
 
@@ -124,14 +124,14 @@ AVOID: no text, letters, numbers or subtitles; no logos, crests, badges or flag 
 
 ### Clip 3 (10-15 s): Bangladesh: the village parade
 
-Attach: buddy_ref.png
+Attach (optional, keeps the characters the same): a screenshot of BUDDY from your Option A video (or their reference image, if you made one)
 
 ```
-Vertical 9:16, 1080x1920, 5 seconds. Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy short, no dialogue.
+Vertical 9:16, 1080x1920, 5 seconds. Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy short, no dialogue. Characters look clearly different from each other on purpose (different faces, body shapes, ages, skin tones and colours); the MASCOT is the only round-headed mascot character.
 
-Characters (match the attached reference images exactly):
-- BUDDY: the mascot's best friend and football rival, same round white head and big black eyes, a little taller and rounder; bright yellow hoodie, green bucket hat, green-and-yellow striped knitted scarf (he supports Brazil), dark grey trousers, white sneakers; cheeky, confident face.
-- NEIGHBOURS: background characters in the same round-white-head cartoon style, mixed ages, everyday Bangladeshi clothes (lungi and shirt, salwar kameez, sarees, t-shirts).
+Characters (create each one exactly as described; if a reference image or screenshot is attached, match it):
+- BUDDY (the MASCOT's next-door neighbour, best friend and football rival): a tall, chubby young Bangladeshi man in Pixar-like 3D style, much bigger than the MASCOT; warm brown skin, round cheeks, a big mop of curly black hair, a thin moustache, a wide grin with a small gap between his front teeth; bright yellow football shirt with a green collar (no logo, no number), green-and-yellow striped scarf, dark green shorts, rubber sandals. Loud, cheeky and confident (he supports Brazil).
+- NEIGHBOURS (background crowd): a lively mix of Bangladeshi people in Pixar-like 3D style, every one different: a tiny grandmother in a white saree, a big-bellied uncle in a checked lungi and vest, a skinny teenager with spiky hair, aunties in colourful salwar kameez, little kids; warm brown skin tones.
 
 START FRAME: The dirt road through the village, full of NEIGHBOURS in yellow and green scarves; a cycle-rickshaw decorated with yellow and green paper flowers leads the crowd. BUDDY stands on the rickshaw seat holding a steel cooking pot and a ladle.
 
@@ -147,13 +147,13 @@ AVOID: no text, letters, numbers or subtitles; no logos, crests, badges or flag 
 
 ### Clip 4 (15-20 s): Brazil: the reaction
 
-Attach: a screenshot of the BRAZILIAN FAN from your best Clip 1 (so he looks the same)
+Attach (optional, keeps the characters the same): a screenshot of BRAZILIAN FAN from your Option A video (or their reference image, if you made one)
 
 ```
-Vertical 9:16, 1080x1920, 5 seconds. Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy short, no dialogue.
+Vertical 9:16, 1080x1920, 5 seconds. Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy short, no dialogue. Characters look clearly different from each other on purpose (different faces, body shapes, ages, skin tones and colours); the MASCOT is the only round-headed mascot character.
 
-Characters (match the attached reference images exactly):
-- BRAZILIAN FAN: an ordinary fictional adult man in the same cartoon style, round white head, large black eyes, short curly dark hair, plain yellow shirt with a green collar, no logo and no number, a small hand drum on a strap.
+Characters (create each one exactly as described; if a reference image or screenshot is attached, match it):
+- BRAZILIAN FAN (a one-off character): a short, round, cheerful old grandpa in Pixar-like 3D style; tan skin, white curly hair, bushy white eyebrows, a straw hat, plain yellow shirt with a green collar (no logo, no number), a small hand drum on a strap. Full of energy, dances like a young man. An ordinary fictional man, not a real person.
 
 START FRAME: Back in the Brazilian street at night. The BRAZILIAN FAN looks at a smartphone in his hand; we only see its glow on his face, his drum hanging at his side.
 
@@ -169,13 +169,13 @@ AVOID: no text, letters, numbers or subtitles; no logos, crests, badges or flag 
 
 ### Clip 5 (20-23 s (optional)): The Argentina fan next door
 
-Attach: mascot_ref.png
+Attach (optional, keeps the characters the same): your mascot image (mascot_ref.png)
 
 ```
-Vertical 9:16, 1080x1920, 5 seconds. Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy short, no dialogue.
+Vertical 9:16, 1080x1920, 5 seconds. Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy short, no dialogue. Characters look clearly different from each other on purpose (different faces, body shapes, ages, skin tones and colours); the MASCOT is the only round-headed mascot character.
 
-Characters (match the attached reference images exactly):
-- MASCOT: a cute cartoon character with a big, perfectly round white head, no hair, large glossy black eyes, a small simple mouth and no nose; teal hoodie, orange baseball cap worn facing forward, sky-blue-and-white striped knitted scarf (he supports Argentina); small body, short arms, white hands, dark grey sneakers.
+Characters (create each one exactly as described; if a reference image or screenshot is attached, match it):
+- MASCOT (the channel's mascot): a small, cute cartoon character with a big, perfectly round white head, no hair, large glossy black eyes, a small simple mouth and no nose; teal hoodie, orange baseball cap worn facing forward, sky-blue-and-white striped knitted scarf (he supports Argentina); small body, short arms, white hands, dark grey sneakers. Very expressive.
 
 START FRAME: Night: the MASCOT at the window of his sky-blue-and-white striped house, looking down at the noisy yellow-green parade passing below, arms crossed.
 

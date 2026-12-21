@@ -1,18 +1,29 @@
 # Football Fans: Bangladesh Edition — START HERE
 
-**সংক্ষেপে:** ১০টা ছোট কমেডি ভিডিও (১৮–২২ সেকেন্ড, কথা ছাড়া)। দুটো স্থায়ী চরিত্র: **MASCOT** (আর্জেন্টিনা ভক্ত) আর তার পাশের বাসার বন্ধু **BUDDY** (ব্রাজিল ভক্ত)। প্রতিটা ভিডিও এমন একটা মুহূর্ত যেটা বাংলাদেশের প্রত্যেক ফুটবল ভক্ত চেনে, যেমন লোডশেডিং, ছাদে পতাকা, রাত ৩টার ম্যাচ, জেতার পর মিষ্টি বিলানো। প্রথমে এই ফাইলটা পড়ো (চরিত্রের ছবি বানানো, এডিটিং স্টাইল, পোস্টিং), তারপর 01 থেকে একটা একটা করে ভিডিও বানাও।
+**সংক্ষেপে:** ১০টা ছোট কমেডি ভিডিও (১৮–২২ সেকেন্ড, কথা ছাড়া)। চ্যানেলের চেনা মুখ **MASCOT** (আর্জেন্টিনা ভক্ত) আর তার পাশের বাসার লম্বা-মোটা বন্ধু **BUDDY** (ব্রাজিল ভক্ত)। বাকি সব চরিত্র ইচ্ছা করেই আলাদা চেহারার: চশমা পরা মা, অ্যানিমে-স্টাইলের কাজিন, গোঁফওয়ালা আর্জেন্টাইন, খড়ের টুপি পরা ব্রাজিলিয়ান দাদু। প্রতিটা চরিত্রের বর্ণনা প্রম্পটের ভেতরেই আছে, তাই Muse লেখা পড়েই চরিত্র বানাবে, আলাদা রেফারেন্স ছবি লাগবে না। প্রথমে এই ফাইলটা পড়ো, তারপর 01 থেকে একটা একটা করে ভিডিও বানাও।
 
 ---
 
 ## The series in one minute
 
 - **Format:** vertical 9:16, 18-22 seconds, no dialogue, a short English label at the top, a punchline at the end, a clean loop.
-- **Characters (same in every video):**
-  - **MASCOT**: round white head, teal hoodie, orange cap, sky-blue-and-white scarf. Argentina fan.
-  - **BUDDY**: round white head, yellow hoodie, green bucket hat, green-and-yellow scarf. Brazil fan, lives next door.
-  - Side characters: MOM, COUSIN, neighbours, and two one-off fans in Argentina and Brazil.
+- **Mixed character styles on purpose:** the MASCOT stays the face of the channel, and every other character looks clearly different (body shape, age, face, skin tone, even art style), so the videos never feel the same.
 - **Why a rivalry:** in almost every video, viewers pick a side (Argentina or Brazil), so comments start by themselves.
 - **Why Bangladesh details:** load shedding, rooftop flags, sweets after a win, tea stalls and 3 AM matches make local viewers say "this is me", the strongest reason to comment and share. The jokes still work with no words, so viewers worldwide understand them too.
+
+## The characters
+
+| Character | Look | Style | Videos |
+|---|---|---|---|
+| **MASCOT** | small; big round white head, no hair, big black eyes; teal hoodie, orange cap, sky-blue-and-white scarf. Argentina fan | the channel mascot | all |
+| **BUDDY** | tall and chubby, brown skin, curly black hair, thin moustache, gap-toothed grin; yellow football shirt, green shorts, sandals. Brazil fan, lives next door | Pixar-like human | 02, 04, 05, 07, 08, 10 |
+| **MOM** | short and round, hair bun with grey strands, round glasses on the tip of her nose, gold nose stud, green saree with a red border | Pixar-like human | 03 |
+| **COUSIN** | teenage girl, big sparkling eyes, blush, long braid with a pink clip, oversized pink hoodie, glass of milk tea | cute **anime** style | 08 |
+| **ARGENTINE FAN** | tall and thin, slicked-back grey hair, huge curled moustache, striped shirt | Pixar-like human | 01 |
+| **BRAZILIAN FAN** | short, round old grandpa, white curly hair, straw hat, hand drum | Pixar-like human | 05 |
+| **NEIGHBOURS** | all different: tiny grandmother, big-bellied uncle in a lungi, spiky-haired teenager, aunties, kids | Pixar-like humans | 01, 02, 05, 06 |
+
+The tiny MASCOT next to the big BUDDY is a classic comedy pair: the size difference alone is funny.
 
 ## What the research showed (why these templates)
 
@@ -27,7 +38,7 @@ From the Lugan3d Shorts channel (48 Shorts checked, 21 of them over 10M views):
 | X with money | Car guys with money 💀 | 21M | 09 |
 | X Math | Car Guys Math 💀 | 21M | 06 |
 
-The common pattern: **one niche**, **the same characters every time**, **a 2-4 word title with 💀 or 😭**, **under 20 seconds**, **a label on screen from the first frame**.
+The common pattern: **one niche**, **recurring characters with very different looks** (Lugan3d mixes a cartoon guy with an anime-style girl), **a 2-4 word title with 💀 or 😭**, **under 20 seconds**, **a label on screen from the first frame**.
 These numbers come from a big, established channel. They show what kind of video works, not what a new channel will get.
 
 ## The 10 videos (post in this order)
@@ -49,59 +60,27 @@ Video 09 has a callback to Video 02 (the power cut), so post 02 before 09.
 
 ---
 
-## Step 0 — Make the character reference images (once)
+## Step 0 — Characters (no reference images needed)
 
-Make these images in Muse AI (image mode) **before** any video. Generate 4-8 versions of each, keep the best one, and save it with the exact file name below. Every prompt file says which of these images to attach.
+Every prompt describes each character in detail, so **Muse creates the characters from the text**. You do not have to make reference images first.
 
-### mascot_ref.png
-If you already have the mascot image from your earlier videos (plane, satellite), attach it while generating this, so he stays the same character.
-```
-Character reference sheet of a cute 3D cartoon mascot, Pixar-like stylized animation.
-Big perfectly round white head, no hair, large glossy black eyes, small simple mouth, no nose.
-Teal hoodie (#1FA7A0), orange baseball cap worn facing forward (#FF8A1F),
-a sky-blue-and-white striped knitted scarf around his neck, small body, short arms,
-white hands, dark grey sneakers. Friendly, cheeky, very expressive.
-Show: front view, side view, 3/4 view, back view, and 6 expressions: cheering with joy,
-shocked (mouth O), crying with big cartoon tears, smug grin, sulking, sneaky.
-Plain light grey background, soft studio lighting, clean shapes, high detail.
-No text, no letters, no logos.
-```
+Two optional things that keep the characters the same across all 10 videos:
 
-### buddy_ref.png
-Attach mascot_ref.png while generating, so both look like they come from the same world.
+1. **Attach your mascot image** (the one from your earlier videos), saved as `mascot_ref.png`, to every video. Then the MASCOT always matches your channel.
+2. **Save BUDDY after his first video.** BUDDY appears in 6 videos. After you make Video 02, take a clear screenshot of BUDDY from the front and save it as `buddy_ref.png`. Attach it in Videos 04, 05, 07, 08 and 10, so he stays the same person.
+
+If you prefer to design BUDDY before Video 02, generate this image in Muse (image mode), keep the best one and save it as `buddy_ref.png`:
 ```
-Character reference sheet of a cute 3D cartoon character in the same style as the attached
-mascot (Pixar-like stylized animation). Big perfectly round white head, no hair, large glossy
-black eyes, small simple mouth, no nose; a little taller and rounder than the mascot.
-Bright yellow hoodie (#FFC93C), green bucket hat (#1E9E4A), green-and-yellow striped knitted
-scarf, dark grey trousers, white sneakers. Cheeky, confident, loud personality.
+Character reference sheet of a tall, chubby young Bangladeshi man in Pixar-like 3D style.
+Warm brown skin, round cheeks, a big mop of curly black hair, a thin moustache, a wide grin
+with a small gap between his front teeth. Bright yellow football shirt with a green collar
+(no logo, no number), green-and-yellow striped scarf, dark green shorts, rubber sandals.
+Loud, cheeky, confident personality.
 Show: front view, side view, 3/4 view, back view, and 6 expressions: laughing, smug raised
 eyebrow, cheering, shocked, crying with cartoon tears, friendly smile.
 Plain light grey background, soft studio lighting, clean shapes, high detail.
 No text, no letters, no logos.
 ```
-
-### mom_ref.png (only for Video 03)
-```
-Character reference sheet in the same 3D cartoon style as the attached mascot. A kind
-Bangladeshi mother: big perfectly round white head, large glossy black eyes, small mouth,
-black hair in a neat bun, plain green saree with a red border, a rubber flip-flop slipper
-in one hand. Show: front view, side view, 3/4 view and 4 expressions: warm smile,
-unimpressed raised eyebrow, arms crossed, surprised. Funny and loving, never scary.
-Plain light grey background, soft studio lighting. No text, no letters, no logos.
-```
-
-### cousin_ref.png (only for Video 08)
-```
-Character reference sheet in the same 3D cartoon style as the attached mascot. A teenage
-girl: big perfectly round white head, large glossy black eyes, small mouth, long black braid,
-pink hoodie (#FF6FA5), dark jeans, white sneakers, holding a small glass cup of tea.
-Show: front view, side view, 3/4 view and 4 expressions: calm and cool, tiny smug smile,
-focused, laughing. Plain light grey background, soft studio lighting.
-No text, no letters, no logos.
-```
-
-The one-off fans (the Argentine fan in 01 and the Brazilian fan in 05) need no reference sheet. Inside each video, use a screenshot from their first clip as the reference for their last clip.
 
 ---
 
@@ -109,9 +88,10 @@ The one-off fans (the Argentine fan in 01 and the Brazilian fan in 05) need no r
 
 Every video file has two options:
 
-- **Option A — MASTER PROMPT (try this first).** One prompt for the whole 20-second video. Paste it, attach the reference images listed in the file, make 2-3 versions.
+- **Option A — MASTER PROMPT (try this first).** One prompt for the whole 20-second video. Paste it, optionally attach your mascot image, make 2-3 versions. Because the whole video is made in one go, the characters stay the same inside the video.
 - **Option B — clip prompts.** One 5-second shot per prompt. Use them to **fix a single weak shot** from Option A, or to make the whole video if Option A does not work.
-  - Best quality: first make the **START FRAME** as an image (with the reference images attached), then animate that image with the **MOTION** text (image-to-video).
+  - To keep a character the same, attach a screenshot of that character from your Option A video (each clip says which ones).
+  - Best quality: first make the **START FRAME** as an image, then animate that image with the **MOTION** text (image-to-video).
   - Text-to-video only: paste the whole clip block.
   - If Muse makes 10-second clips, you can paste two clips together (1+2 and 3+4).
   - If Muse has a separate *negative prompt* box, move the AVOID line there.
@@ -122,7 +102,8 @@ Settings: 9:16 vertical, the highest resolution available. Native audio is optio
 
 Regenerate the shot if any answer is "no":
 
-- [ ] MASCOT and BUDDY look like their reference images (cap, hoodie colour, scarf)?
+- [ ] Each character looks like their description? (MASCOT: round white head, teal hoodie, orange cap. BUDDY: tall, chubby, curly hair, yellow shirt.)
+- [ ] The characters look clearly different from each other (not all the same face or body)?
 - [ ] Hands look normal (no extra fingers, no melted hands)?
 - [ ] No random text, numbers or logos on shirts, walls, screens or banners?
 - [ ] The one action of the shot is clear **with the sound off**?
@@ -172,6 +153,8 @@ In YouTube Studio, check **"Viewed vs. swiped away"** and **average percentage v
 
 | Rule | Why |
 |---|---|
+| Characters look clearly different from each other; only the MASCOT is a mascot | The same type of character in every shot gets boring; variety keeps people watching |
+| Every character fully described inside the prompt | Muse can create them without reference images |
 | TV and phone screens face away; we only see the glow on faces | AI draws football matches on screens as a garbled mess |
 | No text, numbers, flags or logos in the AI image | AI misspells text and draws flags wrong; the editor does it properly |
 | Plain colours and stripes on shirts, no real clubs, players or tournament names | Avoids copyright and trademark problems, and look-alikes of real people |
@@ -185,4 +168,5 @@ In YouTube Studio, check **"Viewed vs. swiped away"** and **average percentage v
 - A mirrored Video 07 where **Brazil loses** and the MASCOT brings the sweets (keeps both fan groups happy).
 - FLAG WAR Part 2, where the MASCOT wins.
 - More "FROM:" videos: CRICKET FANS FROM: 🇧🇩 vs 🇮🇳 vs 🇵🇰 (keep it friendly).
+- New side characters in new styles (for example a claymation-style grandpa or a 2D-style street vendor) to keep the series fresh.
 - Whichever template wins in Step 5: make 3 more of it.
