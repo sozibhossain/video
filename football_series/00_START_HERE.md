@@ -1,172 +1,97 @@
-# Football Fans: Bangladesh Edition — START HERE
+# Football Fans: Bangladesh Edition — এখান থেকে শুরু করো
 
-**সংক্ষেপে:** ১০টা ছোট কমেডি ভিডিও (১৮–২২ সেকেন্ড, কথা ছাড়া)। চ্যানেলের চেনা মুখ **MASCOT** (আর্জেন্টিনা ভক্ত) আর তার পাশের বাসার লম্বা-মোটা বন্ধু **BUDDY** (ব্রাজিল ভক্ত)। বাকি সব চরিত্র ইচ্ছা করেই আলাদা চেহারার: চশমা পরা মা, অ্যানিমে-স্টাইলের কাজিন, গোঁফওয়ালা আর্জেন্টাইন, খড়ের টুপি পরা ব্রাজিলিয়ান দাদু। প্রতিটা চরিত্রের বর্ণনা প্রম্পটের ভেতরেই আছে, তাই Muse লেখা পড়েই চরিত্র বানাবে, আলাদা রেফারেন্স ছবি লাগবে না। প্রথমে এই ফাইলটা পড়ো, তারপর 01 থেকে একটা একটা করে ভিডিও বানাও।
+**এক নজরে:** ১০টা মজার কার্টুন ভিডিও, প্রতিটা **৩০ সেকেন্ড**, খাড়া 9:16। প্রতিটা ভিডিওর জন্য **একটাই prompt**, আর Muse নিজেই সব বানাবে: ছবি, চরিত্রের বাংলা কথা, TV-র ইংরেজি ধারাভাষ্য, ইংরেজি লেখা, মিউজিক আর সাউন্ড। আলাদা এডিটিং লাগবে না।
 
----
+## প্রতিটা ভিডিও যেভাবে বানাবে
+1. নিচের তালিকা থেকে ভিডিওর ফাইল খোলো।
+2. Muse-এ Video বেছে নাও: **9:16, 30 সেকেন্ড**, সবচেয়ে বেশি কোয়ালিটি, **সাউন্ড চালু**। “Enhance prompt” বা “Magic prompt” ধরনের অপশন থাকলে বন্ধ রাখো, নইলে Muse prompt নিজের মতো বদলে দেয়।
+3. ঐচ্ছিক: মাসকটের ছবি `mascot_ref.png` attach করো (নিচে দেখো কীভাবে পাবে)।
+4. ফাইলের **PROMPT** বক্সের পুরো লেখা কপি করে paste করো। শেষের `ENDING` অংশটা এসেছে কিনা দেখে নাও।
+5. Generate করো। ২-৩টা version বানিয়ে সবচেয়ে ভালোটা রাখো।
+6. ফাইলের চেকলিস্ট মিলিয়ে দেখো। কিছু ভুল হলে ফাইলের “ভুল হলে” টেবিলের ইংরেজি লাইনটা prompt-এর একদম শেষে যোগ করে আবার বানাও।
 
-## The series in one minute
-
-- **Format:** vertical 9:16, 18-22 seconds, no dialogue, a short English label at the top, a punchline at the end, a clean loop.
-- **Mixed character styles on purpose:** the MASCOT stays the face of the channel, and every other character looks clearly different (body shape, age, face, skin tone, even art style), so the videos never feel the same.
-- **Why a rivalry:** in almost every video, viewers pick a side (Argentina or Brazil), so comments start by themselves.
-- **Why Bangladesh details:** load shedding, rooftop flags, sweets after a win, tea stalls and 3 AM matches make local viewers say "this is me", the strongest reason to comment and share. The jokes still work with no words, so viewers worldwide understand them too.
-
-## The characters
-
-| Character | Look | Style | Videos |
-|---|---|---|---|
-| **MASCOT** | small; big round white head, no hair, big black eyes; teal hoodie, orange cap, sky-blue-and-white scarf. Argentina fan | the channel mascot | all |
-| **BUDDY** | tall and chubby, brown skin, curly black hair, thin moustache, gap-toothed grin; yellow football shirt, green shorts, sandals. Brazil fan, lives next door | Pixar-like human | 02, 04, 05, 07, 08, 10 |
-| **MOM** | short and round, hair bun with grey strands, round glasses on the tip of her nose, gold nose stud, green saree with a red border | Pixar-like human | 03 |
-| **COUSIN** | teenage girl, big sparkling eyes, blush, long braid with a pink clip, oversized pink hoodie, glass of milk tea | cute **anime** style | 08 |
-| **ARGENTINE FAN** | tall and thin, slicked-back grey hair, huge curled moustache, striped shirt | Pixar-like human | 01 |
-| **BRAZILIAN FAN** | short, round old grandpa, white curly hair, straw hat, hand drum | Pixar-like human | 05 |
-| **NEIGHBOURS** | all different: tiny grandmother, big-bellied uncle in a lungi, spiky-haired teenager, aunties, kids | Pixar-like humans | 01, 02, 05, 06 |
-
-The tiny MASCOT next to the big BUDDY is a classic comedy pair: the size difference alone is funny.
-
-## What the research showed (why these templates)
-
-From the Lugan3d Shorts channel (48 Shorts checked, 21 of them over 10M views):
-
-| Template | Lugan3d example | Views | Our video |
-|---|---|---|---|
-| One relatable moment | Driving Manual Uphill 💀 | 101M | 02, 03 |
-| Girls vs Boys | Girls VS Boys Custom Cars 💀 | 72M | 08 |
-| Guy's First X | Guy's First Car: | 69M | 10 |
-| X FROM: (country comparison) | Car Culture in USA vs Japan vs Brazil, and 2 more | 29-32M each | 01, 05 |
-| X with money | Car guys with money 💀 | 21M | 09 |
-| X Math | Car Guys Math 💀 | 21M | 06 |
-
-The common pattern: **one niche**, **recurring characters with very different looks** (Lugan3d mixes a cartoon guy with an anime-style girl), **a 2-4 word title with 💀 or 😭**, **under 20 seconds**, **a label on screen from the first frame**.
-These numbers come from a big, established channel. They show what kind of video works, not what a new channel will get.
-
-## The 10 videos (post in this order)
-
-| # | File | Label on screen | Template |
-|---|---|---|---|
-| 01 | [01_argentina_fans_from_argentina_vs_bangladesh.md](01_argentina_fans_from_argentina_vs_bangladesh.md) | ARGENTINA FANS FROM: 🇦🇷 vs 🇧🇩 | Country comparison |
-| 02 | [02_power_cut_during_the_penalty.md](02_power_cut_during_the_penalty.md) | PENALTY KICK + POWER CUT 💀 | Relatable moment |
-| 03 | [03_watching_the_match_at_3am_vs_mom.md](03_watching_the_match_at_3am_vs_mom.md) | WATCHING THE MATCH AT 3 AM 💀 | Relatable moment |
-| 04 | [04_flag_war_argentina_vs_brazil_neighbors.md](04_flag_war_argentina_vs_brazil_neighbors.md) | FLAG WAR: 🇦🇷 vs 🇧🇷 | Rivalry escalation |
-| 05 | [05_brazil_fans_from_brazil_vs_bangladesh.md](05_brazil_fans_from_brazil_vs_bangladesh.md) | BRAZIL FANS FROM: 🇧🇷 vs 🇧🇩 | Country comparison |
-| 06 | [06_fan_math.md](06_fan_math.md) | FAN MATH: | X Math |
-| 07 | [07_the_morning_after_your_team_loses.md](07_the_morning_after_your_team_loses.md) | THE MORNING AFTER YOUR TEAM LOSES 😭 | Rivalry + relatable |
-| 08 | [08_boys_vs_girls_watching_a_match.md](08_boys_vs_girls_watching_a_match.md) | BOYS vs GIRLS WATCHING A MATCH: | Boys vs Girls |
-| 09 | [09_football_fans_with_money.md](09_football_fans_with_money.md) | FOOTBALL FANS WITH MONEY: | X with money |
-| 10 | [10_guys_first_jersey.md](10_guys_first_jersey.md) | GUY'S FIRST JERSEY: | Guy's First X |
-
-Video 09 has a callback to Video 02 (the power cut), so post 02 before 09.
-
----
-
-## Step 0 — Characters (no reference images needed)
-
-Every prompt describes each character in detail, so **Muse creates the characters from the text**. You do not have to make reference images first.
-
-Two optional things that keep the characters the same across all 10 videos:
-
-1. **Attach your mascot image** (the one from your earlier videos), saved as `mascot_ref.png`, to every video. Then the MASCOT always matches your channel.
-2. **Save BUDDY after his first video.** BUDDY appears in 6 videos. After you make Video 02, take a clear screenshot of BUDDY from the front and save it as `buddy_ref.png`. Attach it in Videos 04, 05, 07, 08 and 10, so he stays the same person.
-
-If you prefer to design BUDDY before Video 02, generate this image in Muse (image mode), keep the best one and save it as `buddy_ref.png`:
-```
-Character reference sheet of a tall, chubby young Bangladeshi man in Pixar-like 3D style.
-Warm brown skin, round cheeks, a big mop of curly black hair, a thin moustache, a wide grin
-with a small gap between his front teeth. Bright yellow football shirt with a green collar
-(no logo, no number), green-and-yellow striped scarf, dark green shorts, rubber sandals.
-Loud, cheeky, confident personality.
-Show: front view, side view, 3/4 view, back view, and 6 expressions: laughing, smug raised
-eyebrow, cheering, shocked, crying with cartoon tears, friendly smile.
-Plain light grey background, soft studio lighting, clean shapes, high detail.
-No text, no letters, no logos.
-```
-
----
-
-## Step 1 — Generate the video in Muse AI
-
-Every video file has two options:
-
-- **Option A — MASTER PROMPT (try this first).** One prompt for the whole 20-second video. Paste it, optionally attach your mascot image, make 2-3 versions. Because the whole video is made in one go, the characters stay the same inside the video.
-- **Option B — clip prompts.** One 5-second shot per prompt. Use them to **fix a single weak shot** from Option A, or to make the whole video if Option A does not work.
-  - To keep a character the same, attach a screenshot of that character from your Option A video (each clip says which ones).
-  - Best quality: first make the **START FRAME** as an image, then animate that image with the **MOTION** text (image-to-video).
-  - Text-to-video only: paste the whole clip block.
-  - If Muse makes 10-second clips, you can paste two clips together (1+2 and 3+4).
-  - If Muse has a separate *negative prompt* box, move the AVOID line there.
-
-Settings: 9:16 vertical, the highest resolution available. Native audio is optional: you will add music and sound effects in CapCut anyway.
-
-## Step 2 — Quality checklist (check every shot)
-
-Regenerate the shot if any answer is "no":
-
-- [ ] Each character looks like their description? (MASCOT: round white head, teal hoodie, orange cap. BUDDY: tall, chubby, curly hair, yellow shirt.)
-- [ ] The characters look clearly different from each other (not all the same face or body)?
-- [ ] Hands look normal (no extra fingers, no melted hands)?
-- [ ] No random text, numbers or logos on shirts, walls, screens or banners?
-- [ ] The one action of the shot is clear **with the sound off**?
-- [ ] Nobody looks like a real famous person?
-- [ ] The top of the frame is free for the label?
-
-## Step 3 — Edit in CapCut (the same style in every video)
-
-1. 9:16 canvas, import the clips in order.
-2. Cut the first ~0.3 s of each AI clip (often frozen) and any glitchy last frames.
-3. Speed comedy shots to 1.1-1.3x; AI clips are often a little slow.
-4. **Label**: from the first frame to the last, top of the screen, bold font, ALL CAPS, white text with a thick black outline, at most 2 lines. Flags as emoji.
-5. **Small subtitles**: 2-5 words, white with a black outline, lower-middle of the screen, only at the times listed in each file.
-6. **Punchline**: a 105-115% punch-in zoom plus a 0.2-0.3 s shake.
-7. **Sound**: follow the sound-effect table in each file. Music from CapCut's library (tracks cleared for commercial use) or the YouTube Audio Library. Never popular songs: they get muted or claimed.
-8. **Loop**: end exactly on the punchline hold (about 0.5 s), so the restart feels natural.
-9. Export 1080x1920, 30 fps.
-
-## Step 4 — Post
-
-- Post the **same video** on YouTube Shorts and Facebook Reels.
-- YouTube: the English title from the file, a 1-line description with the hashtags, then pin the comment.
-- Facebook: the Bangla caption from the file, then pin the comment.
-- Choose one posting time (for example the same evening hour every day) and keep it fixed for these 10 videos.
-- Never write "comment YES", "like if", "tag 3 friends" or "share if": Facebook lowers the reach of posts that beg for engagement. A natural question is fine.
-
-## Step 5 — Track the results (48 hours after each post)
-
-In YouTube Studio, check **"Viewed vs. swiped away"** and **average percentage viewed**. Compare the videos with each other: after 10 videos, make 2-3 more of whichever template wins.
-
-| # | Posted on | YT views | Viewed vs swiped away | Avg % viewed | YT comments | FB views | FB comments | Notes |
-|---|---|---|---|---|---|---|---|---|
-| 01 | | | | | | | | |
-| 02 | | | | | | | | |
-| 03 | | | | | | | | |
-| 04 | | | | | | | | |
-| 05 | | | | | | | | |
-| 06 | | | | | | | | |
-| 07 | | | | | | | | |
-| 08 | | | | | | | | |
-| 09 | | | | | | | | |
-| 10 | | | | | | | | |
-
----
-
-## Rules built into every prompt (and why)
-
-| Rule | Why |
+## ভিডিওটা মজার আর বোঝার মতো করার ৭টা নিয়ম (সব prompt-এ আছে)
+| নিয়ম | কেন |
 |---|---|
-| Characters look clearly different from each other; only the MASCOT is a mascot | The same type of character in every shot gets boring; variety keeps people watching |
-| Every character fully described inside the prompt | Muse can create them without reference images |
-| TV and phone screens face away; we only see the glow on faces | AI draws football matches on screens as a garbled mess |
-| No text, numbers, flags or logos in the AI image | AI misspells text and draws flags wrong; the editor does it properly |
-| Plain colours and stripes on shirts, no real clubs, players or tournament names | Avoids copyright and trademark problems, and look-alikes of real people |
-| One clear action per shot | AI video breaks when too much happens at once |
-| At most 3 main characters in a shot | Faces stay consistent |
-| Top 15% of the frame kept simple | Space for the label, so it never covers a face |
-| Friendly rivalry, nobody gets hurt, no country is insulted | Keeps both fan groups happy and avoids reports |
+| প্রথম ২ সেকেন্ডেই বিষয় পরিষ্কার: ওপরে টাইটেল, সাথে গোল বা প্রথম কথা | ২ সেকেন্ডে না বুঝলে দর্শক স্ক্রল করে চলে যায় |
+| খেলা দেখা যায়: TV-তে কার্টুন ম্যাচ, স্কোর আর ধারাভাষ্য | খেলায় কী হচ্ছে না জানলে মজাটা ধরা যায় না |
+| ক্যাপশন আর নাম ট্যাগ: ARGENTINA / BANGLADESH, ARGENTINA FAN / BRAZIL FAN | কে কোথায় আর কে কোন দলের, এক পলকে বোঝা যায় |
+| চরিত্ররা ছোট ছোট বাংলা কথা বলে | দর্শক নিজের জীবনের সাথে মেলায়: “এটা তো আমি!” |
+| পাঞ্চলাইনের আগে এক মুহূর্ত চুপ | ছোট একটা বিরতির পরে হাসিটা বেশি জোরে আসে |
+| শেষ লেখাটাই মজাটা বলে দেয় (যেমন `LOAD-SHEDDING 1 - 0 FANS`) | কেউ কিছু মিস করলেও শেষ লাইনে বুঝে যায়; এই লাইনটাই মানুষ কমেন্টে লেখে |
+| শেষ দৃশ্য শুরুর সাথে মেলে (লুপ) | মানুষ আবার দেখে, তাই YouTube আর Facebook ভিডিওটা বেশি মানুষকে দেখায় |
 
-## After these 10: next ideas
+## চরিত্র (সব prompt-এ বর্ণনা আছে, Muse নিজেই বানাবে)
+| চরিত্র | চেহারা | গলা |
+|---|---|---|
+| মাসকট (আর্জেন্টিনা ভক্ত) | গোল সাদা মাথা, teal হুডি, কমলা ক্যাপ, নীল-সাদা মাফলার | উজ্জ্বল, দুষ্টু, একটু চিকন |
+| বাডি (ব্রাজিল ভক্ত, পাশের বাসা) | লম্বা, মোটাসোটা, কোঁকড়া চুল, পাতলা গোঁফ, দাঁতের ফাঁক, হলুদ জার্সি | জোরালো, ভারী, হাসিখুশি |
+| মা | খাটো, গোলগাল, নাকের ডগায় গোল চশমা, নাকফুল, সবুজ শাড়ি | উষ্ণ কিন্তু কড়া |
+| কাজিন (অ্যানিমে স্টাইল) | বড় চকচকে চোখ, লম্বা বেণি, গোলাপি হুডি, হাতে দুধ-চা | শান্ত, কুল, একটু বিরক্ত |
+| আর্জেন্টাইন ভক্ত (ভিডিও 01) | লম্বা, রোগা, পাকা চুল, বিশাল পাকানো গোঁফ | ভারী, নাটকীয়; স্প্যানিশ বলে |
+| ব্রাজিলিয়ান দাদু (ভিডিও 05) | খাটো, গোলগাল, খড়ের টুপি, ঢোল | খসখসে, হাসিখুশি; পর্তুগিজ বলে |
+| প্রতিবেশীরা | ছোট্ট দাদি, ভুঁড়িওয়ালা চাচা, খাড়া চুলের কিশোর, খালারা, বাচ্চারা | ভিড়ের গলা |
+| ধারাভাষ্যকার | দেখা যায় না, TV থেকে শোনা যায় | উত্তেজিত; ইংরেজি বলে |
 
-- A mirrored Video 07 where **Brazil loses** and the MASCOT brings the sweets (keeps both fan groups happy).
-- FLAG WAR Part 2, where the MASCOT wins.
-- More "FROM:" videos: CRICKET FANS FROM: 🇧🇩 vs 🇮🇳 vs 🇵🇰 (keep it friendly).
-- New side characters in new styles (for example a claymation-style grandpa or a 2D-style street vendor) to keep the series fresh.
-- Whichever template wins in Step 5: make 3 more of it.
+**মাসকটের ছবি (ঐচ্ছিক, কিন্তু কাজে লাগবে):** তোমার বানানো প্রথম ভিডিওর ৮-৯ সেকেন্ডে মাসকট ক্যামেরার দিকে মুখ করে হাত মেলে দাঁড়িয়ে আছে। ওখানকার একটা স্ক্রিনশট `mascot_ref.png` নামে সেভ করে মাসকটের সব ভিডিওতে attach করো, তাহলে প্রতিটা ভিডিওতে মাসকট একই রকম থাকবে। (ওই ভিডিওতে মাসকটের হাত কালো এসেছিল; prompt-এ সাদা হাত লেখা আছে। কালো হাতই ভালো লাগলে বলো, prompt বদলে দেব।)
+
+## ১০টা ভিডিও (এই ক্রমে পোস্ট করো)
+| # | ফাইল | কী হয় | শেষের লেখা |
+|---|---|---|---|
+| 01 | [01_argentina_fans_from_argentina_vs_bangladesh.md](01_argentina_fans_from_argentina_vs_bangladesh.md) | একই গোলে আর্জেন্টিনায় একজন খুশি, বাংলাদেশে পুরো পাড়া পাগল; আর্জেন্টাইন ভক্ত দেখে কেঁদে ফেলে | `BANGLADESH ❤️ ARGENTINA` |
+| 02 | [02_power_cut_during_the_penalty.md](02_power_cut_during_the_penalty.md) | পেনাল্টির ঠিক আগে লোডশেডিং; দৌড়ে জেনারেটরের বাসায় গিয়ে দেখে খেলা শেষ, তখনই কারেন্ট ফেরে | `LOAD-SHEDDING 1 - 0 FANS` |
+| 03 | [03_watching_the_match_at_3am_vs_mom.md](03_watching_the_match_at_3am_vs_mom.md) | রাত ৩টায় লুকিয়ে খেলা দেখে, মা ধরে ফেলে; কিন্তু মা পাশে বসে জিজ্ঞেস করে “স্কোর কত?” | `MOM WAS A FAN ALL ALONG` |
+| 04 | [04_flag_war_argentina_vs_brazil_neighbors.md](04_flag_war_argentina_vs_brazil_neighbors.md) | পাশাপাশি ছাদে পতাকার লড়াই; বাতাসে দুই পতাকা জড়িয়ে যায়, দুজনে একসাথে খেলা দেখতে যায় | `RIVALS FOR 90 MINUTES. FRIENDS FOREVER.` |
+| 05 | [05_brazil_fans_from_brazil_vs_bangladesh.md](05_brazil_fans_from_brazil_vs_bangladesh.md) | ব্রাজিলে দাদু ঢোল বাজায়, বাংলাদেশে পুরো গ্রাম হাঁড়ি-পাতিলের মিছিল; শেষে মাসকট বিরক্ত হয়ে পর্দা টানে | `BANGLADESH ❤️ BRAZIL` |
+| 06 | [06_fan_math.md](06_fan_math.md) | ফুটবল ভক্তের চারটা অঙ্ক; শেষে সবার জন্য মিষ্টি, শুধু নিজের বাক্স খালি | `TEAM WINS = SWEETS FOR EVERYONE ...EXCEPT YOU` |
+| 07 | [07_the_morning_after_your_team_loses.md](07_the_morning_after_your_team_loses.md) | দল হারার পরদিন সকালে বাডি মিষ্টি নিয়ে হাজির; মাসকট লুকায়, বাডি সব জানালায় | `NEXT MATCH: REVENGE` |
+| 08 | [08_boys_vs_girls_watching_a_match.md](08_boys_vs_girls_watching_a_match.md) | ছেলেরা চিৎকার করে, কাজিন না তাকিয়েই বলে “এখন গোল হবে” আর সাথে সাথে গোল | `SHE DIDN'T EVEN LOOK` |
+| 09 | [09_football_fans_with_money.md](09_football_fans_with_money.md) | লিমুজিন, বাসায় স্টেডিয়াম, গোলে আতশবাজি; তারপর লোডশেডিং: “টাকা আছে… কারেন্ট নাই” | `MONEY CAN'T BEAT LOAD-SHEDDING` |
+| 10 | [10_guys_first_jersey.md](10_guys_first_jersey.md) | “একদম অরিজিনাল” জার্সি একবার ধুতেই ছোট; তবু সেটা পরে গর্বে খেলা দেখে | `STILL 100% ORIGINAL` |
+
+## সব ভিডিওর সাধারণ সমস্যা
+| সমস্যা | prompt-এর শেষে যোগ করবে |
+|---|---|
+| বাংলা কথা ভুল উচ্চারণে বা অন্য ভাষায় আসে | `Speak every Bangla line slowly and clearly in Bengali, exactly as written in Bengali script.` এরপরও না হলে আমাকে বলো, ইংরেজি কথার version বানিয়ে দেব। |
+| ব্র্যাকেটের ইংরেজি অর্থও বলে ফেলে বা স্ক্রিনে দেখায় | `Never speak or show the English text in square brackets.` |
+| লেখার বানান ভুল | আগে শুধু আবার Generate করো। বারবার ভুল হলে আমাকে বলো, লেখা আরও ছোট করে দেব। |
+| কথার নিচে সাবটাইটেল চলে আসে | `No subtitles or captions for the spoken lines.` |
+| মিউজিকের নিচে কথা চাপা পড়ে | `Make the voices much louder than the music.` |
+| TV-তে আসল খেলোয়াড়ের মতো মুখ বা লোগো আসে | `Cartoon players with simple generic faces, plain kits, no logos, no numbers.` |
+
+## পোস্ট করার নিয়ম
+1. প্রতিটা ফাইলের শেষে YouTube title, Facebook caption, পিন করার কমেন্ট আর কভার ছবির সময় দেওয়া আছে।
+2. পোস্টের পরপরই নিজের প্রশ্নটা কমেন্ট করে পিন করো।
+3. সন্ধ্যা ৭টা থেকে রাত ১০টার মধ্যে (বাংলাদেশ সময়) পোস্ট করো; আর্জেন্টিনা বা ব্রাজিলের বড় ম্যাচের দিন আরও ভালো।
+4. সপ্তাহে ২-৩টা ভিডিও, একই সময়ে।
+5. “comment YES”, “like if”, “tag 3 friends”, “share if” লিখবে না: Facebook এমন পোস্টের reach কমিয়ে দেয়। স্বাভাবিক প্রশ্ন ঠিক আছে।
+
+## ফলাফল লিখে রাখো (পোস্টের ৪৮ ঘণ্টা পর)
+| # | তারিখ | YouTube views | Viewed vs swiped away | Average % viewed | Facebook views | কমেন্ট | শেয়ার |
+|---|---|---|---|---|---|---|---|
+| 01 |  |  |  |  |  |  |  |
+| 02 |  |  |  |  |  |  |  |
+| 03 |  |  |  |  |  |  |  |
+| 04 |  |  |  |  |  |  |  |
+| 05 |  |  |  |  |  |  |  |
+| 06 |  |  |  |  |  |  |  |
+| 07 |  |  |  |  |  |  |  |
+| 08 |  |  |  |  |  |  |  |
+| 09 |  |  |  |  |  |  |  |
+| 10 |  |  |  |  |  |  |  |
+
+YouTube Studio-তে “Viewed vs swiped away” ৬০%-এর বেশি হলে শুরুটা কাজ করছে। কম হলে নম্বরগুলো আমাকে দাও, শুরুর ২ সেকেন্ড বদলে দেব।
+
+## কেন এই নিয়মগুলো (সব prompt-এ আছে)
+| নিয়ম | কারণ |
+|---|---|
+| কার্টুন খেলোয়াড়, আসল মুখ নেই; জার্সিতে লোগো বা নম্বর নেই | আসল খেলোয়াড়ের চেহারা বা ক্লাবের লোগো দিলে কপিরাইট আর ট্রেডমার্কের সমস্যা হতে পারে |
+| দেশের নাম আর পতাকা আছে, কিন্তু কোনো টুর্নামেন্টের নাম বা লোগো নেই | টুর্নামেন্টের নাম আর লোগো ট্রেডমার্ক করা |
+| লেখা শুধু ইংরেজিতে, অল্প কয়েকটা শব্দ | AI ইংরেজি অক্ষর মোটামুটি ঠিক লেখে, বাংলা অক্ষর প্রায়ই ভেঙে ফেলে |
+| মিউজিক নিজস্ব, বিখ্যাত গান নেই | বিখ্যাত গান থাকলে ভিডিও mute বা claim হয়ে যায় |
+| বন্ধুত্বপূর্ণ খুনসুটি, কেউ আঘাত পায় না | দুই দলের ভক্তই শেয়ার করে, কেউ রিপোর্ট করে না |
+
+## এরপর কী
+- ভিডিও 07-এর উল্টো পর্ব: এবার ব্রাজিল হারে, আর মাসকট মিষ্টি নিয়ে বাডির দরজায় যায়।
+- “ARGENTINA FANS FROM:” ফরম্যাটে আরও জায়গা: ভারতের কেরালা, পশ্চিমবঙ্গ।
+- প্রথম ১০টার ফলাফল দেখে যে ফরম্যাট সবচেয়ে বেশি চলবে, সেটার আরও পর্ব।

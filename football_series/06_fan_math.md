@@ -1,228 +1,134 @@
 # 06 — FAN MATH:
 
-**সংক্ষেপে:** ভক্তদের অঙ্ক: ১টা ম্যাচ = ১৪ কাপ চা, ১টা গোল = পুরো পাড়া তোমার বাসায়, দল হারলে = ৩ দিন খাওয়া বন্ধ, দল জিতলে = ১০ কেজি মিষ্টি… সবার জন্য, নিজের বাক্স খালি।
+**কী হয়:** ফুটবল ভক্তদের অঙ্ক, চারটা দৃশ্যে: ১টা ম্যাচ = ১৪ কাপ চা, ১টা গোল = পুরো পাড়া তোমার বাসায়, দল হারলে = ৩ দিন খাওয়া বন্ধ, দল জিতলে = সবার জন্য মিষ্টি… শুধু তোমার বাক্স খালি। প্রতিটা অঙ্ক বড় লেখায় আসে, আর একজন গম্ভীর গলায় বাংলায় পড়ে শোনায়।
+
+**মজাটা কোথায়:** প্রতিটা দৃশ্য দেখে দর্শক বলবে “এটা তো আমি!”। অঙ্ক নিয়ে কমেন্টে তর্ক করবে (“১৪ কাপ? আমি তো ২০ কাপ খাই!”) আর নিজের অঙ্ক যোগ করবে।
 
 |  |  |
 |---|---|
-| Series | Football Fans: Bangladesh Edition (video 06 of 10) |
-| Length | about 18-19 s, 9:16, 1080x1920 |
-| Template | "X Math" (like "Car Guys Math", 21M views) |
-| Characters | MASCOT, NEIGHBOURS |
-| Reference images | Optional: your mascot image (mascot_ref.png). Everyone else is created by Muse from the description in the prompt. |
-| Why people will comment | Viewers argue with the numbers ('only 14 cups? I drink 20!') and add their own fan math in the comments. |
+| সিরিজ | Football Fans: Bangladesh Edition (ভিডিও 06 / 10) |
+| দৈর্ঘ্য | ৩০ সেকেন্ড, 9:16 (1080x1920) |
+| ফরম্যাট | “X Math” (Lugan3d-এর “Car Guys Math”: ২.১ কোটি view) |
+| চরিত্র | মাসকট, মা, প্রতিবেশীরা, কথক (শুধু গলা), ধারাভাষ্যকার (শুধু গলা) |
+| কথা আর লেখা | চরিত্ররা বাংলায়, ধারাভাষ্য ইংরেজিতে। লেখা ইংরেজিতে। |
+| ছবি attach | ঐচ্ছিক: মাসকটের ছবি (mascot_ref.png) |
+| prompt-এর দৈর্ঘ্য | 6,135 অক্ষর |
 
 
-## How to make this video
+## Muse-এ যেভাবে বানাবে
 
-1. **No reference images are needed:** every character is described inside the prompt, and Muse creates them from the text. Optional: attach your mascot image (mascot_ref.png) so the MASCOT matches your earlier videos.
-2. **Try Option A first:** paste the MASTER PROMPT into Muse AI and generate the whole video. Make 2-3 versions.
-3. Watch the best version with the checklist in `00_START_HERE.md`. If one shot is weak (face changed, broken hands, random text), regenerate **only that shot** with its clip prompt from Option B. Attach screenshots of the characters from your Option A video, so they look the same, and swap the shot in CapCut.
-4. If Muse cannot make the whole video in one go, make all the clips with Option B: make Clip 1 first, then attach screenshots of its characters to the next clips. Best results: first make the START FRAME as an image, then animate it with the MOTION text (image-to-video).
-5. Edit in CapCut with the tables below (text, sound, music), then post with the captions at the end.
+1. Muse-এ Video বেছে নাও: **9:16, 30 সেকেন্ড**, সবচেয়ে বেশি কোয়ালিটি, **সাউন্ড চালু**। “Enhance prompt” বা “Magic prompt” ধরনের অপশন থাকলে বন্ধ রাখো।
+2. ঐচ্ছিক: মাসকটের ছবি `mascot_ref.png` attach করো, তাহলে মাসকট সব ভিডিওতে একই রকম থাকবে (ছবিটা কীভাবে পাবে: `00_START_HERE.md`)।
+3. নিচের **PROMPT** বক্সের পুরো লেখা কপি করে Muse-এ paste করো। শেষের `ENDING` অংশটা এসেছে কিনা দেখে নাও।
+4. Generate করো। ২-৩টা version বানিয়ে সবচেয়ে ভালোটা রাখো।
+5. নিচের চেকলিস্ট মিলিয়ে দেখো। কিছু ভুল হলে “ভুল হলে” টেবিলের ইংরেজি লাইনটা prompt-এর একদম শেষে যোগ করে আবার বানাও।
 
 
----
-
-## Option A: MASTER PROMPT (try this first)
-
-Attach (optional): your mascot image (mascot_ref.png). Every other character is created from the description.
+## PROMPT (পুরোটা কপি করে Muse-এ দেবে)
 
 ```
-Create a 20-second vertical 9:16 (1080x1920) full-screen comedy short for YouTube Shorts and Facebook Reels. No dialogue.
+Create a complete 30-second vertical 9:16 (1080x1920) animated comedy short, ready to post: picture, character voices with lip-sync, TV commentary, on-screen text, music and sound effects.
 
-WHAT HAPPENS (the joke)
-Four quick 'fan math' scenes, each one a visual equation (the equations are added later as text): a match lasts so long that tea cups pile up into a tower; one goal brings the whole neighbourhood into your house; a lost match means you can't eat; a win means you give away a huge stack of sweet boxes and the last one, yours, is empty.
+STORY (the viewer must understand this)
+Four quick 'fan math' scenes, each a visual equation shown as big text and read by a deadpan narrator: a match = towers of tea cups; one goal = the whole neighbourhood in your house; a lost match = no food; a win = sweets for everyone, but your own box is empty. The viewer must understand each equation instantly from the picture, the text and the voice.
 
 STYLE
-Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy timing: quick setup, clear punchline. Start mid-action in the very first frame (no slow intro). A camera move or a cut every 2-3 seconds, no static frames, no intro card, no logo. Every shot shows ONE clear action, so the joke works with the sound off. Characters look clearly different from each other on purpose (different faces, body shapes, ages, skin tones and colours); the MASCOT is the only round-headed mascot character.
+Stylized 3D cartoon animation (Pixar-like): bright colours, soft cinematic light, big readable expressions, lively motion, quick comedy timing, a cut or camera move every 2-4 seconds, no intro card, no logo. Characters look clearly different from each other on purpose; the MASCOT is the only round-headed mascot.
 
-CHARACTERS (create each one exactly as described and keep them identical in every shot; if a reference image is attached, match it)
-- MASCOT (the channel's mascot): a small, cute cartoon character with a big, perfectly round white head, no hair, large glossy black eyes, a small simple mouth and no nose; teal hoodie, orange baseball cap worn facing forward, sky-blue-and-white striped knitted scarf (he supports Argentina); small body, short arms, white hands, dark grey sneakers. Very expressive.
-- NEIGHBOURS (background crowd): a lively mix of Bangladeshi people in Pixar-like 3D style, every one different: a tiny grandmother in a white saree, a big-bellied uncle in a checked lungi and vest, a skinny teenager with spiky hair, aunties in colourful salwar kameez, little kids; warm brown skin tones.
+CHARACTERS (keep each one identical in every shot; match any attached reference image)
+- MASCOT (Argentina fan): small cute cartoon character, big perfectly round white head, no hair, large glossy black eyes, small expressive mouth, no nose; teal hoodie, orange cap facing forward, sky-blue-and-white striped scarf; short arms, small white hands, dark grey sneakers. Voice: bright, cheeky, slightly squeaky young male.
+- MOM (the MASCOT's mother): short, round Bangladeshi woman; warm brown skin, black hair in a bun with grey strands, small round glasses on the tip of her nose, tiny gold nose stud, green cotton saree with a red border, very expressive eyebrows; loving, never scary. Voice: warm but firm.
+- NEIGHBOURS (crowd): Bangladeshi people, all different: a tiny grandmother in a white saree with a hand fan, a big-bellied uncle in a checked lungi, a spiky-haired teen, aunties in colourful salwar kameez, little kids.
+- NARRATOR (voice only): calm, deadpan male voice-over in Bangla, like a serious documentary.
 
-RULES
-- TV and phone screens always face away from the camera: we only see their coloured glow on the faces. Never show football footage.
-- Football shirts, scarves and banners are plain colours or plain stripes only: no logos, crests, numbers, names, sun or globe symbols.
-- No text, letters, numbers, subtitles or signs anywhere in the image (they are added later in editing).
-- No real people, real players or celebrity look-alikes. No famous landmarks.
-- Framing: Keep the top 15% of the frame simple (sky, wall or ceiling) with no faces or important action, because a text label is added there later.
-- Friendly, warm humour. Nobody gets hurt.
-- Clock faces have no numbers and no marks.
+VOICES AND LANGUAGE
+- Bangladeshi characters speak Bangla (natural Bangladeshi accent), exactly as written in Bengali script. The English in [brackets] is only the meaning: never say or show it.
+- The TV COMMENTATOR speaks English from the TV, excited like a real broadcast.
+- Clear lip-sync; voices always louder than the music; no subtitles.
+
+ON-SCREEN TEXT (the only text in the video)
+- Style: bold white capital letters with a thick black outline, large and easy to read, like a viral Shorts caption; spelled exactly as written; never cut off.
+- Title at the top centre for the whole video: "FAN MATH:"
+- Captions appear just under the title; each one replaces the previous one.
 
 SHOT LIST (cut on these times)
-0-5 s  1 MATCH = 14 CUPS OF TEA. A small Bangladeshi living room in the evening; the MASCOT sits on the sofa facing a TV that faces away from the camera, one small glass cup of milk tea in his hand. A round wall clock with a plain face (no numbers) hangs above the TV. Time-lapse: the clock hands spin fast, the light through the window changes, and empty glass tea cups stack up around the MASCOT into neat, wobbling towers taller than him; he keeps sipping, eyes glued to the TV, never looking away. Camera: locked-off wide shot.
+SHOT 1 (0-7 s): 1 MATCH = 14 CUPS OF TEA
+Picture: A small living room; the MASCOT on the sofa watches the match, a glass of milk tea in hand. Time-lapse: the window light goes from evening to deep night while empty glass tea cups stack up around him into wobbling towers taller than him; he keeps sipping, eyes glued to the TV. Locked-off wide shot. Score bar: "ARG 0-0 BRA".
+Voice: NARRATOR (Bangla, deadpan): "এক ম্যাচ… চৌদ্দ কাপ চা।" [One match... fourteen cups of tea.]
+Text: Caption: "1 MATCH = 14 CUPS OF TEA", in extra-large letters.
+Sound: fast ticking, a cup clink for each new cup, slurping.
 
-5-10 s  1 GOAL = THE WHOLE NEIGHBOURHOOD IN YOUR HOUSE. The same living room; the MASCOT jumps up in front of the TV with his arms raised; the front door is closed. The front door bursts open and NEIGHBOURS pour into the room like a flood, through the door and the windows, filling it until the MASCOT is squeezed into a corner, still celebrating with one arm in the air. Camera: wide shot, slight shake.
+SHOT 2 (7-14 s): 1 GOAL = FULL HOUSE
+Picture: The TV shows a goal; the MASCOT jumps up. The front door bursts open and NEIGHBOURS pour in through the door and even the window until he is squeezed into a corner, still celebrating with one arm up. Wide shot, slight shake. Score bar: "ARG 1-0 BRA".
+Voice: TV COMMENTATOR (English, from the TV): "GOAL!"
+Voice: NARRATOR (Bangla, deadpan): "এক গোল… পুরো পাড়া তোমার বাসায়।" [One goal... the whole neighbourhood in your house.]
+Text: Caption: "1 GOAL = FULL HOUSE", in extra-large letters.
+Sound: a door bang, a rush of cheering.
 
-10-15 s  TEAM LOSES = 3 DAYS NO FOOD. A family dinner table at night: a big plate of rice, fish curry and dal in front of the MASCOT, family members around the table eating. The MASCOT stares blankly into nothing, completely frozen, a small grey rain cloud floating above his head. A family member waves a hand in front of his face: no reaction. A fly lands on his cap: no reaction. Camera: slow push-in to his empty stare.
+SHOT 3 (14-21 s): TEAM LOSES = NO FOOD FOR 3 DAYS
+Picture: Night, a family dinner table: rice, fish curry and dal in front of the MASCOT; behind him the TV shows the final result. He stares into nothing, a small grey rain cloud over his head. MOM waves a hand in front of his face: no reaction. A fly lands on his cap: no reaction. Slow push-in. Score bar: "ARG 1-2 BRA FULL TIME".
+Voice: NARRATOR (Bangla, deadpan): "দল হারলে… তিন দিন খাওয়া বন্ধ।" [Team loses... no food for three days.]
+Text: Caption: "TEAM LOSES = NO FOOD FOR 3 DAYS", in extra-large letters.
+Sound: a sad violin note, a fly buzzing.
 
-15-20 s  TEAM WINS = 10 KG OF SWEETS (PUNCHLINE). A sunny Bangladeshi lane; the MASCOT walks with a stack of white sweet boxes tied with string, taller than himself, grinning from ear to ear. He happily hands out sweet boxes to everyone he passes, a rickshaw puller, a shopkeeper, kids, an old man, until only one box is left. He opens it for himself: it is empty. His smile freezes; a single cartoon tear. Camera: tracking shot, then a close-up of the empty box and his face. Hold the last frame.
+SHOT 4 (21-30 s): TEAM WINS = SWEETS FOR EVERYONE
+Picture: A sunny lane; the MASCOT, grinning, carries a stack of white sweet boxes taller than himself and hands them out to everyone he passes: a rickshaw puller, a shopkeeper, kids. One box is left; he opens it: empty. His smile freezes; one cartoon tear. Close-up; hold the last frame.
+Voice: NARRATOR (Bangla, deadpan): "দল জিতলে… সবার জন্য মিষ্টি…" [Team wins... sweets for everyone...]
+Voice: NARRATOR (Bangla, after a pause, as he opens the empty box): "তোমার ছাড়া।" [...except you.]
+Text: Caption: "TEAM WINS = SWEETS FOR EVERYONE", in extra-large letters.
+Text: When he opens the empty box, a second line appears under the caption: "...EXCEPT YOU".
+Sound: a happy jingle, a box opening, a sad trombone 'wah wah'.
 
-SOUND (only if the tool makes audio)
-No speech and no music. Natural sounds only: fast ticking clock, cups clinking, slurping; door bang, a rush of wordless cheering; quiet dinner sounds, a single fly buzz; happy street sounds, a box opening, then silence.
+FOOTBALL ON TV
+Any match on a screen is a simple stylized cartoon broadcast: night stadium, big crowd, generic cartoon players without real faces. ARGENTINA wears sky-blue-and-white vertical stripes, BRAZIL yellow with green trim. No logos, crests or shirt numbers. The score bar shows only the score given in the shot.
+
+RULES
+- No other text, letters, numbers, signs or logos anywhere (walls, shirts, banners, phone screens).
+- No real people, real players or celebrity look-alikes; no famous landmarks.
+- Keep faces and key action out of the top 15% of the frame (the title area).
+- Friendly humour; nobody gets hurt.
+- Each equation stays on screen for its whole scene, so people can read it.
+
+MUSIC
+Light comedic ukulele; it stops for the 'no food' scene and comes back for the sweets. Original music, no famous songs.
 
 ENDING
-The final frozen face flows back into the frozen, TV-glued face of Clip 1.
+End on his frozen face with the empty box; the video loops back to his TV-glued face at the start.
 ```
 
 
----
+## ভিডিও বানানোর পর চেক করো
 
-## Option B: clip-by-clip prompts (to fix one shot, or if Option A does not work)
-
-If Muse has a separate *negative prompt* box, move the AVOID line there.
-
-
-### Clip 1 (0-5 s): 1 match = 14 cups of tea
-
-Attach (optional, keeps the characters the same): your mascot image (mascot_ref.png)
-
-```
-Vertical 9:16, 1080x1920, 5 seconds. Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy short, no dialogue. Characters look clearly different from each other on purpose (different faces, body shapes, ages, skin tones and colours); the MASCOT is the only round-headed mascot character.
-
-Characters (create each one exactly as described; if a reference image or screenshot is attached, match it):
-- MASCOT (the channel's mascot): a small, cute cartoon character with a big, perfectly round white head, no hair, large glossy black eyes, a small simple mouth and no nose; teal hoodie, orange baseball cap worn facing forward, sky-blue-and-white striped knitted scarf (he supports Argentina); small body, short arms, white hands, dark grey sneakers. Very expressive.
-
-START FRAME: A small Bangladeshi living room in the evening; the MASCOT sits on the sofa facing a TV that faces away from the camera, one small glass cup of milk tea in his hand. A round wall clock with a plain face (no numbers) hangs above the TV.
-
-MOTION: Time-lapse: the clock hands spin fast, the light through the window changes, and empty glass tea cups stack up around the MASCOT into neat, wobbling towers taller than him; he keeps sipping, eyes glued to the TV, never looking away. Camera: locked-off wide shot.
-
-FRAMING: keep the top 15% of the frame simple (sky, wall or ceiling) with no faces or important action, because a text label is added there later.
-
-SOUND: fast ticking clock, cups clinking, slurping; no music, no speech.
-
-AVOID: no text, letters, numbers or subtitles; no logos, crests, badges or flag emblems; no real people or celebrity look-alikes; no speech or lip-sync; no extra fingers or deformed hands; no changes to faces, colours or outfits between frames.
-```
+- [ ] সব লেখার বানান ঠিক: `FAN MATH:`, `1 MATCH = 14 CUPS OF TEA`, `1 GOAL = FULL HOUSE`, `TEAM LOSES = NO FOOD FOR 3 DAYS`, `TEAM WINS = SWEETS FOR EVERYONE`, `...EXCEPT YOU`
+- [ ] TV-তে খেলা আর স্কোর পরিষ্কার দেখা যায়: `ARG 0-0 BRA`, `ARG 1-0 BRA`, `ARG 1-2 BRA FULL TIME`
+- [ ] বাংলা কথাগুলো পরিষ্কার শোনা যায় আর ঠোঁট মেলে: “এক ম্যাচ… চৌদ্দ কাপ চা।”, “এক গোল… পুরো পাড়া তোমার বাসায়।”, “দল হারলে… তিন দিন খাওয়া বন্ধ।”, “দল জিতলে… সবার জন্য মিষ্টি…”, “তোমার ছাড়া।”
+- [ ] প্রতিটা অঙ্কের লেখা পুরো দৃশ্য ধরে স্ক্রিনে থাকে, পড়ার সময় পাওয়া যায়
+- [ ] চরিত্রের চেহারা শুরু থেকে শেষ পর্যন্ত একই; হাত-আঙুল ঠিক; কোথাও লোগো, জার্সি নম্বর বা আসল খেলোয়াড়ের মুখ নেই
+- [ ] ব্র্যাকেটের ইংরেজি অর্থ কেউ বলে না, স্ক্রিনেও আসে না
 
 
-### Clip 2 (5-10 s): 1 goal = the whole neighbourhood in your house
+## ভুল হলে (ইংরেজি লাইনটা prompt-এর একদম শেষে যোগ করে আবার বানাও)
 
-Attach (optional, keeps the characters the same): your mascot image (mascot_ref.png)
-
-```
-Vertical 9:16, 1080x1920, 5 seconds. Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy short, no dialogue. Characters look clearly different from each other on purpose (different faces, body shapes, ages, skin tones and colours); the MASCOT is the only round-headed mascot character.
-
-Characters (create each one exactly as described; if a reference image or screenshot is attached, match it):
-- MASCOT (the channel's mascot): a small, cute cartoon character with a big, perfectly round white head, no hair, large glossy black eyes, a small simple mouth and no nose; teal hoodie, orange baseball cap worn facing forward, sky-blue-and-white striped knitted scarf (he supports Argentina); small body, short arms, white hands, dark grey sneakers. Very expressive.
-- NEIGHBOURS (background crowd): a lively mix of Bangladeshi people in Pixar-like 3D style, every one different: a tiny grandmother in a white saree, a big-bellied uncle in a checked lungi and vest, a skinny teenager with spiky hair, aunties in colourful salwar kameez, little kids; warm brown skin tones.
-
-START FRAME: The same living room; the MASCOT jumps up in front of the TV with his arms raised; the front door is closed.
-
-MOTION: The front door bursts open and NEIGHBOURS pour into the room like a flood, through the door and the windows, filling it until the MASCOT is squeezed into a corner, still celebrating with one arm in the air. Camera: wide shot, slight shake.
-
-FRAMING: keep the top 15% of the frame simple (sky, wall or ceiling) with no faces or important action, because a text label is added there later.
-
-SOUND: door bang, a rush of wordless cheering; no music.
-
-AVOID: no text, letters, numbers or subtitles; no logos, crests, badges or flag emblems; no real people or celebrity look-alikes; no speech or lip-sync; no extra fingers or deformed hands; no changes to faces, colours or outfits between frames.
-```
-
-
-### Clip 3 (10-15 s): Team loses = 3 days no food
-
-Attach (optional, keeps the characters the same): your mascot image (mascot_ref.png)
-
-```
-Vertical 9:16, 1080x1920, 5 seconds. Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy short, no dialogue. Characters look clearly different from each other on purpose (different faces, body shapes, ages, skin tones and colours); the MASCOT is the only round-headed mascot character.
-
-Characters (create each one exactly as described; if a reference image or screenshot is attached, match it):
-- MASCOT (the channel's mascot): a small, cute cartoon character with a big, perfectly round white head, no hair, large glossy black eyes, a small simple mouth and no nose; teal hoodie, orange baseball cap worn facing forward, sky-blue-and-white striped knitted scarf (he supports Argentina); small body, short arms, white hands, dark grey sneakers. Very expressive.
-
-START FRAME: A family dinner table at night: a big plate of rice, fish curry and dal in front of the MASCOT, family members around the table eating.
-
-MOTION: The MASCOT stares blankly into nothing, completely frozen, a small grey rain cloud floating above his head. A family member waves a hand in front of his face: no reaction. A fly lands on his cap: no reaction. Camera: slow push-in to his empty stare.
-
-FRAMING: keep the top 15% of the frame simple (sky, wall or ceiling) with no faces or important action, because a text label is added there later.
-
-SOUND: quiet dinner sounds, a single fly buzz; no music, no speech.
-
-AVOID: no text, letters, numbers or subtitles; no logos, crests, badges or flag emblems; no real people or celebrity look-alikes; no speech or lip-sync; no extra fingers or deformed hands; no changes to faces, colours or outfits between frames.
-```
-
-
-### Clip 4 (15-20 s): Team wins = 10 kg of sweets (punchline)
-
-Attach (optional, keeps the characters the same): your mascot image (mascot_ref.png)
-
-```
-Vertical 9:16, 1080x1920, 5 seconds. Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy short, no dialogue. Characters look clearly different from each other on purpose (different faces, body shapes, ages, skin tones and colours); the MASCOT is the only round-headed mascot character.
-
-Characters (create each one exactly as described; if a reference image or screenshot is attached, match it):
-- MASCOT (the channel's mascot): a small, cute cartoon character with a big, perfectly round white head, no hair, large glossy black eyes, a small simple mouth and no nose; teal hoodie, orange baseball cap worn facing forward, sky-blue-and-white striped knitted scarf (he supports Argentina); small body, short arms, white hands, dark grey sneakers. Very expressive.
-
-START FRAME: A sunny Bangladeshi lane; the MASCOT walks with a stack of white sweet boxes tied with string, taller than himself, grinning from ear to ear.
-
-MOTION: He happily hands out sweet boxes to everyone he passes, a rickshaw puller, a shopkeeper, kids, an old man, until only one box is left. He opens it for himself: it is empty. His smile freezes; a single cartoon tear. Camera: tracking shot, then a close-up of the empty box and his face. Hold the last frame.
-
-FRAMING: keep the top 15% of the frame simple (sky, wall or ceiling) with no faces or important action, because a text label is added there later.
-
-SOUND: happy street sounds, a box opening, then silence; no speech.
-
-AVOID: no text, letters, numbers or subtitles; no logos, crests, badges or flag emblems; no real people or celebrity look-alikes; no speech or lip-sync; no extra fingers or deformed hands; no changes to faces, colours or outfits between frames.
-```
-
-
----
-
-## Edit in CapCut
-
-### On-screen text (never in the AI prompt)
-
-| Time | Text | Where |
-|---|---|---|
-| 0-19 s | **FAN MATH:** | top, the whole video |
-| 0.5-5 s | **1 MATCH = 14 CUPS OF TEA ☕** | big, under the label |
-| 5-10 s | **1 GOAL = THE WHOLE NEIGHBORHOOD IN YOUR HOUSE** | big, under the label |
-| 10-15 s | **TEAM LOSES = 3 DAYS NO FOOD** | big, under the label |
-| 15-19 s | **TEAM WINS = 10 KG OF SWEETS… FOR EVERYONE ELSE** | big, under the label |
-
-
-Label style for the whole series: bold font, ALL CAPS, white text with a thick black outline, top of the screen, visible from the very first frame.
-
-
-### Sound effects
-
-| Time | Sound |
+| সমস্যা | যোগ করবে |
 |---|---|
-| 0 s | fast ticking + a cup clink for each new cup |
-| 5 s | door bang + a 'ding' when the equation appears |
-| 10 s | sad violin note |
-| 15 s | happy jingle |
-| 18 s | sad trombone 'wah wah' |
+| কাপগুলো এলোমেলো হলে | `Neat stacks of small glass tea cups.` |
+| প্রতিবেশীদের ভিড় বিশৃঙ্খল হলে | `About 15 neighbours, a wider shot.` |
+| লম্বা অঙ্কের লেখায় বানান ভুল হলে | `Spell every equation exactly as written, letter by letter, in large letters.` |
 
 
-**Music:** Light comedic ukulele loop; stop it for Clip 3 and come back at Clip 4. Use CapCut's library (tracks cleared for commercial use) or the YouTube Audio Library. Never a popular song: it gets muted or claimed.
+সব ভিডিওর সাধারণ সমস্যার সমাধান আছে `00_START_HERE.md`-তে (বাংলা উচ্চারণ, লেখার বানান, সাবটাইটেল)।
 
 
-### Editing tips for this video
-
-- Make each equation pop in with a small 'bounce' text animation exactly at the clip change.
-- Keep each equation on screen for the whole clip, so people can read it.
-- Speed Clip 1 to 1.2x if the time-lapse feels slow.
-
-
-**Loop:** The final frozen face flows back into the frozen, TV-glued face of Clip 1.
-
-
-### If the AI gets it wrong
-
-- If the clock shows numbers: add 'plain clock face, no numbers, no marks', or crop it out.
-- If the cups become a mess: ask for 'neat stacks of small glass tea cups'.
-- If the flood of neighbours is chaos: ask for 'about 15 neighbours' and a wider shot.
-
-
----
-
-## Post
+## পোস্ট
 
 |  |  |
 |---|---|
 | YouTube Shorts title | Football Fan Math 💀 |
-| YouTube description | 1 short line + #shorts #football #fanmath #funny #bangladesh #animation |
-| Facebook Reels caption | ফুটবল ভক্তদের অঙ্ক… মিলছে তো? 😂☕ #football #fanmath #funny #bangladesh #animation |
-| Pinned comment (YouTube) | What would you add to fan math? 😂 |
-| Pinned comment (Facebook) | তোমার ম্যাচে কত কাপ চা লাগে? ☕ |
-| Cover frame | about 4 s: the MASCOT surrounded by tea-cup towers. |
+| YouTube description | একটা ছোট লাইন + #shorts #football #fanmath #funny #bangladesh #animation |
+| Facebook caption | ফুটবল ভক্তদের অঙ্ক… মিলছে তো? 😂☕ #football #fanmath #funny #bangladesh #animation |
+| পিন করার কমেন্ট (YouTube) | What would you add to fan math? 😂 |
+| পিন করার কমেন্ট (Facebook) | তোমার এক ম্যাচে কত কাপ চা লাগে? ☕ |
+| কভার ছবি | ৫ সেকেন্ড: চায়ের কাপের টাওয়ারের মাঝে মাসকট |
 
 
-Do not write 'comment YES', 'like if', 'tag 3 friends' or 'share if': Facebook lowers the reach of posts that beg for engagement. A natural question, like the pinned comments above, is fine.
+“comment YES”, “like if”, “tag 3 friends”, “share if” এসব লিখবে না: Facebook এমন পোস্টের reach কমিয়ে দেয়। ওপরের মতো স্বাভাবিক প্রশ্ন ঠিক আছে।

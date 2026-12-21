@@ -1,237 +1,142 @@
 # 08 — BOYS vs GIRLS WATCHING A MATCH:
 
-**সংক্ষেপে:** ছেলেরা (মাসকট আর বাডি) পুরো ম্যাচ চিৎকার আর ঝগড়া করে, কাজিন শান্তভাবে চা খায় আর ফোন দেখে। শেষ মুহূর্তে সে না তাকিয়েই আঙুল তোলে, আর ঠিক তখনই গোল হয়। ছেলেরা হতবাক, সে চায়ে চুমুক দেয়।
+**কী হয়:** ৮৯ মিনিট, স্কোর ০-০। ছেলেরা (মাসকট আর বাডি) চিৎকার করে: “শুট কর!” “রেফারি কানা নাকি?!” কাজিন শান্তভাবে চা খায় আর ফোন দেখে। না তাকিয়েই বলে “এখন গোল হবে।” বাডি হাসে, আর ঠিক তখনই TV-তে গোল। ছেলেরা হাঁ, কাজিন চায়ে চুমুক দিয়ে বলে “বলছিলাম।”
+
+**মজাটা কোথায়:** ছেলেরা চিৎকার করেও কিছু বোঝে না, আর মেয়েটা না তাকিয়েই সব জানে। মেয়েরা বন্ধুদের ট্যাগ করবে (“এটা আমি”), ছেলেরা কমেন্টে তর্ক করবে।
 
 |  |  |
 |---|---|
-| Series | Football Fans: Bangladesh Edition (video 08 of 10) |
-| Length | about 18-19 s, 9:16, 1080x1920 |
-| Template | Boys vs Girls (like "Girls VS Boys Custom Cars", 72M views) |
-| Characters | MASCOT, BUDDY, COUSIN |
-| Reference images | Optional: your mascot image (mascot_ref.png). Everyone else is created by Muse from the description in the prompt. |
-| Why people will comment | Girls tag friends ('this is me'), boys argue; the twist is positive, so it gets shared rather than reported. |
+| সিরিজ | Football Fans: Bangladesh Edition (ভিডিও 08 / 10) |
+| দৈর্ঘ্য | ৩০ সেকেন্ড, 9:16 (1080x1920) |
+| ফরম্যাট | Boys vs Girls (Lugan3d-এর “Girls VS Boys Custom Cars”: ৭.২ কোটি view) |
+| চরিত্র | মাসকট, বাডি, কাজিন (অ্যানিমে স্টাইল), ধারাভাষ্যকার (শুধু গলা) |
+| কথা আর লেখা | চরিত্ররা বাংলায়, ধারাভাষ্য ইংরেজিতে। লেখা ইংরেজিতে। |
+| ছবি attach | ঐচ্ছিক: মাসকটের ছবি (mascot_ref.png) |
+| prompt-এর দৈর্ঘ্য | 6,023 অক্ষর |
 
 
-## How to make this video
+## Muse-এ যেভাবে বানাবে
 
-1. **No reference images are needed:** every character is described inside the prompt, and Muse creates them from the text. Optional: attach your mascot image (mascot_ref.png) so the MASCOT matches your earlier videos.
-2. **Try Option A first:** paste the MASTER PROMPT into Muse AI and generate the whole video. Make 2-3 versions.
-3. Watch the best version with the checklist in `00_START_HERE.md`. If one shot is weak (face changed, broken hands, random text), regenerate **only that shot** with its clip prompt from Option B. Attach screenshots of the characters from your Option A video, so they look the same, and swap the shot in CapCut.
-4. If Muse cannot make the whole video in one go, make all the clips with Option B: make Clip 1 first, then attach screenshots of its characters to the next clips. Best results: first make the START FRAME as an image, then animate it with the MOTION text (image-to-video).
-5. Edit in CapCut with the tables below (text, sound, music), then post with the captions at the end.
+1. Muse-এ Video বেছে নাও: **9:16, 30 সেকেন্ড**, সবচেয়ে বেশি কোয়ালিটি, **সাউন্ড চালু**। “Enhance prompt” বা “Magic prompt” ধরনের অপশন থাকলে বন্ধ রাখো।
+2. ঐচ্ছিক: মাসকটের ছবি `mascot_ref.png` attach করো, তাহলে মাসকট সব ভিডিওতে একই রকম থাকবে (ছবিটা কীভাবে পাবে: `00_START_HERE.md`)।
+3. নিচের **PROMPT** বক্সের পুরো লেখা কপি করে Muse-এ paste করো। শেষের `ENDING` অংশটা এসেছে কিনা দেখে নাও।
+4. Generate করো। ২-৩টা version বানিয়ে সবচেয়ে ভালোটা রাখো।
+5. নিচের চেকলিস্ট মিলিয়ে দেখো। কিছু ভুল হলে “ভুল হলে” টেবিলের ইংরেজি লাইনটা prompt-এর একদম শেষে যোগ করে আবার বানাও।
 
 
----
-
-## Option A: MASTER PROMPT (try this first)
-
-Attach (optional): your mascot image (mascot_ref.png). Every other character is created from the description.
+## PROMPT (পুরোটা কপি করে Muse-এ দেবে)
 
 ```
-Create a 20-second vertical 9:16 (1080x1920) full-screen comedy short for YouTube Shorts and Facebook Reels. No dialogue.
+Create a complete 30-second vertical 9:16 (1080x1920) animated comedy short, ready to post: picture, character voices with lip-sync, TV commentary, on-screen text, music and sound effects.
 
-WHAT HAPPENS (the joke)
-Boys versus girls watching a match: the MASCOT and BUDDY scream, argue and throw popcorn; COUSIN sits calmly, sipping tea and scrolling her phone. In the last moment, without looking up, she raises one finger toward the TV, and a goal happens exactly then. The boys stare at her in shock; she sips her tea with a tiny smug smile.
+STORY (the viewer must understand this)
+89 minutes, still 0-0. The MASCOT and BUDDY scream at the TV and throw popcorn; COUSIN sits calmly sipping milk tea and scrolling her phone. Without looking up she says a goal is coming now; BUDDY laughs, and a goal happens exactly then. The boys stare at her in shock; she sips her tea: 'told you'. The viewer must understand: the loud boys know nothing, the calm girl knew everything without even watching.
 
 STYLE
-Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy timing: quick setup, clear punchline. Start mid-action in the very first frame (no slow intro). A camera move or a cut every 2-3 seconds, no static frames, no intro card, no logo. Every shot shows ONE clear action, so the joke works with the sound off. Characters look clearly different from each other on purpose (different faces, body shapes, ages, skin tones and colours); the MASCOT is the only round-headed mascot character.
+Stylized 3D cartoon animation (Pixar-like): bright colours, soft cinematic light, big readable expressions, lively motion, quick comedy timing, a cut or camera move every 2-4 seconds, no intro card, no logo. Characters look clearly different from each other on purpose; the MASCOT is the only round-headed mascot.
 
-CHARACTERS (create each one exactly as described and keep them identical in every shot; if a reference image is attached, match it)
-- MASCOT (the channel's mascot): a small, cute cartoon character with a big, perfectly round white head, no hair, large glossy black eyes, a small simple mouth and no nose; teal hoodie, orange baseball cap worn facing forward, sky-blue-and-white striped knitted scarf (he supports Argentina); small body, short arms, white hands, dark grey sneakers. Very expressive.
-- BUDDY (the MASCOT's next-door neighbour, best friend and football rival): a tall, chubby young Bangladeshi man in Pixar-like 3D style, much bigger than the MASCOT; warm brown skin, round cheeks, a big mop of curly black hair, a thin moustache, a wide grin with a small gap between his front teeth; bright yellow football shirt with a green collar (no logo, no number), green-and-yellow striped scarf, dark green shorts, rubber sandals. Loud, cheeky and confident (he supports Brazil).
-- COUSIN (the MASCOT's cousin): a teenage girl drawn in a cute anime style, different from everyone else on purpose: big sparkling anime eyes, a soft blush on her cheeks, a long black braid with a pink hair clip, an oversized pink hoodie, light-blue jeans, white sneakers, always holding a small glass cup of milk tea. Calm, cool and a little smug.
+CHARACTERS (keep each one identical in every shot; match any attached reference image)
+- MASCOT (Argentina fan): small cute cartoon character, big perfectly round white head, no hair, large glossy black eyes, small expressive mouth, no nose; teal hoodie, orange cap facing forward, sky-blue-and-white striped scarf; short arms, small white hands, dark grey sneakers. Voice: bright, cheeky, slightly squeaky young male.
+- BUDDY (the MASCOT's neighbour and best friend, Brazil fan): tall, chubby young Bangladeshi man, much bigger than the MASCOT; warm brown skin, round cheeks, big mop of curly black hair, thin moustache, wide gap-toothed grin; bright yellow football shirt with green collar (no logo, no number), green-and-yellow scarf, dark green shorts, sandals. Voice: loud, deep, jolly.
+- COUSIN (the MASCOT's cousin): teenage girl drawn in a cute ANIME style on purpose: big sparkling anime eyes, soft blush, long black braid with a pink clip, oversized pink hoodie, light-blue jeans, white sneakers, always holding a small glass of milk tea; calm, cool, a little smug. Voice: calm, slightly bored teenage girl.
 
-RULES
-- TV and phone screens always face away from the camera: we only see their coloured glow on the faces. Never show football footage.
-- Football shirts, scarves and banners are plain colours or plain stripes only: no logos, crests, numbers, names, sun or globe symbols.
-- No text, letters, numbers, subtitles or signs anywhere in the image (they are added later in editing).
-- No real people, real players or celebrity look-alikes. No famous landmarks.
-- Framing: Keep the top 15% of the frame simple (sky, wall or ceiling) with no faces or important action, because a text label is added there later.
-- Friendly, warm humour. Nobody gets hurt.
-- At most 3 characters in a shot.
-- The girl is cool and confident; she is never mocked.
-- The COUSIN is drawn in a cute anime style on purpose; the boys keep their own looks.
+VOICES AND LANGUAGE
+- Bangladeshi characters speak Bangla (natural Bangladeshi accent), exactly as written in Bengali script. The English in [brackets] is only the meaning: never say or show it.
+- The TV COMMENTATOR speaks English from the TV, excited like a real broadcast.
+- Clear lip-sync; voices always louder than the music; no subtitles.
+
+ON-SCREEN TEXT (the only text in the video)
+- Style: bold white capital letters with a thick black outline, large and easy to read, like a viral Shorts caption; spelled exactly as written; never cut off.
+- Title at the top centre for the whole video: "BOYS vs GIRLS WATCHING A MATCH"
+- Captions appear just under the title; each one replaces the previous one.
 
 SHOT LIST (cut on these times)
-0-5 s  BOYS:. An evening living room; the MASCOT and BUDDY stand in front of the sofa facing a TV that faces away from the camera, popcorn scattered everywhere. Total chaos: the two boys shout at the TV, jump, grab their heads, argue face to face, popcorn flying from their hands. Camera: handheld, energetic medium shot.
+SHOT 1 (0-4 s): 89 MINUTES
+Picture: Full-screen TV broadcast: tense play between ARGENTINA (sky-blue-and-white stripes) and BRAZIL (yellow). Score bar: "ARG 0-0 BRA 89:00".
+Voice: TV COMMENTATOR (English, tense): "Eighty-nine minutes... still nothing!"
+Sound: a nervous crowd.
 
-5-10 s  GIRLS:. At the far end of the same sofa COUSIN sits calmly with crossed legs, a cup of tea in one hand and a phone in the other (we don't see the screen). She sips her tea slowly, totally unbothered, while popcorn flies past her head and the boys' arms wave in the blurry background. She doesn't even blink. Camera: calm, static medium shot, a peaceful contrast to the chaos behind her.
+SHOT 2 (4-10 s): BOYS
+Picture: Evening living room: the MASCOT and BUDDY stand in front of the sofa shouting at the TV, jumping, grabbing their heads, arguing face to face, popcorn flying. Handheld, energetic.
+Voice: MASCOT (Bangla, yelling at the TV): "শুট কর! শুট!" [Shoot! Shoot!]
+Voice: BUDDY (Bangla, outraged): "রেফারি কানা নাকি?!" [Is the referee blind?!]
+Text: Caption: "BOYS:".
+Sound: loud rock drums, popcorn crunch.
 
-10-15 s  THE CALL. The boys lie on the floor in despair, hands over their faces; COUSIN is still on the sofa with her tea. Without looking up from her phone, COUSIN calmly raises one finger toward the TV. The boys slowly lift their heads and stare at her, confused. Camera: slow push-in on her raised finger.
+SHOT 3 (10-15 s): GIRLS
+Picture: Hard cut to calm: at the end of the same sofa COUSIN sits cross-legged with a glass of milk tea and her phone (screen not visible), sipping slowly, unbothered, while popcorn flies past her head and the boys blur in the background.
+Text: Caption: "GIRLS:".
+Sound: a record scratch, then calm lo-fi music and a peaceful sip; the boys' shouting muffled.
 
-15-20 s  SHE KNEW (PUNCHLINE). The same room; the boys on the floor staring at COUSIN, the TV glow on their faces. The TV glow flashes bright: a goal, exactly as she predicted. The boys' jaws drop; they slowly turn from the TV to her. COUSIN takes a calm sip of tea and gives a tiny smug smile, still looking at her phone. Camera: push-in on her smile. Hold the last frame.
+SHOT 4 (15-20 s): THE CALL
+Picture: The boys lie on the floor in despair. COUSIN, eyes still on her phone, calmly raises one index finger toward the TV, like saying 'wait'. The boys look at her; BUDDY snorts with laughter. Slow push-in on her finger.
+Voice: COUSIN (Bangla, calm, bored): "এখন গোল হবে।" [A goal is coming now.]
+Voice: BUDDY (Bangla, laughing): "হাহ! সত্যি?" [Ha! Really?]
+Sound: a soft 'ting'.
 
-SOUND (only if the tool makes audio)
-No speech and no music. Natural sounds only: wordless shouting, popcorn crunch; a peaceful sip, muffled shouting in the distance; silence, one soft 'ting'; a distant crowd roar from the TV, then silence and a sip.
+SHOT 5 (20-25 s): GOAL
+Picture: The TV shows a striker scoring in the last second. The boys' jaws drop; they slowly turn their heads from the TV to her. Score bar: "ARG 1-0 BRA 90:00".
+Voice: TV COMMENTATOR (English, screaming): "GOAL! In the very last minute!"
+Sound: a crowd roar from the TV, then a boom hit.
+
+SHOT 6 (25-30 s): SHE KNEW
+Picture: COUSIN takes a calm sip and gives a tiny smug smile, still looking at her phone; the boys stare, frozen, popcorn falling from their hands. Push-in on her smile; hold the last frame.
+Voice: COUSIN (Bangla, calm, after the sip): "বলছিলাম।" [Told you.]
+Text: Big centre text: "SHE DIDN'T EVEN LOOK".
+Sound: a loud, slow sip, then silence.
+
+FOOTBALL ON TV
+Any match on a screen is a simple stylized cartoon broadcast: night stadium, big crowd, generic cartoon players without real faces. ARGENTINA wears sky-blue-and-white vertical stripes, BRAZIL yellow with green trim. No logos, crests or shirt numbers. The score bar shows only the score given in the shot.
+
+RULES
+- No other text, letters, numbers, signs or logos anywhere (walls, shirts, banners, phone screens).
+- No real people, real players or celebrity look-alikes; no famous landmarks.
+- Keep faces and key action out of the top 15% of the frame (the title area).
+- Friendly humour; nobody gets hurt.
+- At most 3 characters in a shot.
+- The girl is cool and confident; the joke is on the boys.
+- The COUSIN is drawn in a cute anime style on purpose; the boys keep their own looks.
+
+MUSIC
+Loud rock drums with the boys, calm lo-fi with the girl, silence at the end except the sip. Original music, no famous songs.
 
 ENDING
-It ends on her calm sip, and restarts on the boys' chaos: the contrast makes people watch again.
+End on her calm sip; the video loops back to the tense TV and the boys' chaos.
 ```
 
 
----
+## ভিডিও বানানোর পর চেক করো
 
-## Option B: clip-by-clip prompts (to fix one shot, or if Option A does not work)
-
-If Muse has a separate *negative prompt* box, move the AVOID line there.
-
-
-### Clip 1 (0-5 s): Boys:
-
-Attach (optional, keeps the characters the same): your mascot image (mascot_ref.png); a screenshot of BUDDY from your Option A video (or their reference image, if you made one)
-
-```
-Vertical 9:16, 1080x1920, 5 seconds. Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy short, no dialogue. Characters look clearly different from each other on purpose (different faces, body shapes, ages, skin tones and colours); the MASCOT is the only round-headed mascot character.
-
-Characters (create each one exactly as described; if a reference image or screenshot is attached, match it):
-- MASCOT (the channel's mascot): a small, cute cartoon character with a big, perfectly round white head, no hair, large glossy black eyes, a small simple mouth and no nose; teal hoodie, orange baseball cap worn facing forward, sky-blue-and-white striped knitted scarf (he supports Argentina); small body, short arms, white hands, dark grey sneakers. Very expressive.
-- BUDDY (the MASCOT's next-door neighbour, best friend and football rival): a tall, chubby young Bangladeshi man in Pixar-like 3D style, much bigger than the MASCOT; warm brown skin, round cheeks, a big mop of curly black hair, a thin moustache, a wide grin with a small gap between his front teeth; bright yellow football shirt with a green collar (no logo, no number), green-and-yellow striped scarf, dark green shorts, rubber sandals. Loud, cheeky and confident (he supports Brazil).
-
-START FRAME: An evening living room; the MASCOT and BUDDY stand in front of the sofa facing a TV that faces away from the camera, popcorn scattered everywhere.
-
-MOTION: Total chaos: the two boys shout at the TV, jump, grab their heads, argue face to face, popcorn flying from their hands. Camera: handheld, energetic medium shot.
-
-FRAMING: keep the top 15% of the frame simple (sky, wall or ceiling) with no faces or important action, because a text label is added there later.
-
-SOUND: wordless shouting, popcorn crunch; no music.
-
-AVOID: no text, letters, numbers or subtitles; no logos, crests, badges or flag emblems; no real people or celebrity look-alikes; no speech or lip-sync; no extra fingers or deformed hands; no changes to faces, colours or outfits between frames.
-```
+- [ ] সব লেখার বানান ঠিক: `BOYS vs GIRLS WATCHING A MATCH`, `BOYS:`, `GIRLS:`, `SHE DIDN'T EVEN LOOK`
+- [ ] TV-তে খেলা আর স্কোর পরিষ্কার দেখা যায়: `ARG 0-0 BRA 89:00`, `ARG 1-0 BRA 90:00`
+- [ ] বাংলা কথাগুলো পরিষ্কার শোনা যায় আর ঠোঁট মেলে: “শুট কর! শুট!”, “রেফারি কানা নাকি?!”, “এখন গোল হবে।”, “হাহ! সত্যি?”, “বলছিলাম।”
+- [ ] কাজিন পুরো ভিডিওতে অ্যানিমে স্টাইলেই থাকে
+- [ ] চরিত্রের চেহারা শুরু থেকে শেষ পর্যন্ত একই; হাত-আঙুল ঠিক; কোথাও লোগো, জার্সি নম্বর বা আসল খেলোয়াড়ের মুখ নেই
+- [ ] ব্র্যাকেটের ইংরেজি অর্থ কেউ বলে না, স্ক্রিনেও আসে না
 
 
-### Clip 2 (5-10 s): Girls:
+## ভুল হলে (ইংরেজি লাইনটা prompt-এর একদম শেষে যোগ করে আবার বানাও)
 
-Attach (optional, keeps the characters the same): a screenshot of COUSIN from your Option A video (or their reference image, if you made one)
-
-```
-Vertical 9:16, 1080x1920, 5 seconds. Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy short, no dialogue. Characters look clearly different from each other on purpose (different faces, body shapes, ages, skin tones and colours); the MASCOT is the only round-headed mascot character.
-
-Characters (create each one exactly as described; if a reference image or screenshot is attached, match it):
-- COUSIN (the MASCOT's cousin): a teenage girl drawn in a cute anime style, different from everyone else on purpose: big sparkling anime eyes, a soft blush on her cheeks, a long black braid with a pink hair clip, an oversized pink hoodie, light-blue jeans, white sneakers, always holding a small glass cup of milk tea. Calm, cool and a little smug.
-
-START FRAME: At the far end of the same sofa COUSIN sits calmly with crossed legs, a cup of tea in one hand and a phone in the other (we don't see the screen).
-
-MOTION: She sips her tea slowly, totally unbothered, while popcorn flies past her head and the boys' arms wave in the blurry background. She doesn't even blink. Camera: calm, static medium shot, a peaceful contrast to the chaos behind her.
-
-FRAMING: keep the top 15% of the frame simple (sky, wall or ceiling) with no faces or important action, because a text label is added there later.
-
-SOUND: a peaceful sip, muffled shouting in the distance; no music.
-
-AVOID: no text, letters, numbers or subtitles; no logos, crests, badges or flag emblems; no real people or celebrity look-alikes; no speech or lip-sync; no extra fingers or deformed hands; no changes to faces, colours or outfits between frames.
-```
-
-
-### Clip 3 (10-15 s): The call
-
-Attach (optional, keeps the characters the same): your mascot image (mascot_ref.png); a screenshot of BUDDY and COUSIN from your Option A video (or their reference image, if you made one)
-
-```
-Vertical 9:16, 1080x1920, 5 seconds. Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy short, no dialogue. Characters look clearly different from each other on purpose (different faces, body shapes, ages, skin tones and colours); the MASCOT is the only round-headed mascot character.
-
-Characters (create each one exactly as described; if a reference image or screenshot is attached, match it):
-- MASCOT (the channel's mascot): a small, cute cartoon character with a big, perfectly round white head, no hair, large glossy black eyes, a small simple mouth and no nose; teal hoodie, orange baseball cap worn facing forward, sky-blue-and-white striped knitted scarf (he supports Argentina); small body, short arms, white hands, dark grey sneakers. Very expressive.
-- BUDDY (the MASCOT's next-door neighbour, best friend and football rival): a tall, chubby young Bangladeshi man in Pixar-like 3D style, much bigger than the MASCOT; warm brown skin, round cheeks, a big mop of curly black hair, a thin moustache, a wide grin with a small gap between his front teeth; bright yellow football shirt with a green collar (no logo, no number), green-and-yellow striped scarf, dark green shorts, rubber sandals. Loud, cheeky and confident (he supports Brazil).
-- COUSIN (the MASCOT's cousin): a teenage girl drawn in a cute anime style, different from everyone else on purpose: big sparkling anime eyes, a soft blush on her cheeks, a long black braid with a pink hair clip, an oversized pink hoodie, light-blue jeans, white sneakers, always holding a small glass cup of milk tea. Calm, cool and a little smug.
-
-START FRAME: The boys lie on the floor in despair, hands over their faces; COUSIN is still on the sofa with her tea.
-
-MOTION: Without looking up from her phone, COUSIN calmly raises one finger toward the TV. The boys slowly lift their heads and stare at her, confused. Camera: slow push-in on her raised finger.
-
-FRAMING: keep the top 15% of the frame simple (sky, wall or ceiling) with no faces or important action, because a text label is added there later.
-
-SOUND: silence, one soft 'ting'; no music, no speech.
-
-AVOID: no text, letters, numbers or subtitles; no logos, crests, badges or flag emblems; no real people or celebrity look-alikes; no speech or lip-sync; no extra fingers or deformed hands; no changes to faces, colours or outfits between frames.
-```
-
-
-### Clip 4 (15-20 s): She knew (punchline)
-
-Attach (optional, keeps the characters the same): your mascot image (mascot_ref.png); a screenshot of BUDDY and COUSIN from your Option A video (or their reference image, if you made one)
-
-```
-Vertical 9:16, 1080x1920, 5 seconds. Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy short, no dialogue. Characters look clearly different from each other on purpose (different faces, body shapes, ages, skin tones and colours); the MASCOT is the only round-headed mascot character.
-
-Characters (create each one exactly as described; if a reference image or screenshot is attached, match it):
-- MASCOT (the channel's mascot): a small, cute cartoon character with a big, perfectly round white head, no hair, large glossy black eyes, a small simple mouth and no nose; teal hoodie, orange baseball cap worn facing forward, sky-blue-and-white striped knitted scarf (he supports Argentina); small body, short arms, white hands, dark grey sneakers. Very expressive.
-- BUDDY (the MASCOT's next-door neighbour, best friend and football rival): a tall, chubby young Bangladeshi man in Pixar-like 3D style, much bigger than the MASCOT; warm brown skin, round cheeks, a big mop of curly black hair, a thin moustache, a wide grin with a small gap between his front teeth; bright yellow football shirt with a green collar (no logo, no number), green-and-yellow striped scarf, dark green shorts, rubber sandals. Loud, cheeky and confident (he supports Brazil).
-- COUSIN (the MASCOT's cousin): a teenage girl drawn in a cute anime style, different from everyone else on purpose: big sparkling anime eyes, a soft blush on her cheeks, a long black braid with a pink hair clip, an oversized pink hoodie, light-blue jeans, white sneakers, always holding a small glass cup of milk tea. Calm, cool and a little smug.
-
-START FRAME: The same room; the boys on the floor staring at COUSIN, the TV glow on their faces.
-
-MOTION: The TV glow flashes bright: a goal, exactly as she predicted. The boys' jaws drop; they slowly turn from the TV to her. COUSIN takes a calm sip of tea and gives a tiny smug smile, still looking at her phone. Camera: push-in on her smile. Hold the last frame.
-
-FRAMING: keep the top 15% of the frame simple (sky, wall or ceiling) with no faces or important action, because a text label is added there later.
-
-SOUND: a distant crowd roar from the TV, then silence and a sip; no music, no speech.
-
-AVOID: no text, letters, numbers or subtitles; no logos, crests, badges or flag emblems; no real people or celebrity look-alikes; no speech or lip-sync; no extra fingers or deformed hands; no changes to faces, colours or outfits between frames.
-```
-
-
----
-
-## Edit in CapCut
-
-### On-screen text (never in the AI prompt)
-
-| Time | Text | Where |
-|---|---|---|
-| 0-19 s | **BOYS vs GIRLS WATCHING A MATCH:** | top, the whole video |
-| 0-5 s | **boys:** | small subtitle |
-| 5-10 s | **girls:** | small subtitle |
-| 11-14 s | ***calls it*** | small subtitle |
-| 16-19 s | **she knew 😌** | small subtitle |
-
-
-Label style for the whole series: bold font, ALL CAPS, white text with a thick black outline, top of the screen, visible from the very first frame.
-
-
-### Sound effects
-
-| Time | Sound |
+| সমস্যা | যোগ করবে |
 |---|---|
-| 0 s | loud chaotic sounds |
-| 5 s | record scratch, then calm lo-fi |
-| 11 s | 'ting' |
-| 15 s | crowd roar |
-| 16 s | boom hit |
-| 18 s | a loud, slow sip |
+| কাজিনকে Pixar-এর মেয়ের মতো দেখালে | `COUSIN is drawn in a cute anime style: big sparkling anime eyes, soft blush.` |
+| তিনজন একসাথে থাকলে মুখ ভেঙে গেলে | `Show COUSIN alone and the boys alone, and cut between them.` |
+| আঙুল তোলাটা অভদ্র দেখালে | `She raises her index finger, like saying 'wait'.` |
 
 
-**Music:** Loud rock percussion 0-5 s; calm lo-fi 5-15 s; silence at the end except the sip. Use CapCut's library (tracks cleared for commercial use) or the YouTube Audio Library. Never a popular song: it gets muted or claimed.
+সব ভিডিওর সাধারণ সমস্যার সমাধান আছে `00_START_HERE.md`-তে (বাংলা উচ্চারণ, লেখার বানান, সাবটাইটেল)।
 
 
-### Editing tips for this video
-
-- The hard cut from chaos (0-5 s) to calm (5 s) is the hook: make it a clean, sudden cut.
-- Lower the boys' sound to 30% during Clip 2 so the sip stands out.
-- If three characters in one shot look bad, cut between single shots of her and of the boys.
-
-
-**Loop:** It ends on her calm sip, and restarts on the boys' chaos: the contrast makes people watch again.
-
-
-### If the AI gets it wrong
-
-- If COUSIN looks different between clips: attach a screenshot of her from your Option A video and repeat 'cute anime style, long black braid, pink hoodie'.
-- If she turns into a 3D Pixar girl: add 'drawn in a cute anime style, big sparkling anime eyes, soft blush'.
-- If three characters break the faces: generate her alone and the boys alone and cut between them.
-- If the finger gesture looks rude: add 'she raises her index finger, like saying wait'.
-
-
----
-
-## Post
+## পোস্ট
 
 |  |  |
 |---|---|
 | YouTube Shorts title | Boys vs Girls Watching a Match 💀 |
-| YouTube description | 1 short line + #shorts #boysvsgirls #football #funny #relatable #animation |
-| Facebook Reels caption | ছেলেরা চিৎকার করে, মেয়েরা… সব জানে 😌☕ #boysvsgirls #football #funny #relatable #animation |
-| Pinned comment (YouTube) | Who's the real football expert in your house? 😌 |
-| Pinned comment (Facebook) | তোমার বাসায় সবচেয়ে বড় ফুটবল এক্সপার্ট কে? 😄 |
-| Cover frame | about 6 s: the calm COUSIN with tea, the chaos blurry behind her. |
+| YouTube description | একটা ছোট লাইন + #shorts #boysvsgirls #football #funny #relatable #animation |
+| Facebook caption | ছেলেরা চিৎকার করে, মেয়েরা… সব জানে 😌☕ #boysvsgirls #football #funny #relatable #animation |
+| পিন করার কমেন্ট (YouTube) | Who's the real football expert in your house? 😌 |
+| পিন করার কমেন্ট (Facebook) | তোমার বাসায় সবচেয়ে বড় ফুটবল এক্সপার্ট কে? 😄 |
+| কভার ছবি | ১২ সেকেন্ড: চা হাতে শান্ত কাজিন, পেছনে ঝাপসা হইচই |
 
 
-Do not write 'comment YES', 'like if', 'tag 3 friends' or 'share if': Facebook lowers the reach of posts that beg for engagement. A natural question, like the pinned comments above, is fine.
+“comment YES”, “like if”, “tag 3 friends”, “share if” এসব লিখবে না: Facebook এমন পোস্টের reach কমিয়ে দেয়। ওপরের মতো স্বাভাবিক প্রশ্ন ঠিক আছে।

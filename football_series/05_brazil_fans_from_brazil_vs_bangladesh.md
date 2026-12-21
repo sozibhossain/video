@@ -1,257 +1,143 @@
-# 05 — BRAZIL FANS FROM: 🇧🇷 vs 🇧🇩
+# 05 — BRAZIL FANS FROM: BRAZIL 🇧🇷 vs BANGLADESH 🇧🇩
 
-**সংক্ষেপে:** ব্রাজিলের আসল ভক্ত রাস্তায় ঢোল বাজিয়ে নাচে, কিন্তু বাংলাদেশের ব্রাজিল ভক্ত (বাডি) পুরো গ্রাম নিয়ে হাঁড়ি-পাতিল বাজিয়ে মিছিল করে। শেষে ব্রাজিলিয়ান ভক্তও সেই নাচ শুরু করে, আর মাসকট জানালা থেকে বিরক্ত হয়ে পর্দা টেনে দেয়।
+**কী হয়:** একই গোল, দুই দেশ (ভিডিও 01-এর ব্রাজিল পর্ব)। TV-তে ব্রাজিলের গোল। ব্রাজিলে এক দাদু ঢোল বাজিয়ে নাচে। আর বাংলাদেশে বাডির পুরো গ্রাম হাঁড়ি-পাতিল বাজিয়ে মিছিল করে। দাদু ফোনে এটা দেখে নিজেও হাঁড়ি বাজানো শুরু করে। শেষে মাসকট (আর্জেন্টিনার ভক্ত) জানালা থেকে বিরক্ত হয়ে বলে “আবার শুরু হইছে…” আর পর্দা টেনে দেয়।
+
+**মজাটা কোথায়:** ব্রাজিল ভক্তরা নিজেদের পর্ব পায়, ব্রাজিলের দর্শকও মজা পাবে। শেষে মাসকটের বিরক্ত মুখ আর্জেন্টিনা-ব্রাজিলের খুনসুটি চালু রাখে, তাই দুই দলের ভক্তই কমেন্টে ঝগড়া (মজার) করবে।
 
 |  |  |
 |---|---|
-| Series | Football Fans: Bangladesh Edition (video 05 of 10) |
-| Length | about 20-22 s, 9:16, 1080x1920 |
-| Template | Country comparison, "X FROM:" (the sequel to Video 01) |
-| Characters | BRAZILIAN FAN, BUDDY, NEIGHBOURS, MASCOT |
-| Reference images | Optional: your mascot image (mascot_ref.png). Everyone else is created by Muse from the description in the prompt. |
-| Why people will comment | Brazil supporters in Bangladesh get their own episode; Brazilian viewers react; the MASCOT cameo keeps the rivalry going. |
+| সিরিজ | Football Fans: Bangladesh Edition (ভিডিও 05 / 10) |
+| দৈর্ঘ্য | ৩০ সেকেন্ড, 9:16 (1080x1920) |
+| ফরম্যাট | দুই দেশের তুলনা, ভিডিও 01-এর ব্রাজিল পর্ব |
+| চরিত্র | ব্রাজিলিয়ান দাদু, বাডি, প্রতিবেশীরা, মাসকট, ধারাভাষ্যকার (শুধু গলা) |
+| কথা আর লেখা | চরিত্ররা বাংলায়, ব্রাজিলিয়ান দাদু পর্তুগিজে, ধারাভাষ্য ইংরেজিতে। লেখা ইংরেজিতে। |
+| ছবি attach | ঐচ্ছিক: মাসকটের ছবি (mascot_ref.png) |
+| prompt-এর দৈর্ঘ্য | 6,647 অক্ষর |
 
 
-## How to make this video
+## Muse-এ যেভাবে বানাবে
 
-1. **No reference images are needed:** every character is described inside the prompt, and Muse creates them from the text. Optional: attach your mascot image (mascot_ref.png) so the MASCOT matches your earlier videos.
-2. **Try Option A first:** paste the MASTER PROMPT into Muse AI and generate the whole video. Make 2-3 versions.
-3. Watch the best version with the checklist in `00_START_HERE.md`. If one shot is weak (face changed, broken hands, random text), regenerate **only that shot** with its clip prompt from Option B. Attach screenshots of the characters from your Option A video, so they look the same, and swap the shot in CapCut.
-4. If Muse cannot make the whole video in one go, make all the clips with Option B: make Clip 1 first, then attach screenshots of its characters to the next clips. Best results: first make the START FRAME as an image, then animate it with the MOTION text (image-to-video).
-5. Edit in CapCut with the tables below (text, sound, music), then post with the captions at the end.
+1. Muse-এ Video বেছে নাও: **9:16, 30 সেকেন্ড**, সবচেয়ে বেশি কোয়ালিটি, **সাউন্ড চালু**। “Enhance prompt” বা “Magic prompt” ধরনের অপশন থাকলে বন্ধ রাখো।
+2. ঐচ্ছিক: মাসকটের ছবি `mascot_ref.png` attach করো, তাহলে মাসকট সব ভিডিওতে একই রকম থাকবে (ছবিটা কীভাবে পাবে: `00_START_HERE.md`)।
+3. নিচের **PROMPT** বক্সের পুরো লেখা কপি করে Muse-এ paste করো। শেষের `ENDING` অংশটা এসেছে কিনা দেখে নাও।
+4. Generate করো। ২-৩টা version বানিয়ে সবচেয়ে ভালোটা রাখো।
+5. নিচের চেকলিস্ট মিলিয়ে দেখো। কিছু ভুল হলে “ভুল হলে” টেবিলের ইংরেজি লাইনটা prompt-এর একদম শেষে যোগ করে আবার বানাও।
 
 
----
-
-## Option A: MASTER PROMPT (try this first)
-
-Attach (optional): your mascot image (mascot_ref.png). Every other character is created from the description.
+## PROMPT (পুরোটা কপি করে Muse-এ দেবে)
 
 ```
-Create a 23-second vertical 9:16 (1080x1920) full-screen comedy short for YouTube Shorts and Facebook Reels. No dialogue.
+Create a complete 30-second vertical 9:16 (1080x1920) animated comedy short, ready to post: picture, character voices with lip-sync, TV commentary, on-screen text, music and sound effects.
 
-WHAT HAPPENS (the joke)
-Same team, two countries. A fan in Brazil celebrates a goal with a drum and a samba step in a colourful street. Then we see BUDDY in a Bangladeshi village: his house is painted yellow and green, a giant banner covers a rice field, and when the goal comes the whole village parades down the road banging pots and pans. The Brazilian fan sees it on his phone and starts copying the pot-banging dance. Last beat: the MASCOT, an Argentina fan, watches the parade from his window, unimpressed, and closes the curtain.
+STORY (the viewer must understand this)
+Same goal, two countries. Brazil scores on TV. In Brazil, an old fan celebrates with his drum. In Bangladesh, BUDDY's whole village celebrates the same goal with a huge pot-and-pan parade. The Brazilian fan sees it on his phone and starts copying it. Last beat: the MASCOT, an Argentina fan, watches the parade from his window and closes the curtain. The viewer must understand: Bangladesh celebrates Brazil even more wildly than Brazil.
 
 STYLE
-Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy timing: quick setup, clear punchline. Start mid-action in the very first frame (no slow intro). A camera move or a cut every 2-3 seconds, no static frames, no intro card, no logo. Every shot shows ONE clear action, so the joke works with the sound off. Characters look clearly different from each other on purpose (different faces, body shapes, ages, skin tones and colours); the MASCOT is the only round-headed mascot character.
+Stylized 3D cartoon animation (Pixar-like): bright colours, soft cinematic light, big readable expressions, lively motion, quick comedy timing, a cut or camera move every 2-4 seconds, no intro card, no logo. Characters look clearly different from each other on purpose; the MASCOT is the only round-headed mascot.
 
-CHARACTERS (create each one exactly as described and keep them identical in every shot; if a reference image is attached, match it)
-- BRAZILIAN FAN (a one-off character): a short, round, cheerful old grandpa in Pixar-like 3D style; tan skin, white curly hair, bushy white eyebrows, a straw hat, plain yellow shirt with a green collar (no logo, no number), a small hand drum on a strap. Full of energy, dances like a young man. An ordinary fictional man, not a real person.
-- BUDDY (the MASCOT's next-door neighbour, best friend and football rival): a tall, chubby young Bangladeshi man in Pixar-like 3D style, much bigger than the MASCOT; warm brown skin, round cheeks, a big mop of curly black hair, a thin moustache, a wide grin with a small gap between his front teeth; bright yellow football shirt with a green collar (no logo, no number), green-and-yellow striped scarf, dark green shorts, rubber sandals. Loud, cheeky and confident (he supports Brazil).
-- NEIGHBOURS (background crowd): a lively mix of Bangladeshi people in Pixar-like 3D style, every one different: a tiny grandmother in a white saree, a big-bellied uncle in a checked lungi and vest, a skinny teenager with spiky hair, aunties in colourful salwar kameez, little kids; warm brown skin tones.
-- MASCOT (the channel's mascot): a small, cute cartoon character with a big, perfectly round white head, no hair, large glossy black eyes, a small simple mouth and no nose; teal hoodie, orange baseball cap worn facing forward, sky-blue-and-white striped knitted scarf (he supports Argentina); small body, short arms, white hands, dark grey sneakers. Very expressive.
+CHARACTERS (keep each one identical in every shot; match any attached reference image)
+- BRAZILIAN FAN (in Brazil): short, round, cheerful old grandpa; tan skin, white curly hair, straw hat, plain yellow shirt with green collar, small hand drum on a strap; dances like a young man; fictional, not a real person. Voice: raspy, cheerful.
+- BUDDY (the MASCOT's neighbour and best friend, Brazil fan): tall, chubby young Bangladeshi man, much bigger than the MASCOT; warm brown skin, round cheeks, big mop of curly black hair, thin moustache, wide gap-toothed grin; bright yellow football shirt with green collar (no logo, no number), green-and-yellow scarf, dark green shorts, sandals. Voice: loud, deep, jolly.
+- NEIGHBOURS (crowd): Bangladeshi people, all different: a tiny grandmother in a white saree with a hand fan, a big-bellied uncle in a checked lungi, a spiky-haired teen, aunties in colourful salwar kameez, little kids.
+- MASCOT (Argentina fan): small cute cartoon character, big perfectly round white head, no hair, large glossy black eyes, small expressive mouth, no nose; teal hoodie, orange cap facing forward, sky-blue-and-white striped scarf; short arms, small white hands, dark grey sneakers. Voice: bright, cheeky, slightly squeaky young male.
 
-RULES
-- TV and phone screens always face away from the camera: we only see their coloured glow on the faces. Never show football footage.
-- Football shirts, scarves and banners are plain colours or plain stripes only: no logos, crests, numbers, names, sun or globe symbols.
-- No text, letters, numbers, subtitles or signs anywhere in the image (they are added later in editing).
-- No real people, real players or celebrity look-alikes. No famous landmarks.
-- Framing: Keep the top 15% of the frame simple (sky, wall or ceiling) with no faces or important action, because a text label is added there later.
-- Friendly, warm humour. Nobody gets hurt.
-- No famous landmarks or statues.
-- Pot-banging is a playful rhythm, everyone smiling.
+VOICES AND LANGUAGE
+- Bangladeshi characters speak Bangla (natural Bangladeshi accent), exactly as written in Bengali script. The English in [brackets] is only the meaning: never say or show it.
+- The BRAZILIAN FAN speaks Portuguese.
+- The TV COMMENTATOR speaks English from the TV, excited like a real broadcast.
+- Clear lip-sync; voices always louder than the music; no subtitles.
+
+ON-SCREEN TEXT (the only text in the video)
+- Style: bold white capital letters with a thick black outline, large and easy to read, like a viral Shorts caption; spelled exactly as written; never cut off.
+- Title at the top centre for the whole video: "BRAZIL FANS FROM:"
+- Captions appear just under the title; each one replaces the previous one.
 
 SHOT LIST (cut on these times)
-0-5 s  BRAZIL: THE NORMAL FAN. A colourful hillside neighbourhood in Brazil at sunset: brightly painted houses stacked on a green hill, string lights over a narrow street. The BRAZILIAN FAN stands in the street with his small hand drum, surrounded by happy neighbours in plain yellow and green shirts. Start mid-action: he plays a fast rhythm on the drum and dances a joyful samba step while people around him clap and dance. Festive but normal. Camera: medium shot circling around him.
+SHOT 1 (0-4 s): THE GOAL ON TV
+Picture: Full-screen TV broadcast: a player in yellow (BRAZIL) scores with a spectacular overhead kick past a goalkeeper in sky-blue-and-white stripes (ARGENTINA); the crowd explodes. Score bar: "BRA 1-0 ARG".
+Voice: TV COMMENTATOR (English, screaming): "What a strike! GOAL for Brazil!"
+Sound: stadium roar.
 
-5-10 s  BANGLADESH: BUDDY'S VILLAGE. A Bangladeshi village at golden hour: green rice fields, a dirt road, tin-roof houses, coconut and banana trees, a pond. One tin-roof house is painted completely bright yellow and green, and a giant plain yellow banner with a green border stretches across an entire rice field. BUDDY rides a bicycle decorated with yellow and green streamers along the dirt road toward the camera, ringing the bell and waving proudly, his scarf flying behind him. Camera: low front tracking shot, then he passes the camera.
+SHOT 2 (4-9 s): BRAZIL: THE NORMAL FAN
+Picture: A colourful hillside street in Brazil at sunset, string lights overhead. The BRAZILIAN FAN plays his hand drum and dances a joyful samba while neighbours in yellow and green clap. Camera circles him.
+Voice: BRAZILIAN FAN (Portuguese, joyful): "Gol do Brasil!" [Brazil's goal!]
+Text: Caption: "BRAZIL", with a small Brazil flag icon.
+Sound: samba drums, a street party.
 
-10-15 s  BANGLADESH: THE VILLAGE PARADE. The dirt road through the village, full of NEIGHBOURS in yellow and green scarves; a cycle-rickshaw decorated with yellow and green paper flowers leads the crowd. BUDDY stands on the rickshaw seat holding a steel cooking pot and a ladle. Goal parade: BUDDY bangs the pot with the ladle like a drum, everyone bangs pots, pans and plates in rhythm, people dance down the road, kids run alongside, the rickshaw rolls forward. Camera: wide crane shot rising over the parade.
+SHOT 3 (9-14 s): BANGLADESH: BUDDY'S VILLAGE
+Picture: A Bangladeshi village at golden hour: rice fields, a dirt road, tin-roof houses, palms; one house painted yellow and green, a giant yellow banner across a rice field. BUDDY rides toward the camera on a bicycle with yellow-green streamers, ringing the bell and waving.
+Voice: BUDDY (Bangla, shouting proudly): "ব্রাজিল আমার প্রাণ!" [Brazil is my soul!]
+Text: Caption: "BANGLADESH", with a small Bangladesh flag icon (green with a red circle).
+Sound: record scratch and whoosh at the cut, a bicycle bell.
 
-15-20 s  BRAZIL: THE REACTION. Back in the Brazilian street at night. The BRAZILIAN FAN looks at a smartphone in his hand; we only see its glow on his face, his drum hanging at his side. He stares, impressed, then puts the drum down, picks up a cooking pot and a spoon, and starts copying the Bangladeshi pot-banging dance with a huge grin. Camera: slow push-in, then a medium shot of the dance.
+SHOT 4 (14-21 s): BANGLADESH: THE VILLAGE PARADE
+Picture: The dirt road full of NEIGHBOURS in yellow-green scarves behind a flower-decorated rickshaw. BUDDY stands on the rickshaw banging a steel pot with a ladle; everyone bangs pots and pans in rhythm and dances, even a cow wears a yellow-green scarf. Rising crane shot.
+Voice: EVERYONE (Bangla, a huge chant together): "গোওওওল!" [Goal!]
+Sound: pots and pans in rhythm, cheering, dhol drums.
 
-20-23 s (optional)  THE ARGENTINA FAN NEXT DOOR. Night: the MASCOT at the window of his sky-blue-and-white striped house, looking down at the noisy yellow-green parade passing below, arms crossed. He gives a long, flat, unimpressed stare straight at the camera, then slowly pulls the curtain shut. Camera: static medium shot.
+SHOT 5 (21-26 s): BRAZIL: THE REACTION
+Picture: Back in Brazil at dusk, the BRAZILIAN FAN looks at his phone; over his shoulder we see the village parade on the screen. Amazed, he puts his drum down, grabs a cooking pot and a spoon and copies the pot-banging dance with a huge grin.
+Voice: BRAZILIAN FAN (Portuguese, laughing with joy): "Obrigado, Bangladesh!" [Thank you, Bangladesh!]
+Text: Big centre text: "BANGLADESH ❤️ BRAZIL" (the heart is a big red heart symbol).
+Sound: pot banging mixed with samba drums.
 
-SOUND (only if the tool makes audio)
-No speech and no music. Natural sounds only: hand-drum rhythm, cheering street party; bicycle bell, birds, wind over the field; pots and pans banging in rhythm, cheering, a bicycle bell; pot banging, street ambience; muffled parade noise outside, curtain swish.
+SHOT 6 (26-30 s): THE ARGENTINA FAN NEXT DOOR
+Picture: Night in Bangladesh: the MASCOT at the window of his striped house, arms crossed, looking down at the noisy parade. A long, flat, unimpressed stare at the camera; he slowly pulls the curtain shut.
+Voice: MASCOT (Bangla, flat and tired): "আবার শুরু হইছে…" [Here we go again...]
+Text: Caption: "MEANWHILE, THE ARGENTINA FAN:".
+Sound: muffled parade, a curtain swish, a boom hit.
+
+FOOTBALL ON TV
+Any match on a screen is a simple stylized cartoon broadcast: night stadium, big crowd, generic cartoon players without real faces. ARGENTINA wears sky-blue-and-white vertical stripes, BRAZIL yellow with green trim. No logos, crests or shirt numbers. The score bar shows only the score given in the shot.
+
+RULES
+- No other text, letters, numbers, signs or logos anywhere (walls, shirts, banners, phone screens).
+- No real people, real players or celebrity look-alikes; no famous landmarks.
+- Keep faces and key action out of the top 15% of the frame (the title area).
+- Friendly humour; nobody gets hurt.
+- Pot-banging is a playful rhythm, everyone smiling.
+- Banners: plain colours, no symbols.
+
+MUSIC
+Samba percussion in Brazil, dhol drums and pot-banging in Bangladesh, a boom hit on the curtain. Original music, no famous songs.
 
 ENDING
-Without the optional clip it ends in the Brazilian street, the same place as the start. With it, the loop is weaker but the rivalry joke is stronger. Try both.
+End on the closed curtain; the video loops back to the goal on TV.
 ```
 
 
----
+## ভিডিও বানানোর পর চেক করো
 
-## Option B: clip-by-clip prompts (to fix one shot, or if Option A does not work)
-
-If Muse has a separate *negative prompt* box, move the AVOID line there.
-
-
-### Clip 1 (0-5 s): Brazil: the normal fan
-
-Attach (optional, keeps the characters the same): a screenshot of BRAZILIAN FAN from your Option A video (or their reference image, if you made one)
-
-```
-Vertical 9:16, 1080x1920, 5 seconds. Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy short, no dialogue. Characters look clearly different from each other on purpose (different faces, body shapes, ages, skin tones and colours); the MASCOT is the only round-headed mascot character.
-
-Characters (create each one exactly as described; if a reference image or screenshot is attached, match it):
-- BRAZILIAN FAN (a one-off character): a short, round, cheerful old grandpa in Pixar-like 3D style; tan skin, white curly hair, bushy white eyebrows, a straw hat, plain yellow shirt with a green collar (no logo, no number), a small hand drum on a strap. Full of energy, dances like a young man. An ordinary fictional man, not a real person.
-
-START FRAME: A colourful hillside neighbourhood in Brazil at sunset: brightly painted houses stacked on a green hill, string lights over a narrow street. The BRAZILIAN FAN stands in the street with his small hand drum, surrounded by happy neighbours in plain yellow and green shirts.
-
-MOTION: Start mid-action: he plays a fast rhythm on the drum and dances a joyful samba step while people around him clap and dance. Festive but normal. Camera: medium shot circling around him.
-
-FRAMING: keep the top 15% of the frame simple (sky, wall or ceiling) with no faces or important action, because a text label is added there later.
-
-SOUND: hand-drum rhythm, cheering street party; no speech.
-
-AVOID: no text, letters, numbers or subtitles; no logos, crests, badges or flag emblems; no real people or celebrity look-alikes; no speech or lip-sync; no extra fingers or deformed hands; no changes to faces, colours or outfits between frames.
-```
+- [ ] সব লেখার বানান ঠিক: `BRAZIL FANS FROM:`, `BRAZIL`, `BANGLADESH`, `BANGLADESH ❤️ BRAZIL`, `MEANWHILE, THE ARGENTINA FAN:`
+- [ ] TV-তে খেলা আর স্কোর পরিষ্কার দেখা যায়: `BRA 1-0 ARG`
+- [ ] বাংলা কথাগুলো পরিষ্কার শোনা যায় আর ঠোঁট মেলে: “ব্রাজিল আমার প্রাণ!”, “গোওওওল!”, “আবার শুরু হইছে…”
+- [ ] ২১-২৬ সেকেন্ডে ফোনের পর্দায় বাংলাদেশের হাঁড়ি-পাতিলের মিছিল দেখা যায়
+- [ ] চরিত্রের চেহারা শুরু থেকে শেষ পর্যন্ত একই; হাত-আঙুল ঠিক; কোথাও লোগো, জার্সি নম্বর বা আসল খেলোয়াড়ের মুখ নেই
+- [ ] ব্র্যাকেটের ইংরেজি অর্থ কেউ বলে না, স্ক্রিনেও আসে না
 
 
-### Clip 2 (5-10 s): Bangladesh: Buddy's village
+## ভুল হলে (ইংরেজি লাইনটা prompt-এর একদম শেষে যোগ করে আবার বানাও)
 
-Attach (optional, keeps the characters the same): a screenshot of BUDDY from your Option A video (or their reference image, if you made one)
-
-```
-Vertical 9:16, 1080x1920, 5 seconds. Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy short, no dialogue. Characters look clearly different from each other on purpose (different faces, body shapes, ages, skin tones and colours); the MASCOT is the only round-headed mascot character.
-
-Characters (create each one exactly as described; if a reference image or screenshot is attached, match it):
-- BUDDY (the MASCOT's next-door neighbour, best friend and football rival): a tall, chubby young Bangladeshi man in Pixar-like 3D style, much bigger than the MASCOT; warm brown skin, round cheeks, a big mop of curly black hair, a thin moustache, a wide grin with a small gap between his front teeth; bright yellow football shirt with a green collar (no logo, no number), green-and-yellow striped scarf, dark green shorts, rubber sandals. Loud, cheeky and confident (he supports Brazil).
-
-START FRAME: A Bangladeshi village at golden hour: green rice fields, a dirt road, tin-roof houses, coconut and banana trees, a pond. One tin-roof house is painted completely bright yellow and green, and a giant plain yellow banner with a green border stretches across an entire rice field.
-
-MOTION: BUDDY rides a bicycle decorated with yellow and green streamers along the dirt road toward the camera, ringing the bell and waving proudly, his scarf flying behind him. Camera: low front tracking shot, then he passes the camera.
-
-FRAMING: keep the top 15% of the frame simple (sky, wall or ceiling) with no faces or important action, because a text label is added there later.
-
-SOUND: bicycle bell, birds, wind over the field; no music, no speech.
-
-AVOID: no text, letters, numbers or subtitles; no logos, crests, badges or flag emblems; no real people or celebrity look-alikes; no speech or lip-sync; no extra fingers or deformed hands; no changes to faces, colours or outfits between frames.
-```
-
-
-### Clip 3 (10-15 s): Bangladesh: the village parade
-
-Attach (optional, keeps the characters the same): a screenshot of BUDDY from your Option A video (or their reference image, if you made one)
-
-```
-Vertical 9:16, 1080x1920, 5 seconds. Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy short, no dialogue. Characters look clearly different from each other on purpose (different faces, body shapes, ages, skin tones and colours); the MASCOT is the only round-headed mascot character.
-
-Characters (create each one exactly as described; if a reference image or screenshot is attached, match it):
-- BUDDY (the MASCOT's next-door neighbour, best friend and football rival): a tall, chubby young Bangladeshi man in Pixar-like 3D style, much bigger than the MASCOT; warm brown skin, round cheeks, a big mop of curly black hair, a thin moustache, a wide grin with a small gap between his front teeth; bright yellow football shirt with a green collar (no logo, no number), green-and-yellow striped scarf, dark green shorts, rubber sandals. Loud, cheeky and confident (he supports Brazil).
-- NEIGHBOURS (background crowd): a lively mix of Bangladeshi people in Pixar-like 3D style, every one different: a tiny grandmother in a white saree, a big-bellied uncle in a checked lungi and vest, a skinny teenager with spiky hair, aunties in colourful salwar kameez, little kids; warm brown skin tones.
-
-START FRAME: The dirt road through the village, full of NEIGHBOURS in yellow and green scarves; a cycle-rickshaw decorated with yellow and green paper flowers leads the crowd. BUDDY stands on the rickshaw seat holding a steel cooking pot and a ladle.
-
-MOTION: Goal parade: BUDDY bangs the pot with the ladle like a drum, everyone bangs pots, pans and plates in rhythm, people dance down the road, kids run alongside, the rickshaw rolls forward. Camera: wide crane shot rising over the parade.
-
-FRAMING: keep the top 15% of the frame simple (sky, wall or ceiling) with no faces or important action, because a text label is added there later.
-
-SOUND: pots and pans banging in rhythm, cheering, a bicycle bell; no speech.
-
-AVOID: no text, letters, numbers or subtitles; no logos, crests, badges or flag emblems; no real people or celebrity look-alikes; no speech or lip-sync; no extra fingers or deformed hands; no changes to faces, colours or outfits between frames.
-```
-
-
-### Clip 4 (15-20 s): Brazil: the reaction
-
-Attach (optional, keeps the characters the same): a screenshot of BRAZILIAN FAN from your Option A video (or their reference image, if you made one)
-
-```
-Vertical 9:16, 1080x1920, 5 seconds. Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy short, no dialogue. Characters look clearly different from each other on purpose (different faces, body shapes, ages, skin tones and colours); the MASCOT is the only round-headed mascot character.
-
-Characters (create each one exactly as described; if a reference image or screenshot is attached, match it):
-- BRAZILIAN FAN (a one-off character): a short, round, cheerful old grandpa in Pixar-like 3D style; tan skin, white curly hair, bushy white eyebrows, a straw hat, plain yellow shirt with a green collar (no logo, no number), a small hand drum on a strap. Full of energy, dances like a young man. An ordinary fictional man, not a real person.
-
-START FRAME: Back in the Brazilian street at night. The BRAZILIAN FAN looks at a smartphone in his hand; we only see its glow on his face, his drum hanging at his side.
-
-MOTION: He stares, impressed, then puts the drum down, picks up a cooking pot and a spoon, and starts copying the Bangladeshi pot-banging dance with a huge grin. Camera: slow push-in, then a medium shot of the dance.
-
-FRAMING: keep the top 15% of the frame simple (sky, wall or ceiling) with no faces or important action, because a text label is added there later.
-
-SOUND: pot banging, street ambience; no speech.
-
-AVOID: no text, letters, numbers or subtitles; no logos, crests, badges or flag emblems; no real people or celebrity look-alikes; no speech or lip-sync; no extra fingers or deformed hands; no changes to faces, colours or outfits between frames.
-```
-
-
-### Clip 5 (20-23 s (optional)): The Argentina fan next door
-
-Attach (optional, keeps the characters the same): your mascot image (mascot_ref.png)
-
-```
-Vertical 9:16, 1080x1920, 5 seconds. Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy short, no dialogue. Characters look clearly different from each other on purpose (different faces, body shapes, ages, skin tones and colours); the MASCOT is the only round-headed mascot character.
-
-Characters (create each one exactly as described; if a reference image or screenshot is attached, match it):
-- MASCOT (the channel's mascot): a small, cute cartoon character with a big, perfectly round white head, no hair, large glossy black eyes, a small simple mouth and no nose; teal hoodie, orange baseball cap worn facing forward, sky-blue-and-white striped knitted scarf (he supports Argentina); small body, short arms, white hands, dark grey sneakers. Very expressive.
-
-START FRAME: Night: the MASCOT at the window of his sky-blue-and-white striped house, looking down at the noisy yellow-green parade passing below, arms crossed.
-
-MOTION: He gives a long, flat, unimpressed stare straight at the camera, then slowly pulls the curtain shut. Camera: static medium shot.
-
-FRAMING: keep the top 15% of the frame simple (sky, wall or ceiling) with no faces or important action, because a text label is added there later.
-
-SOUND: muffled parade noise outside, curtain swish; no speech.
-
-AVOID: no text, letters, numbers or subtitles; no logos, crests, badges or flag emblems; no real people or celebrity look-alikes; no speech or lip-sync; no extra fingers or deformed hands; no changes to faces, colours or outfits between frames.
-```
-
-
----
-
-## Edit in CapCut
-
-### On-screen text (never in the AI prompt)
-
-| Time | Text | Where |
-|---|---|---|
-| 0-22 s | **BRAZIL FANS FROM:** | top, the whole video |
-| 0-5 s | **🇧🇷** | big flag under the label |
-| 5-15 s | **🇧🇩** | big flag under the label |
-| 15-20 s | **🇧🇷 seeing 🇧🇩 fans:** | under the label |
-| 20-22 s | **the Argentina fan next door:** | small subtitle |
-
-
-Label style for the whole series: bold font, ALL CAPS, white text with a thick black outline, top of the screen, visible from the very first frame.
-
-
-### Sound effects
-
-| Time | Sound |
+| সমস্যা | যোগ করবে |
 |---|---|
-| 0 s | samba drums |
-| 5 s | record scratch + whoosh |
-| 6 s | bicycle bell |
-| 10 s | pot-banging rhythm |
-| 15 s | drums stop |
-| 17 s | pot clang |
-| 20 s | curtain swish + boom hit |
+| ব্রাজিলের রাস্তায় বিখ্যাত জায়গা বা মূর্তি এলে | `No famous landmarks or statues; an ordinary colourful hillside street.` |
+| হাঁড়ি বাজানো ঝগড়ার মতো দেখালে | `Playful rhythm, smiling faces, festival mood.` |
+| ধানক্ষেতের ব্যানারে তারা বা গ্লোব এলে | `The banner is plain yellow with a green border, no symbols.` |
 
 
-**Music:** Samba percussion loop at low volume 0-20 s. Use CapCut's library (tracks cleared for commercial use) or the YouTube Audio Library. Never a popular song: it gets muted or claimed.
+সব ভিডিওর সাধারণ সমস্যার সমাধান আছে `00_START_HERE.md`-তে (বাংলা উচ্চারণ, লেখার বানান, সাবটাইটেল)।
 
 
-### Editing tips for this video
-
-- Speed Clip 2 to about 1.2x.
-- Make the pot-banging rhythm in Clip 3 match the music beat (move the clip a few frames if needed).
-- Post this one a few days after Video 01, so people who saw 01 recognise the format.
-
-
-**Loop:** Without the optional clip it ends in the Brazilian street, the same place as the start. With it, the loop is weaker but the rivalry joke is stronger. Try both.
-
-
-### If the AI gets it wrong
-
-- If the Brazilian street turns into a famous landmark: add 'no famous landmarks or statues'.
-- If the pot-banging looks aggressive: add 'playful rhythm, smiling faces, festival mood'.
-- If the banner over the rice field has a globe or stars: add 'plain yellow with a green border, no symbols'.
-
-
----
-
-## Post
+## পোস্ট
 
 |  |  |
 |---|---|
 | YouTube Shorts title | Brazil Fans: Brazil 🇧🇷 vs Bangladesh 🇧🇩 💀 |
-| YouTube description | 1 short line + #shorts #brazil #football #bangladesh #funny #animation |
-| Facebook Reels caption | ব্রাজিলের চেয়েও বেশি ব্রাজিল ভক্ত… বাংলাদেশে! 😂🇧🇷🇧🇩 #brazil #football #bangladesh #funny #animation |
-| Pinned comment (YouTube) | Brazil fans, is this accurate? 😂 |
-| Pinned comment (Facebook) | তোমার পাড়ার ব্রাজিল ভক্তরা কি এমন? 😄 |
-| Cover frame | about 12 s: BUDDY on the rickshaw banging the pot, the parade behind him. |
+| YouTube description | একটা ছোট লাইন + #shorts #brazil #football #bangladesh #funny #animation |
+| Facebook caption | ব্রাজিলের চেয়েও বেশি ব্রাজিল ভক্ত… বাংলাদেশে! 😂🇧🇷🇧🇩 #brazil #football #bangladesh #funny #animation |
+| পিন করার কমেন্ট (YouTube) | Brazil fans, is this accurate? 😂 |
+| পিন করার কমেন্ট (Facebook) | তোমার পাড়ার ব্রাজিল ভক্তরা কি এমন? 😄 |
+| কভার ছবি | ১৬ সেকেন্ড: রিকশায় দাঁড়িয়ে হাঁড়ি বাজানো বাডি, পেছনে মিছিল |
 
 
-Do not write 'comment YES', 'like if', 'tag 3 friends' or 'share if': Facebook lowers the reach of posts that beg for engagement. A natural question, like the pinned comments above, is fine.
+“comment YES”, “like if”, “tag 3 friends”, “share if” এসব লিখবে না: Facebook এমন পোস্টের reach কমিয়ে দেয়। ওপরের মতো স্বাভাবিক প্রশ্ন ঠিক আছে।

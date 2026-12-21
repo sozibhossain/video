@@ -1,231 +1,140 @@
-# 04 — FLAG WAR: 🇦🇷 vs 🇧🇷
+# 04 — FLAG WAR: ARGENTINA 🇦🇷 vs BRAZIL 🇧🇷
 
-**সংক্ষেপে:** পাশাপাশি ছাদে মাসকট (আর্জেন্টিনা) আর বাডি (ব্রাজিল) একজন আরেকজনের চেয়ে বড় পতাকা তোলে, পতাকা বড় হতে হতে পুরো বাড়ি ঢেকে যায়। শেষে বাতাসে দুই পতাকা জড়িয়ে দুজনের ওপর পড়ে, আর দুজনেই হেসে ফেলে।
+**কী হয়:** আজ রাতে আর্জেন্টিনা-ব্রাজিল ম্যাচ। পাশাপাশি ছাদে মাসকট (আর্জেন্টিনা) আর বাডি (ব্রাজিল) একজন আরেকজনের চেয়ে বড় পতাকা তোলে। পতাকা বাড়তে বাড়তে পুরো বাড়ি ঢেকে যায়, নিচে পাড়ার দাদি বলে “পাগল দুইটা!” শেষে বাতাসে দুই পতাকা জড়িয়ে দুজনের ওপর পড়ে। দুজনেই হেসে ফেলে, আর একসাথে চায়ের দোকানে খেলা দেখতে যায়।
+
+**মজাটা কোথায়:** দর্শক কমেন্টে দল বেছে নেবে, আর্জেন্টিনা না ব্রাজিল। শেষটা মিষ্টি: ঝগড়া শুধু ৯০ মিনিটের, বন্ধুত্ব সারাজীবনের। দুই দলের ভক্তই শেয়ার করবে।
 
 |  |  |
 |---|---|
-| Series | Football Fans: Bangladesh Edition (video 04 of 10) |
-| Length | about 18-19 s, 9:16, 1080x1920 |
-| Template | Rivalry escalation (Argentina fan vs Brazil fan) |
-| Characters | MASCOT, BUDDY |
-| Reference images | Optional: your mascot image (mascot_ref.png). Everyone else is created by Muse from the description in the prompt. |
-| Why people will comment | Viewers pick a side; Bangladeshis recognise the rooftop flag competition; the friendly ending gets shared. |
+| সিরিজ | Football Fans: Bangladesh Edition (ভিডিও 04 / 10) |
+| দৈর্ঘ্য | ৩০ সেকেন্ড, 9:16 (1080x1920) |
+| ফরম্যাট | দুই দলের খুনসুটি, ধাপে ধাপে বাড়ে |
+| চরিত্র | মাসকট, বাডি, প্রতিবেশীরা, ধারাভাষ্যকার (শুধু গলা) |
+| কথা আর লেখা | চরিত্ররা বাংলায়, ধারাভাষ্য ইংরেজিতে। লেখা ইংরেজিতে। |
+| ছবি attach | ঐচ্ছিক: মাসকটের ছবি (mascot_ref.png) |
+| prompt-এর দৈর্ঘ্য | 6,196 অক্ষর |
 
 
-## How to make this video
+## Muse-এ যেভাবে বানাবে
 
-1. **No reference images are needed:** every character is described inside the prompt, and Muse creates them from the text. Optional: attach your mascot image (mascot_ref.png) so the MASCOT matches your earlier videos.
-2. **Try Option A first:** paste the MASTER PROMPT into Muse AI and generate the whole video. Make 2-3 versions.
-3. Watch the best version with the checklist in `00_START_HERE.md`. If one shot is weak (face changed, broken hands, random text), regenerate **only that shot** with its clip prompt from Option B. Attach screenshots of the characters from your Option A video, so they look the same, and swap the shot in CapCut.
-4. If Muse cannot make the whole video in one go, make all the clips with Option B: make Clip 1 first, then attach screenshots of its characters to the next clips. Best results: first make the START FRAME as an image, then animate it with the MOTION text (image-to-video).
-5. Edit in CapCut with the tables below (text, sound, music), then post with the captions at the end.
+1. Muse-এ Video বেছে নাও: **9:16, 30 সেকেন্ড**, সবচেয়ে বেশি কোয়ালিটি, **সাউন্ড চালু**। “Enhance prompt” বা “Magic prompt” ধরনের অপশন থাকলে বন্ধ রাখো।
+2. ঐচ্ছিক: মাসকটের ছবি `mascot_ref.png` attach করো, তাহলে মাসকট সব ভিডিওতে একই রকম থাকবে (ছবিটা কীভাবে পাবে: `00_START_HERE.md`)।
+3. নিচের **PROMPT** বক্সের পুরো লেখা কপি করে Muse-এ paste করো। শেষের `ENDING` অংশটা এসেছে কিনা দেখে নাও।
+4. Generate করো। ২-৩টা version বানিয়ে সবচেয়ে ভালোটা রাখো।
+5. নিচের চেকলিস্ট মিলিয়ে দেখো। কিছু ভুল হলে “ভুল হলে” টেবিলের ইংরেজি লাইনটা prompt-এর একদম শেষে যোগ করে আবার বানাও।
 
 
----
-
-## Option A: MASTER PROMPT (try this first)
-
-Attach (optional): your mascot image (mascot_ref.png). Every other character is created from the description.
+## PROMPT (পুরোটা কপি করে Muse-এ দেবে)
 
 ```
-Create a 20-second vertical 9:16 (1080x1920) full-screen comedy short for YouTube Shorts and Facebook Reels. No dialogue.
+Create a complete 30-second vertical 9:16 (1080x1920) animated comedy short, ready to post: picture, character voices with lip-sync, TV commentary, on-screen text, music and sound effects.
 
-WHAT HAPPENS (the joke)
-Two best friends live on neighbouring rooftops: the MASCOT supports Argentina, BUDDY supports Brazil. One raises a banner, the other raises a bigger one, and it escalates until both banners are absurdly huge. A gust of wind tangles both banners into one bundle that falls on both of them; they look at each other and burst out laughing. The joke: the rivalry is huge, the friendship is bigger.
+STORY (the viewer must understand this)
+Match day: Argentina vs Brazil tonight. On neighbouring rooftops the MASCOT (Argentina) and BUDDY (Brazil) compete with flags, each raising a bigger banner, until both are absurdly huge. A gust of wind tangles both banners into one bundle that falls on them; they burst out laughing and go to watch the match together at a tea stall. The viewer must understand: the rivalry is huge, the friendship is bigger.
 
 STYLE
-Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy timing: quick setup, clear punchline. Start mid-action in the very first frame (no slow intro). A camera move or a cut every 2-3 seconds, no static frames, no intro card, no logo. Every shot shows ONE clear action, so the joke works with the sound off. Characters look clearly different from each other on purpose (different faces, body shapes, ages, skin tones and colours); the MASCOT is the only round-headed mascot character.
+Stylized 3D cartoon animation (Pixar-like): bright colours, soft cinematic light, big readable expressions, lively motion, quick comedy timing, a cut or camera move every 2-4 seconds, no intro card, no logo. Characters look clearly different from each other on purpose; the MASCOT is the only round-headed mascot.
 
-CHARACTERS (create each one exactly as described and keep them identical in every shot; if a reference image is attached, match it)
-- MASCOT (the channel's mascot): a small, cute cartoon character with a big, perfectly round white head, no hair, large glossy black eyes, a small simple mouth and no nose; teal hoodie, orange baseball cap worn facing forward, sky-blue-and-white striped knitted scarf (he supports Argentina); small body, short arms, white hands, dark grey sneakers. Very expressive.
-- BUDDY (the MASCOT's next-door neighbour, best friend and football rival): a tall, chubby young Bangladeshi man in Pixar-like 3D style, much bigger than the MASCOT; warm brown skin, round cheeks, a big mop of curly black hair, a thin moustache, a wide grin with a small gap between his front teeth; bright yellow football shirt with a green collar (no logo, no number), green-and-yellow striped scarf, dark green shorts, rubber sandals. Loud, cheeky and confident (he supports Brazil).
+CHARACTERS (keep each one identical in every shot; match any attached reference image)
+- MASCOT (Argentina fan): small cute cartoon character, big perfectly round white head, no hair, large glossy black eyes, small expressive mouth, no nose; teal hoodie, orange cap facing forward, sky-blue-and-white striped scarf; short arms, small white hands, dark grey sneakers. Voice: bright, cheeky, slightly squeaky young male.
+- BUDDY (the MASCOT's neighbour and best friend, Brazil fan): tall, chubby young Bangladeshi man, much bigger than the MASCOT; warm brown skin, round cheeks, big mop of curly black hair, thin moustache, wide gap-toothed grin; bright yellow football shirt with green collar (no logo, no number), green-and-yellow scarf, dark green shorts, sandals. Voice: loud, deep, jolly.
+- NEIGHBOURS (crowd): Bangladeshi people, all different: a tiny grandmother in a white saree with a hand fan, a big-bellied uncle in a checked lungi, a spiky-haired teen, aunties in colourful salwar kameez, little kids.
 
-RULES
-- TV and phone screens always face away from the camera: we only see their coloured glow on the faces. Never show football footage.
-- Football shirts, scarves and banners are plain colours or plain stripes only: no logos, crests, numbers, names, sun or globe symbols.
-- No text, letters, numbers, subtitles or signs anywhere in the image (they are added later in editing).
-- No real people, real players or celebrity look-alikes. No famous landmarks.
-- Framing: Keep the top 15% of the frame simple (sky, wall or ceiling) with no faces or important action, because a text label is added there later.
-- Friendly, warm humour. Nobody gets hurt.
-- Banners: plain sky-blue-and-white stripes vs plain bright yellow with a green border. No symbols.
+VOICES AND LANGUAGE
+- Bangladeshi characters speak Bangla (natural Bangladeshi accent), exactly as written in Bengali script. The English in [brackets] is only the meaning: never say or show it.
+- The TV COMMENTATOR speaks English from the TV, excited like a real broadcast.
+- Clear lip-sync; voices always louder than the music; no subtitles.
+
+ON-SCREEN TEXT (the only text in the video)
+- Style: bold white capital letters with a thick black outline, large and easy to read, like a viral Shorts caption; spelled exactly as written; never cut off.
+- Title at the top centre for the whole video: "FLAG WAR: ARGENTINA vs BRAZIL"
+- Captions appear just under the title; each one replaces the previous one.
 
 SHOT LIST (cut on these times)
-0-5 s  THE FIRST BANNER. Golden-hour view of two flat concrete rooftops side by side in a Bangladeshi town, separated by a narrow gap, each with a water tank and a clothesline; tangled electric wires and coconut palms around. The MASCOT stands on the left roof holding a bamboo pole with a sky-blue-and-white striped banner. The MASCOT plants the pole and the striped banner unfurls proudly in the wind. Hands on hips, he nods with satisfaction and looks smugly toward the other roof. Camera: low angle, slow rise.
+SHOT 1 (0-5 s): MATCH DAY
+Picture: Golden hour, two flat Bangladeshi rooftops almost touching, water tanks, clotheslines, tangled wires, coconut palms. The MASCOT on the left roof plants a bamboo pole; his sky-blue-and-white striped banner unfurls; hands on hips, he looks smugly at the other roof.
+Voice: MASCOT (Bangla, proud): "দেখ, আমার পতাকা!" [Look at my flag!]
+Text: Caption: "TONIGHT: ARGENTINA vs BRAZIL".
+Text: Name tag with an arrow pointing at the MASCOT: "ARGENTINA FAN".
+Sound: wind, banner flapping.
 
-5-10 s  THE ANSWER. The same two rooftops. On the right roof BUDDY appears carrying a much taller bamboo pole with a big bright yellow banner with a green border. BUDDY plants his pole; his yellow-and-green banner rises higher than the MASCOT's. BUDDY looks across and slowly raises one eyebrow with a cheeky grin. Cut to the MASCOT: his smile freezes and his eye twitches. Camera: quick whip pan between the two faces.
+SHOT 2 (5-10 s): THE ANSWER
+Picture: On the right roof BUDDY plants a much taller pole; his yellow banner with a green border rises above the MASCOT's. BUDDY raises an eyebrow with a cheeky grin; the MASCOT's smile freezes, his eye twitches. Quick whip pans.
+Voice: BUDDY (Bangla, teasing): "এইটা দেখ!" [Look at THIS!]
+Text: Name tag with an arrow pointing at BUDDY: "BRAZIL FAN".
+Sound: a whip-pan whoosh, a boom hit on the eye twitch.
 
-10-15 s  IT ESCALATES. Wide shot of both houses; both banners are now huge, each covering the whole front wall of its house. Fast escalation: the MASCOT hauls up an even bigger striped banner that covers his entire building; BUDDY answers with a yellow-green banner so huge it billows like a parachute over his roof. The two glare at each other across the gap, arms crossed, banners flapping wildly behind them. Camera: wide, slowly pulling back to reveal the absurd size.
+SHOT 3 (10-16 s): IT ESCALATES
+Picture: Fast escalation: the MASCOT's striped banner now covers his whole building; BUDDY's yellow-green one billows like a parachute over his roof. In the lane below, NEIGHBOURS stare up; the tiny grandmother shakes her head. Wide shot pulling back.
+Voice: GRANDMOTHER (Bangla, shaking her head): "পাগল দুইটা!" [These two are crazy!]
+Sound: an epic drum hit each time a banner grows, Western stand-off whistle music.
 
-15-20 s  THE WIND (PUNCHLINE). Both giant banners flapping between the two rooftops, the two friends glaring at each other. A big gust of wind lifts both giant banners; they swirl, twist around each other and drop, tangled into one big sky-blue, white, yellow and green bundle that lands softly on top of both friends. Their heads pop out of the tangled cloth side by side. They look at each other and burst out laughing. Camera: wide, then push-in to the two faces. Hold the last frame.
+SHOT 4 (16-21 s): THE WIND
+Picture: The two glare at each other, arms crossed. A big gust lifts both giant banners; they swirl, tangle into one sky-blue, white, yellow and green bundle and drop softly onto both friends.
+Sound: a huge gust of wind, cloth whoosh, a soft thump.
 
-SOUND (only if the tool makes audio)
-No speech and no music. Natural sounds only: wind, banner flapping, distant city sounds; wind, a whip-pan whoosh; strong wind, huge cloth flapping; a big gust of wind, cloth whoosh, a soft thump.
+SHOT 5 (21-25 s): FRIENDS
+Picture: Their heads pop out of the tangled cloth side by side; they look at each other and burst out laughing.
+Voice: BUDDY (Bangla, laughing): "চা খাবি?" [Want some tea?]
+Voice: MASCOT (Bangla, laughing): "চল!" [Let's go!]
+Sound: both laughing, a cheerful jingle.
+
+SHOT 6 (25-30 s): WATCHING TOGETHER
+Picture: Evening at a roadside tea stall: the two sit on a bench wrapped together in the tangled flags like one blanket, sipping tea and watching the match on the stall's small TV, leaning forward together. Slow push-in; hold the last frame. Score bar: "ARG 0-0 BRA".
+Voice: TV COMMENTATOR (English, from the TV): "Argentina versus Brazil... here we go!"
+Text: Big centre text: "RIVALS FOR 90 MINUTES. FRIENDS FOREVER.".
+Sound: tea stall chatter, TV crowd noise, warm music.
+
+FOOTBALL ON TV
+Any match on a screen is a simple stylized cartoon broadcast: night stadium, big crowd, generic cartoon players without real faces. ARGENTINA wears sky-blue-and-white vertical stripes, BRAZIL yellow with green trim. No logos, crests or shirt numbers. The score bar shows only the score given in the shot.
+
+RULES
+- No other text, letters, numbers, signs or logos anywhere (walls, shirts, banners, phone screens).
+- No real people, real players or celebrity look-alikes; no famous landmarks.
+- Keep faces and key action out of the top 15% of the frame (the title area).
+- Friendly humour; nobody gets hurt.
+- Banners: plain sky-blue-and-white stripes (Argentina) vs plain bright yellow with a green border (Brazil). No symbols.
+
+MUSIC
+Western stand-off whistle music during the flag war, a cheerful jingle when they laugh, warm music at the tea stall. Original music, no famous songs.
 
 ENDING
-It ends on the two rooftops at golden hour, the same place and light as the first shot.
+End on the two friends at the tea stall; the video loops back to the rooftops at golden hour.
 ```
 
 
----
+## ভিডিও বানানোর পর চেক করো
 
-## Option B: clip-by-clip prompts (to fix one shot, or if Option A does not work)
-
-If Muse has a separate *negative prompt* box, move the AVOID line there.
-
-
-### Clip 1 (0-5 s): The first banner
-
-Attach (optional, keeps the characters the same): your mascot image (mascot_ref.png)
-
-```
-Vertical 9:16, 1080x1920, 5 seconds. Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy short, no dialogue. Characters look clearly different from each other on purpose (different faces, body shapes, ages, skin tones and colours); the MASCOT is the only round-headed mascot character.
-
-Characters (create each one exactly as described; if a reference image or screenshot is attached, match it):
-- MASCOT (the channel's mascot): a small, cute cartoon character with a big, perfectly round white head, no hair, large glossy black eyes, a small simple mouth and no nose; teal hoodie, orange baseball cap worn facing forward, sky-blue-and-white striped knitted scarf (he supports Argentina); small body, short arms, white hands, dark grey sneakers. Very expressive.
-
-START FRAME: Golden-hour view of two flat concrete rooftops side by side in a Bangladeshi town, separated by a narrow gap, each with a water tank and a clothesline; tangled electric wires and coconut palms around. The MASCOT stands on the left roof holding a bamboo pole with a sky-blue-and-white striped banner.
-
-MOTION: The MASCOT plants the pole and the striped banner unfurls proudly in the wind. Hands on hips, he nods with satisfaction and looks smugly toward the other roof. Camera: low angle, slow rise.
-
-FRAMING: keep the top 15% of the frame simple (sky, wall or ceiling) with no faces or important action, because a text label is added there later.
-
-SOUND: wind, banner flapping, distant city sounds; no music, no speech.
-
-AVOID: no text, letters, numbers or subtitles; no logos, crests, badges or flag emblems; no real people or celebrity look-alikes; no speech or lip-sync; no extra fingers or deformed hands; no changes to faces, colours or outfits between frames.
-```
+- [ ] সব লেখার বানান ঠিক: `FLAG WAR: ARGENTINA vs BRAZIL`, `TONIGHT: ARGENTINA vs BRAZIL`, `ARGENTINA FAN`, `BRAZIL FAN`, `RIVALS FOR 90 MINUTES. FRIENDS FOREVER.`
+- [ ] TV-তে খেলা আর স্কোর পরিষ্কার দেখা যায়: `ARG 0-0 BRA`
+- [ ] বাংলা কথাগুলো পরিষ্কার শোনা যায় আর ঠোঁট মেলে: “দেখ, আমার পতাকা!”, “এইটা দেখ!”, “পাগল দুইটা!”, “চা খাবি?”, “চল!”
+- [ ] নাম ট্যাগ দুটো ঠিক চরিত্রের দিকে: ARGENTINA FAN মাসকটের দিকে, BRAZIL FAN বাডির দিকে
+- [ ] চরিত্রের চেহারা শুরু থেকে শেষ পর্যন্ত একই; হাত-আঙুল ঠিক; কোথাও লোগো, জার্সি নম্বর বা আসল খেলোয়াড়ের মুখ নেই
+- [ ] ব্র্যাকেটের ইংরেজি অর্থ কেউ বলে না, স্ক্রিনেও আসে না
 
 
-### Clip 2 (5-10 s): The answer
+## ভুল হলে (ইংরেজি লাইনটা prompt-এর একদম শেষে যোগ করে আবার বানাও)
 
-Attach (optional, keeps the characters the same): your mascot image (mascot_ref.png); a screenshot of BUDDY from your Option A video (or their reference image, if you made one)
-
-```
-Vertical 9:16, 1080x1920, 5 seconds. Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy short, no dialogue. Characters look clearly different from each other on purpose (different faces, body shapes, ages, skin tones and colours); the MASCOT is the only round-headed mascot character.
-
-Characters (create each one exactly as described; if a reference image or screenshot is attached, match it):
-- MASCOT (the channel's mascot): a small, cute cartoon character with a big, perfectly round white head, no hair, large glossy black eyes, a small simple mouth and no nose; teal hoodie, orange baseball cap worn facing forward, sky-blue-and-white striped knitted scarf (he supports Argentina); small body, short arms, white hands, dark grey sneakers. Very expressive.
-- BUDDY (the MASCOT's next-door neighbour, best friend and football rival): a tall, chubby young Bangladeshi man in Pixar-like 3D style, much bigger than the MASCOT; warm brown skin, round cheeks, a big mop of curly black hair, a thin moustache, a wide grin with a small gap between his front teeth; bright yellow football shirt with a green collar (no logo, no number), green-and-yellow striped scarf, dark green shorts, rubber sandals. Loud, cheeky and confident (he supports Brazil).
-
-START FRAME: The same two rooftops. On the right roof BUDDY appears carrying a much taller bamboo pole with a big bright yellow banner with a green border.
-
-MOTION: BUDDY plants his pole; his yellow-and-green banner rises higher than the MASCOT's. BUDDY looks across and slowly raises one eyebrow with a cheeky grin. Cut to the MASCOT: his smile freezes and his eye twitches. Camera: quick whip pan between the two faces.
-
-FRAMING: keep the top 15% of the frame simple (sky, wall or ceiling) with no faces or important action, because a text label is added there later.
-
-SOUND: wind, a whip-pan whoosh; no music, no speech.
-
-AVOID: no text, letters, numbers or subtitles; no logos, crests, badges or flag emblems; no real people or celebrity look-alikes; no speech or lip-sync; no extra fingers or deformed hands; no changes to faces, colours or outfits between frames.
-```
-
-
-### Clip 3 (10-15 s): It escalates
-
-Attach (optional, keeps the characters the same): your mascot image (mascot_ref.png); a screenshot of BUDDY from your Option A video (or their reference image, if you made one)
-
-```
-Vertical 9:16, 1080x1920, 5 seconds. Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy short, no dialogue. Characters look clearly different from each other on purpose (different faces, body shapes, ages, skin tones and colours); the MASCOT is the only round-headed mascot character.
-
-Characters (create each one exactly as described; if a reference image or screenshot is attached, match it):
-- MASCOT (the channel's mascot): a small, cute cartoon character with a big, perfectly round white head, no hair, large glossy black eyes, a small simple mouth and no nose; teal hoodie, orange baseball cap worn facing forward, sky-blue-and-white striped knitted scarf (he supports Argentina); small body, short arms, white hands, dark grey sneakers. Very expressive.
-- BUDDY (the MASCOT's next-door neighbour, best friend and football rival): a tall, chubby young Bangladeshi man in Pixar-like 3D style, much bigger than the MASCOT; warm brown skin, round cheeks, a big mop of curly black hair, a thin moustache, a wide grin with a small gap between his front teeth; bright yellow football shirt with a green collar (no logo, no number), green-and-yellow striped scarf, dark green shorts, rubber sandals. Loud, cheeky and confident (he supports Brazil).
-
-START FRAME: Wide shot of both houses; both banners are now huge, each covering the whole front wall of its house.
-
-MOTION: Fast escalation: the MASCOT hauls up an even bigger striped banner that covers his entire building; BUDDY answers with a yellow-green banner so huge it billows like a parachute over his roof. The two glare at each other across the gap, arms crossed, banners flapping wildly behind them. Camera: wide, slowly pulling back to reveal the absurd size.
-
-FRAMING: keep the top 15% of the frame simple (sky, wall or ceiling) with no faces or important action, because a text label is added there later.
-
-SOUND: strong wind, huge cloth flapping; no music, no speech.
-
-AVOID: no text, letters, numbers or subtitles; no logos, crests, badges or flag emblems; no real people or celebrity look-alikes; no speech or lip-sync; no extra fingers or deformed hands; no changes to faces, colours or outfits between frames.
-```
-
-
-### Clip 4 (15-20 s): The wind (punchline)
-
-Attach (optional, keeps the characters the same): your mascot image (mascot_ref.png); a screenshot of BUDDY from your Option A video (or their reference image, if you made one)
-
-```
-Vertical 9:16, 1080x1920, 5 seconds. Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy short, no dialogue. Characters look clearly different from each other on purpose (different faces, body shapes, ages, skin tones and colours); the MASCOT is the only round-headed mascot character.
-
-Characters (create each one exactly as described; if a reference image or screenshot is attached, match it):
-- MASCOT (the channel's mascot): a small, cute cartoon character with a big, perfectly round white head, no hair, large glossy black eyes, a small simple mouth and no nose; teal hoodie, orange baseball cap worn facing forward, sky-blue-and-white striped knitted scarf (he supports Argentina); small body, short arms, white hands, dark grey sneakers. Very expressive.
-- BUDDY (the MASCOT's next-door neighbour, best friend and football rival): a tall, chubby young Bangladeshi man in Pixar-like 3D style, much bigger than the MASCOT; warm brown skin, round cheeks, a big mop of curly black hair, a thin moustache, a wide grin with a small gap between his front teeth; bright yellow football shirt with a green collar (no logo, no number), green-and-yellow striped scarf, dark green shorts, rubber sandals. Loud, cheeky and confident (he supports Brazil).
-
-START FRAME: Both giant banners flapping between the two rooftops, the two friends glaring at each other.
-
-MOTION: A big gust of wind lifts both giant banners; they swirl, twist around each other and drop, tangled into one big sky-blue, white, yellow and green bundle that lands softly on top of both friends. Their heads pop out of the tangled cloth side by side. They look at each other and burst out laughing. Camera: wide, then push-in to the two faces. Hold the last frame.
-
-FRAMING: keep the top 15% of the frame simple (sky, wall or ceiling) with no faces or important action, because a text label is added there later.
-
-SOUND: a big gust of wind, cloth whoosh, a soft thump; no music, no speech.
-
-AVOID: no text, letters, numbers or subtitles; no logos, crests, badges or flag emblems; no real people or celebrity look-alikes; no speech or lip-sync; no extra fingers or deformed hands; no changes to faces, colours or outfits between frames.
-```
-
-
----
-
-## Edit in CapCut
-
-### On-screen text (never in the AI prompt)
-
-| Time | Text | Where |
-|---|---|---|
-| 0-19 s | **FLAG WAR: 🇦🇷 vs 🇧🇷** | top, the whole video |
-| 5-8 s | **hold my tea ☕** | small subtitle next to BUDDY |
-| 10-13 s | ***things escalated*** | small subtitle |
-| 16-19 s | **football fans in Bangladesh 🇧🇩❤️** | small subtitle |
-
-
-Label style for the whole series: bold font, ALL CAPS, white text with a thick black outline, top of the screen, visible from the very first frame.
-
-
-### Sound effects
-
-| Time | Sound |
+| সমস্যা | যোগ করবে |
 |---|---|
-| 0 s | wind |
-| 3 s | satisfied 'ding' |
-| 6 s | whoosh + boom hit on the eye twitch |
-| 10-15 s | an epic drum hit each time a banner grows |
-| 15 s | wind gust |
-| 17 s | soft thump |
-| 18 s | cheerful jingle |
+| পতাকায় চিহ্ন বা অদ্ভুত নকশা এলে | `Banners are plain stripes and plain colours only, no symbols.` |
+| দুই ছাদ অনেক দূরে হলে | `The rooftops are almost touching, with a one-metre gap.` |
+| পতাকা জড়ানোর দৃশ্য ঠিক না হলে | `Show both banners blowing away together and the two friends laughing on the rooftops.` |
 
 
-**Music:** Western stand-off whistle music 5-15 s (like a cowboy duel), cheerful jingle at the end. Use CapCut's library (tracks cleared for commercial use) or the YouTube Audio Library. Never a popular song: it gets muted or claimed.
+সব ভিডিওর সাধারণ সমস্যার সমাধান আছে `00_START_HERE.md`-তে (বাংলা উচ্চারণ, লেখার বানান, সাবটাইটেল)।
 
 
-### Editing tips for this video
-
-- Put a 0.3 s freeze-frame on the eye twitch.
-- Time each banner growth exactly on a drum hit.
-- If you have time, make a 'Part 2' later where the MASCOT wins the flag war.
-
-
-**Loop:** It ends on the two rooftops at golden hour, the same place and light as the first shot.
-
-
-### If the AI gets it wrong
-
-- If the banners become real flags with emblems: add 'plain stripes and plain colours only, no symbols'.
-- If the tangled-banner gag fails: end on both laughing with the banners flapping and add the text '*wind enters the chat*'.
-- If the two rooftops are too far apart: add 'the rooftops are almost touching, a one-metre gap'.
-
-
----
-
-## Post
+## পোস্ট
 
 |  |  |
 |---|---|
 | YouTube Shorts title | Argentina Fan vs Brazil Fan Neighbors 💀 |
-| YouTube description | 1 short line + #shorts #argentina #brazil #football #bangladesh #funny |
-| Facebook Reels caption | আর্জেন্টিনা না ব্রাজিল? ছাদের পতাকাই বলে দেয় 😂🇦🇷🇧🇷 #argentina #brazil #football #bangladesh #funny |
-| Pinned comment (YouTube) | Which side are you on? 🇦🇷🇧🇷 |
-| Pinned comment (Facebook) | তোমার পাড়ায় কার পতাকা সবচেয়ে বড়? 😄 |
-| Cover frame | about 12 s: both giant banners, the two friends glaring. |
+| YouTube description | একটা ছোট লাইন + #shorts #argentina #brazil #football #bangladesh #funny |
+| Facebook caption | আর্জেন্টিনা না ব্রাজিল? ছাদের পতাকাই বলে দেয় 😂🇦🇷🇧🇷 #argentina #brazil #football #bangladesh #funny |
+| পিন করার কমেন্ট (YouTube) | Which side are you on? 🇦🇷🇧🇷 |
+| পিন করার কমেন্ট (Facebook) | তোমার পাড়ায় কার পতাকা সবচেয়ে বড়? 😄 |
+| কভার ছবি | ১৩ সেকেন্ড: দুটো বিশাল পতাকা, নিচে তাকিয়ে থাকা প্রতিবেশীরা |
 
 
-Do not write 'comment YES', 'like if', 'tag 3 friends' or 'share if': Facebook lowers the reach of posts that beg for engagement. A natural question, like the pinned comments above, is fine.
+“comment YES”, “like if”, “tag 3 friends”, “share if” এসব লিখবে না: Facebook এমন পোস্টের reach কমিয়ে দেয়। ওপরের মতো স্বাভাবিক প্রশ্ন ঠিক আছে।
