@@ -1,228 +1,137 @@
-# 09 — FOOTBALL FANS WITH MONEY:
+# 09 — FOOTBALL FANS WITH MONEY 💸
 
-**সংক্ষেপে:** টাকাওয়ালা ভক্ত: নীল-সাদা লিমুজিন, বাসায় স্টেডিয়ামের মতো স্ক্রিন, সোনার সিংহাসন, গোলে আতশবাজি আর হেলিকপ্টারে ব্যানার। তারপর হঠাৎ লোডশেডিং, আর বড়লোকও মোমবাতি হাতে মেঝেতে বসে থাকে।
+**কী হয়:** টাকাওয়ালা ভক্ত: নীল-সাদা লিমুজিন, লাল কার্পেট, বাসায় স্টেডিয়ামের মতো স্ক্রিন, সোনার সিংহাসন, রোবট চা এনে দেয়। গোলে আতশবাজি আর হেলিকপ্টার। তারপর হঠাৎ লোডশেডিং, আর জেনারেটরেও তেল নেই। বড়লোক মাসকট মোমবাতি হাতে মেঝেতে বসে বলে: “টাকা আছে… কারেন্ট নাই।”
+
+**মজাটা কোথায়:** বড়লোকি স্বপ্ন দেখতে সবার ভালো লাগে, কিন্তু শেষে লোডশেডিং সবাইকে সমান করে দেয়। শেষ লেখা MONEY CAN'T BEAT LOAD-SHEDDING। ভিডিও 02 যারা দেখেছে, তারা লোডশেডিংয়ের খোঁচাটায় আরও মজা পাবে।
 
 |  |  |
 |---|---|
-| Series | Football Fans: Bangladesh Edition (video 09 of 10) |
-| Length | about 18-19 s, 9:16, 1080x1920 |
-| Template | "X with money" (like "Car guys with money", 21M views) |
-| Characters | MASCOT |
-| Reference images | Optional: your mascot image (mascot_ref.png). Everyone else is created by Muse from the description in the prompt. |
-| Why people will comment | People love rich-fantasy videos; the power-cut ending is a callback to Video 02, so returning viewers get the joke. |
+| সিরিজ | Football Fans: Bangladesh Edition (ভিডিও 09 / 10) |
+| দৈর্ঘ্য | ৩০ সেকেন্ড, 9:16 (1080x1920) |
+| ফরম্যাট | “X with money” (Lugan3d-এর “Car guys with money”: ২.১ কোটি view) |
+| চরিত্র | মাসকট, রোবট, ধারাভাষ্যকার (শুধু গলা) |
+| কথা আর লেখা | চরিত্ররা বাংলায়, ধারাভাষ্য ইংরেজিতে। লেখা ইংরেজিতে। |
+| ছবি attach | ঐচ্ছিক: মাসকটের ছবি (mascot_ref.png) |
+| prompt-এর দৈর্ঘ্য | 5,719 অক্ষর |
 
 
-## How to make this video
+## Muse-এ যেভাবে বানাবে
 
-1. **No reference images are needed:** every character is described inside the prompt, and Muse creates them from the text. Optional: attach your mascot image (mascot_ref.png) so the MASCOT matches your earlier videos.
-2. **Try Option A first:** paste the MASTER PROMPT into Muse AI and generate the whole video. Make 2-3 versions.
-3. Watch the best version with the checklist in `00_START_HERE.md`. If one shot is weak (face changed, broken hands, random text), regenerate **only that shot** with its clip prompt from Option B. Attach screenshots of the characters from your Option A video, so they look the same, and swap the shot in CapCut.
-4. If Muse cannot make the whole video in one go, make all the clips with Option B: make Clip 1 first, then attach screenshots of its characters to the next clips. Best results: first make the START FRAME as an image, then animate it with the MOTION text (image-to-video).
-5. Edit in CapCut with the tables below (text, sound, music), then post with the captions at the end.
+1. Muse-এ Video বেছে নাও: **9:16, 30 সেকেন্ড**, সবচেয়ে বেশি কোয়ালিটি, **সাউন্ড চালু**। “Enhance prompt” বা “Magic prompt” ধরনের অপশন থাকলে বন্ধ রাখো।
+2. ঐচ্ছিক: মাসকটের ছবি `mascot_ref.png` attach করো, তাহলে মাসকট সব ভিডিওতে একই রকম থাকবে (ছবিটা কীভাবে পাবে: `00_START_HERE.md`)।
+3. নিচের **PROMPT** বক্সের পুরো লেখা কপি করে Muse-এ paste করো। শেষের `ENDING` অংশটা এসেছে কিনা দেখে নাও।
+4. Generate করো। ২-৩টা version বানিয়ে সবচেয়ে ভালোটা রাখো।
+5. নিচের চেকলিস্ট মিলিয়ে দেখো। কিছু ভুল হলে “ভুল হলে” টেবিলের ইংরেজি লাইনটা prompt-এর একদম শেষে যোগ করে আবার বানাও।
 
 
----
-
-## Option A: MASTER PROMPT (try this first)
-
-Attach (optional): your mascot image (mascot_ref.png). Every other character is created from the description.
+## PROMPT (পুরোটা কপি করে Muse-এ দেবে)
 
 ```
-Create a 20-second vertical 9:16 (1080x1920) full-screen comedy short for YouTube Shorts and Facebook Reels. No dialogue.
+Create a complete 30-second vertical 9:16 (1080x1920) animated comedy short, ready to post: picture, character voices with lip-sync, TV commentary, on-screen text, music and sound effects.
 
-WHAT HAPPENS (the joke)
-What a football fan does with money: the MASCOT arrives in a striped limousine, watches the match on a giant screen from a golden throne while a robot butler serves him, and celebrates a goal with fireworks and a helicopter banner. Then the power goes out and he ends up sitting on the floor with a single candle, exactly like every ordinary fan.
+STORY (the viewer must understand this)
+What a fan does with money: the MASCOT arrives in a striped limousine, watches the match on a giant private stadium screen from a golden throne while a robot butler serves tea, and celebrates a goal with fireworks and a helicopter banner. Then the power goes out, the generator has no fuel, and he ends up on the floor with a candle like every ordinary fan. The viewer must understand: money buys everything except protection from load-shedding.
 
 STYLE
-Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy timing: quick setup, clear punchline. Start mid-action in the very first frame (no slow intro). A camera move or a cut every 2-3 seconds, no static frames, no intro card, no logo. Every shot shows ONE clear action, so the joke works with the sound off. Characters look clearly different from each other on purpose (different faces, body shapes, ages, skin tones and colours); the MASCOT is the only round-headed mascot character.
+Stylized 3D cartoon animation (Pixar-like): bright colours, soft cinematic light, big readable expressions, lively motion, quick comedy timing, a cut or camera move every 2-4 seconds, no intro card, no logo. Characters look clearly different from each other on purpose; the MASCOT is the only round-headed mascot.
 
-CHARACTERS (create each one exactly as described and keep them identical in every shot; if a reference image is attached, match it)
-- MASCOT (the channel's mascot): a small, cute cartoon character with a big, perfectly round white head, no hair, large glossy black eyes, a small simple mouth and no nose; teal hoodie, orange baseball cap worn facing forward, sky-blue-and-white striped knitted scarf (he supports Argentina); small body, short arms, white hands, dark grey sneakers. Very expressive.
+CHARACTERS (keep each one identical in every shot; match any attached reference image)
+- MASCOT (Argentina fan): small cute cartoon character, big perfectly round white head, no hair, large glossy black eyes, small expressive mouth, no nose; teal hoodie, orange cap facing forward, sky-blue-and-white striped scarf; short arms, small white hands, dark grey sneakers. Voice: bright, cheeky, slightly squeaky young male.
+- ROBOT BUTLER: small round friendly white robot on one wheel, tiny black bow tie, black screen face with only two glowing dot eyes (no text). Voice: flat, polite robot, speaks Bangla.
 
-RULES
-- TV and phone screens always face away from the camera: we only see their coloured glow on the faces. Never show football footage.
-- Football shirts, scarves and banners are plain colours or plain stripes only: no logos, crests, numbers, names, sun or globe symbols.
-- No text, letters, numbers, subtitles or signs anywhere in the image (they are added later in editing).
-- No real people, real players or celebrity look-alikes. No famous landmarks.
-- Framing: Keep the top 15% of the frame simple (sky, wall or ceiling) with no faces or important action, because a text label is added there later.
-- Friendly, warm humour. Nobody gets hurt.
-- The limousine, the helicopter and every object are unbranded: no logos, no badges.
+VOICES AND LANGUAGE
+- Bangladeshi characters speak Bangla (natural Bangladeshi accent), exactly as written in Bengali script. The English in [brackets] is only the meaning: never say or show it.
+- The TV COMMENTATOR speaks English from the TV, excited like a real broadcast.
+- Clear lip-sync; voices always louder than the music; no subtitles.
+
+ON-SCREEN TEXT (the only text in the video)
+- Style: bold white capital letters with a thick black outline, large and easy to read, like a viral Shorts caption; spelled exactly as written; never cut off.
+- Title at the top centre for the whole video: "FOOTBALL FANS WITH MONEY"
+- Captions appear just under the title; each one replaces the previous one.
 
 SHOT LIST (cut on these times)
-0-5 s  THE ARRIVAL. Night, the driveway of a huge modern mansion with palm trees and glowing lights. A long stretch limousine painted in sky-blue-and-white stripes, with no logos, pulls up. The door opens and the MASCOT steps out wearing small round sunglasses, a thick gold chain and his striped scarf, and walks toward the mansion in slow motion like a superstar while a red carpet rolls out in front of him. Camera: low-angle tracking shot.
+SHOT 1 (0-5 s): THE ARRIVAL
+Picture: Night, a huge modern mansion with palm trees. A long limousine painted in sky-blue-and-white stripes pulls up, a red carpet rolls out, and the MASCOT steps out in small round sunglasses, a thick gold chain and his scarf, walking in slow motion like a superstar. Low-angle tracking shot.
+Voice: MASCOT (Bangla, cool and slow): "আজ ম্যাচ দেখব… স্টাইলে।" [Today I watch the match... in style.]
+Sound: a cash-register 'cha-ching', slow-motion bass.
 
-5-10 s  HOME STADIUM. Inside the mansion: a private home cinema as big as a stadium stand, a giant curved screen that faces away from the camera and lights the room blue, rows of empty velvet seats and a golden throne in the middle. The MASCOT sits on the golden throne; a small, friendly robot butler rolls up with a mountain of popcorn and a tiny cup of tea on a silver tray; the MASCOT takes the tiny cup and sips with his little finger raised. Camera: slow crane down to the throne.
+SHOT 2 (5-11 s): HOME STADIUM
+Picture: A private home cinema as big as a stadium stand: a giant curved screen shows the match, velvet seats, a golden throne. The MASCOT sits on the throne; the ROBOT BUTLER rolls up with a mountain of popcorn and a tiny cup of tea on a silver tray; he sips with his little finger raised. Score bar: "ARG 0-0 BRA".
+Voice: ROBOT BUTLER (Bangla, flat robot voice): "স্যার, আপনার চা।" [Sir, your tea.]
+Text: Caption: "HOME STADIUM".
+Sound: a big room echo, robot beeps, epic orchestral music.
 
-10-15 s  EVERY GOAL:. The mansion at night seen from the garden. Goal! Sky-blue and white fireworks explode above the mansion, confetti cannons fire from the balcony, and a helicopter flies past towing a giant sky-blue-and-white striped banner. The MASCOT stands on the balcony, arms wide, celebrating like a king. Camera: wide shot slowly pushing in.
+SHOT 3 (11-17 s): EVERY GOAL
+Picture: The giant screen shows a goal. Outside, sky-blue and white fireworks explode over the mansion, confetti cannons fire, and a helicopter tows a giant striped banner past. The MASCOT on the balcony, arms wide, celebrates like a king. Score bar: "ARG 1-0 BRA".
+Voice: TV COMMENTATOR (English, from the screen): "GOAL!"
+Voice: MASCOT (Bangla, roaring like a king): "গোওওওল!" [Goal!]
+Sound: fireworks, a helicopter, confetti pops.
 
-15-20 s  POWER CUT (PUNCHLINE). The giant home cinema, everything glowing, the MASCOT on his throne still celebrating. Suddenly every light, the screen and the fireworks outside go dark at once: a power cut. Silence. A moment later a single small candle is lit, showing the MASCOT sitting on the floor next to the throne, holding the candle, with the same tired, resigned face as any ordinary fan. Camera: still, then a slow push-in on his face in the candlelight. Hold the last frame.
+SHOT 4 (17-21 s): POWER CUT
+Picture: Inside again: every light, the giant screen and the fireworks go dark at once. Total darkness, only the MASCOT's eyes blinking; the robot's dot eyes fade out.
+Sound: a power-down 'vwoom', the music stops dead, crickets.
 
-SOUND (only if the tool makes audio)
-No speech and no music. Natural sounds only: car door, footsteps on carpet; big room echo, robot beeps; fireworks, helicopter, confetti pops; power-down sound, total silence, a match strike, crickets.
+SHOT 5 (21-27 s): NO FUEL
+Picture: A match is struck: in candlelight the MASCOT sits on the floor beside the throne, sweating, fanning himself with a paper fan; the robot is slumped beside him, eyes dim.
+Voice: ROBOT BUTLER (Bangla, slowing down like a dying battery): "স্যার… জেনারেটরে তেল নাই…" [Sir... the generator has no fuel...]
+Voice: MASCOT (Bangla, tired, resigned): "টাকা আছে… কারেন্ট নাই।" [I have money... but no electricity.]
+Sound: a match strike, crickets, a mosquito buzzing.
+
+SHOT 6 (27-30 s): THE TRUTH
+Picture: Slow push-in on his tired face in the candlelight; a mosquito lands on his head. Hold the last frame.
+Text: Big centre text: "MONEY CAN'T BEAT LOAD-SHEDDING".
+Sound: crickets, a sad trombone 'wah wah'.
+
+FOOTBALL ON TV
+Any match on a screen is a simple stylized cartoon broadcast: night stadium, big crowd, generic cartoon players without real faces. ARGENTINA wears sky-blue-and-white vertical stripes, BRAZIL yellow with green trim. No logos, crests or shirt numbers. The score bar shows only the score given in the shot.
+
+RULES
+- No other text, letters, numbers, signs or logos anywhere (walls, shirts, banners, phone screens).
+- No real people, real players or celebrity look-alikes; no famous landmarks.
+- Keep faces and key action out of the top 15% of the frame (the title area).
+- Friendly humour; nobody gets hurt.
+- The limousine, the helicopter and every object are unbranded: no logos, no badges.
+
+MUSIC
+An epic 'rich' orchestral beat until the power cut, then a hard stop; only crickets after. Original music, no famous songs.
 
 ENDING
-It ends in candlelight; the restart with the glowing mansion makes the contrast funny again.
+End on his face in the candlelight; the video loops back to the glowing mansion.
 ```
 
 
----
+## ভিডিও বানানোর পর চেক করো
 
-## Option B: clip-by-clip prompts (to fix one shot, or if Option A does not work)
-
-If Muse has a separate *negative prompt* box, move the AVOID line there.
-
-
-### Clip 1 (0-5 s): The arrival
-
-Attach (optional, keeps the characters the same): your mascot image (mascot_ref.png)
-
-```
-Vertical 9:16, 1080x1920, 5 seconds. Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy short, no dialogue. Characters look clearly different from each other on purpose (different faces, body shapes, ages, skin tones and colours); the MASCOT is the only round-headed mascot character.
-
-Characters (create each one exactly as described; if a reference image or screenshot is attached, match it):
-- MASCOT (the channel's mascot): a small, cute cartoon character with a big, perfectly round white head, no hair, large glossy black eyes, a small simple mouth and no nose; teal hoodie, orange baseball cap worn facing forward, sky-blue-and-white striped knitted scarf (he supports Argentina); small body, short arms, white hands, dark grey sneakers. Very expressive.
-
-START FRAME: Night, the driveway of a huge modern mansion with palm trees and glowing lights. A long stretch limousine painted in sky-blue-and-white stripes, with no logos, pulls up.
-
-MOTION: The door opens and the MASCOT steps out wearing small round sunglasses, a thick gold chain and his striped scarf, and walks toward the mansion in slow motion like a superstar while a red carpet rolls out in front of him. Camera: low-angle tracking shot.
-
-FRAMING: keep the top 15% of the frame simple (sky, wall or ceiling) with no faces or important action, because a text label is added there later.
-
-SOUND: car door, footsteps on carpet; no music, no speech.
-
-AVOID: no text, letters, numbers or subtitles; no logos, crests, badges or flag emblems; no real people or celebrity look-alikes; no speech or lip-sync; no extra fingers or deformed hands; no changes to faces, colours or outfits between frames.
-```
+- [ ] সব লেখার বানান ঠিক: `FOOTBALL FANS WITH MONEY`, `HOME STADIUM`, `MONEY CAN'T BEAT LOAD-SHEDDING`
+- [ ] TV-তে খেলা আর স্কোর পরিষ্কার দেখা যায়: `ARG 0-0 BRA`, `ARG 1-0 BRA`
+- [ ] বাংলা কথাগুলো পরিষ্কার শোনা যায় আর ঠোঁট মেলে: “আজ ম্যাচ দেখব… স্টাইলে।”, “স্যার, আপনার চা।”, “গোওওওল!”, “স্যার… জেনারেটরে তেল নাই…”, “টাকা আছে… কারেন্ট নাই।”
+- [ ] রোবটের মুখের পর্দায় শুধু দুটো চোখ, কোনো লেখা নেই
+- [ ] চরিত্রের চেহারা শুরু থেকে শেষ পর্যন্ত একই; হাত-আঙুল ঠিক; কোথাও লোগো, জার্সি নম্বর বা আসল খেলোয়াড়ের মুখ নেই
+- [ ] ব্র্যাকেটের ইংরেজি অর্থ কেউ বলে না, স্ক্রিনেও আসে না
 
 
-### Clip 2 (5-10 s): Home stadium
+## ভুল হলে (ইংরেজি লাইনটা prompt-এর একদম শেষে যোগ করে আবার বানাও)
 
-Attach (optional, keeps the characters the same): your mascot image (mascot_ref.png)
-
-```
-Vertical 9:16, 1080x1920, 5 seconds. Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy short, no dialogue. Characters look clearly different from each other on purpose (different faces, body shapes, ages, skin tones and colours); the MASCOT is the only round-headed mascot character.
-
-Characters (create each one exactly as described; if a reference image or screenshot is attached, match it):
-- MASCOT (the channel's mascot): a small, cute cartoon character with a big, perfectly round white head, no hair, large glossy black eyes, a small simple mouth and no nose; teal hoodie, orange baseball cap worn facing forward, sky-blue-and-white striped knitted scarf (he supports Argentina); small body, short arms, white hands, dark grey sneakers. Very expressive.
-
-START FRAME: Inside the mansion: a private home cinema as big as a stadium stand, a giant curved screen that faces away from the camera and lights the room blue, rows of empty velvet seats and a golden throne in the middle.
-
-MOTION: The MASCOT sits on the golden throne; a small, friendly robot butler rolls up with a mountain of popcorn and a tiny cup of tea on a silver tray; the MASCOT takes the tiny cup and sips with his little finger raised. Camera: slow crane down to the throne.
-
-FRAMING: keep the top 15% of the frame simple (sky, wall or ceiling) with no faces or important action, because a text label is added there later.
-
-SOUND: big room echo, robot beeps; no music, no speech.
-
-AVOID: no text, letters, numbers or subtitles; no logos, crests, badges or flag emblems; no real people or celebrity look-alikes; no speech or lip-sync; no extra fingers or deformed hands; no changes to faces, colours or outfits between frames.
-```
-
-
-### Clip 3 (10-15 s): Every goal:
-
-Attach (optional, keeps the characters the same): your mascot image (mascot_ref.png)
-
-```
-Vertical 9:16, 1080x1920, 5 seconds. Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy short, no dialogue. Characters look clearly different from each other on purpose (different faces, body shapes, ages, skin tones and colours); the MASCOT is the only round-headed mascot character.
-
-Characters (create each one exactly as described; if a reference image or screenshot is attached, match it):
-- MASCOT (the channel's mascot): a small, cute cartoon character with a big, perfectly round white head, no hair, large glossy black eyes, a small simple mouth and no nose; teal hoodie, orange baseball cap worn facing forward, sky-blue-and-white striped knitted scarf (he supports Argentina); small body, short arms, white hands, dark grey sneakers. Very expressive.
-
-START FRAME: The mansion at night seen from the garden.
-
-MOTION: Goal! Sky-blue and white fireworks explode above the mansion, confetti cannons fire from the balcony, and a helicopter flies past towing a giant sky-blue-and-white striped banner. The MASCOT stands on the balcony, arms wide, celebrating like a king. Camera: wide shot slowly pushing in.
-
-FRAMING: keep the top 15% of the frame simple (sky, wall or ceiling) with no faces or important action, because a text label is added there later.
-
-SOUND: fireworks, helicopter, confetti pops; no music, no speech.
-
-AVOID: no text, letters, numbers or subtitles; no logos, crests, badges or flag emblems; no real people or celebrity look-alikes; no speech or lip-sync; no extra fingers or deformed hands; no changes to faces, colours or outfits between frames.
-```
-
-
-### Clip 4 (15-20 s): Power cut (punchline)
-
-Attach (optional, keeps the characters the same): your mascot image (mascot_ref.png)
-
-```
-Vertical 9:16, 1080x1920, 5 seconds. Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy short, no dialogue. Characters look clearly different from each other on purpose (different faces, body shapes, ages, skin tones and colours); the MASCOT is the only round-headed mascot character.
-
-Characters (create each one exactly as described; if a reference image or screenshot is attached, match it):
-- MASCOT (the channel's mascot): a small, cute cartoon character with a big, perfectly round white head, no hair, large glossy black eyes, a small simple mouth and no nose; teal hoodie, orange baseball cap worn facing forward, sky-blue-and-white striped knitted scarf (he supports Argentina); small body, short arms, white hands, dark grey sneakers. Very expressive.
-
-START FRAME: The giant home cinema, everything glowing, the MASCOT on his throne still celebrating.
-
-MOTION: Suddenly every light, the screen and the fireworks outside go dark at once: a power cut. Silence. A moment later a single small candle is lit, showing the MASCOT sitting on the floor next to the throne, holding the candle, with the same tired, resigned face as any ordinary fan. Camera: still, then a slow push-in on his face in the candlelight. Hold the last frame.
-
-FRAMING: keep the top 15% of the frame simple (sky, wall or ceiling) with no faces or important action, because a text label is added there later.
-
-SOUND: power-down sound, total silence, a match strike, crickets; no music, no speech.
-
-AVOID: no text, letters, numbers or subtitles; no logos, crests, badges or flag emblems; no real people or celebrity look-alikes; no speech or lip-sync; no extra fingers or deformed hands; no changes to faces, colours or outfits between frames.
-```
-
-
----
-
-## Edit in CapCut
-
-### On-screen text (never in the AI prompt)
-
-| Time | Text | Where |
-|---|---|---|
-| 0-19 s | **FOOTBALL FANS WITH MONEY:** | top, the whole video |
-| 5-8 s | **home stadium 🏟️** | small subtitle |
-| 10-13 s | **every goal:** | small subtitle |
-| 15.5-19 s | **power cut doesn't care 💀** | small subtitle |
-
-
-Label style for the whole series: bold font, ALL CAPS, white text with a thick black outline, top of the screen, visible from the very first frame.
-
-
-### Sound effects
-
-| Time | Sound |
+| সমস্যা | যোগ করবে |
 |---|---|
-| 0 s | cash register 'cha-ching' |
-| 1-4 s | slow-motion bass |
-| 6 s | robot beeps |
-| 10 s | fireworks |
-| 15 s | power-down sound |
-| 16 s | silence |
-| 17 s | match strike |
-| 18 s | crickets |
+| লিমুজিনে লোগো এলে | `Plain unbranded car, no logos, no badges.` |
+| হোম সিনেমা বেশি অন্ধকার হলে | `Bright screen glow fills the home cinema.` |
+| সানগ্লাসে মাসকটের মুখ বদলে গেলে | `No sunglasses; keep only the gold chain.` |
 
 
-**Music:** Epic 'rich' hip-hop or orchestral beat 0-15 s, then a hard stop at 15 s. Use CapCut's library (tracks cleared for commercial use) or the YouTube Audio Library. Never a popular song: it gets muted or claimed.
+সব ভিডিওর সাধারণ সমস্যার সমাধান আছে `00_START_HERE.md`-তে (বাংলা উচ্চারণ, লেখার বানান, সাবটাইটেল)।
 
 
-### Editing tips for this video
-
-- Speed up the slow-motion walk to 1.3x if it drags.
-- At 15 s make the screen truly black for 0.5 s before the candle appears.
-- Post this after Video 02 so the power-cut callback lands.
-
-
-**Loop:** It ends in candlelight; the restart with the glowing mansion makes the contrast funny again.
-
-
-### If the AI gets it wrong
-
-- If the limousine gets a logo: add 'plain unbranded car, no logos, no badges'.
-- If the throne room is too dark: add 'bright blue screen glow fills the room'.
-- If the sunglasses change his face: remove the sunglasses and keep only the gold chain.
-
-
----
-
-## Post
+## পোস্ট
 
 |  |  |
 |---|---|
 | YouTube Shorts title | Football Fans With Money 💀 |
-| YouTube description | 1 short line + #shorts #football #rich #funny #bangladesh #animation |
-| Facebook Reels caption | টাকা থাকলে সব কেনা যায়… লোডশেডিং ছাড়া 💀💸 #football #rich #funny #bangladesh #animation |
-| Pinned comment (YouTube) | What would you buy first as a rich fan? 💸 |
-| Pinned comment (Facebook) | টাকা থাকলে ম্যাচ দেখতে তুমি কী করতে? 😄 |
-| Cover frame | about 12 s: fireworks over the mansion, the MASCOT on the balcony. |
+| YouTube description | একটা ছোট লাইন + #shorts #football #rich #funny #bangladesh #animation |
+| Facebook caption | টাকা থাকলে সব কেনা যায়… লোডশেডিং ছাড়া 💀💸 #football #rich #funny #bangladesh #animation |
+| পিন করার কমেন্ট (YouTube) | What would you buy first as a rich fan? 💸 |
+| পিন করার কমেন্ট (Facebook) | টাকা থাকলে ম্যাচ দেখতে তুমি কী করতে? 😄 |
+| কভার ছবি | ১৪ সেকেন্ড: বাড়ির ওপর আতশবাজি, বারান্দায় মাসকট |
 
 
-Do not write 'comment YES', 'like if', 'tag 3 friends' or 'share if': Facebook lowers the reach of posts that beg for engagement. A natural question, like the pinned comments above, is fine.
+“comment YES”, “like if”, “tag 3 friends”, “share if” এসব লিখবে না: Facebook এমন পোস্টের reach কমিয়ে দেয়। ওপরের মতো স্বাভাবিক প্রশ্ন ঠিক আছে।

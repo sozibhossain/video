@@ -1,232 +1,140 @@
 # 07 — THE MORNING AFTER YOUR TEAM LOSES 😭
 
-**সংক্ষেপে:** আগের রাতে মাসকটের দল হেরেছে। সকালে দরজা খুলতেই বাডি মিষ্টির বাক্স হাতে হাজির। মাসকট দরজা বন্ধ করে লুকায়, কিন্তু বাডি প্রতিটা জানালায় হাজির। শেষে মাসকট রাগ করে একটা মিষ্টি খায় আর না চাইতেও হেসে ফেলে।
+**কী হয়:** রাতে আর্জেন্টিনা ব্রাজিলের কাছে হেরেছে, মাসকট ভেঙে পড়েছে। সকালে দরজা খুলতেই বাডি মিষ্টির বাক্স হাতে: “মিষ্টি খা, বন্ধু!” মাসকট দরজা বন্ধ করে সোফার নিচে লুকায়, কিন্তু বাডি প্রতিটা জানালায় হাজির। শেষে মাসকট রাগ করে একটা মিষ্টি খায়, না চাইতেও হেসে ফেলে: “পরের ম্যাচে দেখিস!”
+
+**মজাটা কোথায়:** সবার এমন একজন বন্ধু আছে যে নিজের দল জিতলে পরদিন সকালেই খোঁচা দিতে আসে। দর্শক বন্ধুকে ট্যাগ করবে। আর্জেন্টিনা ভক্তরা প্রতিশোধের পর্ব চাইবে, সেটাই পরের ভিডিওর আইডিয়া।
 
 |  |  |
 |---|---|
-| Series | Football Fans: Bangladesh Edition (video 07 of 10) |
-| Length | about 18-19 s, 9:16, 1080x1920 |
-| Template | Rivalry + relatable moment |
-| Characters | MASCOT, BUDDY |
-| Reference images | Optional: your mascot image (mascot_ref.png). Everyone else is created by Muse from the description in the prompt. |
-| Why people will comment | Everyone has a friend like BUDDY: comments like 'this is my neighbour' and tags. Argentina fans will ask for revenge, which is your next video idea. |
+| সিরিজ | Football Fans: Bangladesh Edition (ভিডিও 07 / 10) |
+| দৈর্ঘ্য | ৩০ সেকেন্ড, 9:16 (1080x1920) |
+| ফরম্যাট | খুনসুটি + সবার চেনা মুহূর্ত |
+| চরিত্র | মাসকট, বাডি, ধারাভাষ্যকার (শুধু গলা) |
+| কথা আর লেখা | চরিত্ররা বাংলায়, ধারাভাষ্য ইংরেজিতে। লেখা ইংরেজিতে। |
+| ছবি attach | ঐচ্ছিক: মাসকটের ছবি (mascot_ref.png) |
+| prompt-এর দৈর্ঘ্য | 6,014 অক্ষর |
 
 
-## How to make this video
+## Muse-এ যেভাবে বানাবে
 
-1. **No reference images are needed:** every character is described inside the prompt, and Muse creates them from the text. Optional: attach your mascot image (mascot_ref.png) so the MASCOT matches your earlier videos.
-2. **Try Option A first:** paste the MASTER PROMPT into Muse AI and generate the whole video. Make 2-3 versions.
-3. Watch the best version with the checklist in `00_START_HERE.md`. If one shot is weak (face changed, broken hands, random text), regenerate **only that shot** with its clip prompt from Option B. Attach screenshots of the characters from your Option A video, so they look the same, and swap the shot in CapCut.
-4. If Muse cannot make the whole video in one go, make all the clips with Option B: make Clip 1 first, then attach screenshots of its characters to the next clips. Best results: first make the START FRAME as an image, then animate it with the MOTION text (image-to-video).
-5. Edit in CapCut with the tables below (text, sound, music), then post with the captions at the end.
+1. Muse-এ Video বেছে নাও: **9:16, 30 সেকেন্ড**, সবচেয়ে বেশি কোয়ালিটি, **সাউন্ড চালু**। “Enhance prompt” বা “Magic prompt” ধরনের অপশন থাকলে বন্ধ রাখো।
+2. ঐচ্ছিক: মাসকটের ছবি `mascot_ref.png` attach করো, তাহলে মাসকট সব ভিডিওতে একই রকম থাকবে (ছবিটা কীভাবে পাবে: `00_START_HERE.md`)।
+3. নিচের **PROMPT** বক্সের পুরো লেখা কপি করে Muse-এ paste করো। শেষের `ENDING` অংশটা এসেছে কিনা দেখে নাও।
+4. Generate করো। ২-৩টা version বানিয়ে সবচেয়ে ভালোটা রাখো।
+5. নিচের চেকলিস্ট মিলিয়ে দেখো। কিছু ভুল হলে “ভুল হলে” টেবিলের ইংরেজি লাইনটা prompt-এর একদম শেষে যোগ করে আবার বানাও।
 
 
----
-
-## Option A: MASTER PROMPT (try this first)
-
-Attach (optional): your mascot image (mascot_ref.png). Every other character is created from the description.
+## PROMPT (পুরোটা কপি করে Muse-এ দেবে)
 
 ```
-Create a 20-second vertical 9:16 (1080x1920) full-screen comedy short for YouTube Shorts and Facebook Reels. No dialogue.
+Create a complete 30-second vertical 9:16 (1080x1920) animated comedy short, ready to post: picture, character voices with lip-sync, TV commentary, on-screen text, music and sound effects.
 
-WHAT HAPPENS (the joke)
-The morning after the MASCOT's team lost, he opens his front door and finds BUDDY, who supports the winning team, waiting with a stack of victory sweets. The MASCOT slams the door and hides, but BUDDY keeps popping up at every window. Finally the MASCOT gives up, eats one sweet angrily, and smiles against his will.
+STORY (the viewer must understand this)
+Last night Argentina lost to Brazil and the MASCOT is heartbroken. Next morning BUDDY, the Brazil fan, is at his door with a stack of victory sweets. The MASCOT slams the door and hides, but BUDDY pops up at every window. Finally the MASCOT eats one sweet angrily and smiles against his will. The viewer must understand: the loss hurt, the teasing is relentless, and the friendship wins.
 
 STYLE
-Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy timing: quick setup, clear punchline. Start mid-action in the very first frame (no slow intro). A camera move or a cut every 2-3 seconds, no static frames, no intro card, no logo. Every shot shows ONE clear action, so the joke works with the sound off. Characters look clearly different from each other on purpose (different faces, body shapes, ages, skin tones and colours); the MASCOT is the only round-headed mascot character.
+Stylized 3D cartoon animation (Pixar-like): bright colours, soft cinematic light, big readable expressions, lively motion, quick comedy timing, a cut or camera move every 2-4 seconds, no intro card, no logo. Characters look clearly different from each other on purpose; the MASCOT is the only round-headed mascot.
 
-CHARACTERS (create each one exactly as described and keep them identical in every shot; if a reference image is attached, match it)
-- MASCOT (the channel's mascot): a small, cute cartoon character with a big, perfectly round white head, no hair, large glossy black eyes, a small simple mouth and no nose; teal hoodie, orange baseball cap worn facing forward, sky-blue-and-white striped knitted scarf (he supports Argentina); small body, short arms, white hands, dark grey sneakers. Very expressive.
-- BUDDY (the MASCOT's next-door neighbour, best friend and football rival): a tall, chubby young Bangladeshi man in Pixar-like 3D style, much bigger than the MASCOT; warm brown skin, round cheeks, a big mop of curly black hair, a thin moustache, a wide grin with a small gap between his front teeth; bright yellow football shirt with a green collar (no logo, no number), green-and-yellow striped scarf, dark green shorts, rubber sandals. Loud, cheeky and confident (he supports Brazil).
+CHARACTERS (keep each one identical in every shot; match any attached reference image)
+- MASCOT (Argentina fan): small cute cartoon character, big perfectly round white head, no hair, large glossy black eyes, small expressive mouth, no nose; teal hoodie, orange cap facing forward, sky-blue-and-white striped scarf; short arms, small white hands, dark grey sneakers. Voice: bright, cheeky, slightly squeaky young male.
+- BUDDY (the MASCOT's neighbour and best friend, Brazil fan): tall, chubby young Bangladeshi man, much bigger than the MASCOT; warm brown skin, round cheeks, big mop of curly black hair, thin moustache, wide gap-toothed grin; bright yellow football shirt with green collar (no logo, no number), green-and-yellow scarf, dark green shorts, sandals. Voice: loud, deep, jolly.
 
-RULES
-- TV and phone screens always face away from the camera: we only see their coloured glow on the faces. Never show football footage.
-- Football shirts, scarves and banners are plain colours or plain stripes only: no logos, crests, numbers, names, sun or globe symbols.
-- No text, letters, numbers, subtitles or signs anywhere in the image (they are added later in editing).
-- No real people, real players or celebrity look-alikes. No famous landmarks.
-- Framing: Keep the top 15% of the frame simple (sky, wall or ceiling) with no faces or important action, because a text label is added there later.
-- Friendly, warm humour. Nobody gets hurt.
-- BUDDY is friendly and cheerful, never creepy: bright daylight, big smile.
-- The sweets are round white syrupy sweets (roshogolla) in white boxes.
+VOICES AND LANGUAGE
+- Bangladeshi characters speak Bangla (natural Bangladeshi accent), exactly as written in Bengali script. The English in [brackets] is only the meaning: never say or show it.
+- The TV COMMENTATOR speaks English from the TV, excited like a real broadcast.
+- Clear lip-sync; voices always louder than the music; no subtitles.
+
+ON-SCREEN TEXT (the only text in the video)
+- Style: bold white capital letters with a thick black outline, large and easy to read, like a viral Shorts caption; spelled exactly as written; never cut off.
+- Title at the top centre for the whole video: "THE MORNING AFTER YOUR TEAM LOSES"
+- Captions appear just under the title; each one replaces the previous one.
 
 SHOT LIST (cut on these times)
-0-5 s  THE DOOR. Morning sunlight; the MASCOT opens the front door of his sky-blue-and-white striped house, sleepy, a toothbrush in his mouth, his scarf drooping. Outside the gate stands BUDDY with a huge grin, holding a tall stack of white sweet boxes tied with yellow and green ribbons. The MASCOT's eyes go wide, the toothbrush drops from his mouth, and he slams the door shut instantly. Camera: over-the-shoulder from inside, then a quick cut to the slam.
+SHOT 1 (0-5 s): LAST NIGHT
+Picture: Full-screen TV broadcast: the final whistle; players in yellow (BRAZIL) celebrate, players in sky-blue-and-white stripes (ARGENTINA) fall to their knees. Quick cut: the MASCOT on his sofa at night, scarf over his face, sliding down to the floor. Score bar: "ARG 0-1 BRA FULL TIME".
+Voice: TV COMMENTATOR (English): "It's all over! Brazil win it!"
+Voice: MASCOT (Bangla, crushed): "না… না… না…" [No... no... no...]
+Text: Caption: "LAST NIGHT:".
+Sound: the final whistle, crowd noise, a sad trombone.
 
-5-10 s  HIDING MODE. Inside the living room: the MASCOT stands with his back pressed against the closed door, panting. He runs around in a panic: snaps the curtains shut, switches off the light and dives under the sofa, leaving only his orange cap sticking out. The doorbell rings again and again. Camera: fast handheld shot following him.
+SHOT 2 (5-10 s): THE NEXT MORNING
+Picture: Bright morning; the sleepy MASCOT opens the door of his striped house, toothbrush in his mouth. At the gate BUDDY grins, holding a tall stack of white sweet boxes tied with yellow-green ribbons. The toothbrush drops; the MASCOT slams the door.
+Voice: BUDDY (Bangla, sing-song, very cheerful): "মিষ্টি খা, বন্ধু!" [Have some sweets, buddy!]
+Text: Caption: "THE NEXT MORNING:".
+Sound: morning birds, a boom hit when he sees BUDDY, a door slam.
 
-10-15 s  HE'S EVERYWHERE. The darkened living room; only the MASCOT's cap and eyes peek out from under the sofa. BUDDY's smiling face appears at the window, holding up the sweets; the MASCOT turns away, and BUDDY is now at the other window; he turns again, and BUDDY is standing right behind the sofa, smiling, holding out a sweet. Cartoon impossible timing. Camera: quick cuts between the windows and the MASCOT's horrified face.
+SHOT 3 (10-16 s): HIDING MODE
+Picture: Inside, the MASCOT panics: snaps the curtains shut, switches off the light and dives under the sofa, only his orange cap sticking out. The doorbell rings again and again.
+Voice: BUDDY (Bangla, from outside, sing-song): "মিষ্টিইইই…" [Sweeeets...]
+Sound: doorbell ringing non-stop, a curtain swish, scrambling feet, horror-comedy music.
 
-15-20 s  GIVING UP (PUNCHLINE). Both sit on the sofa; BUDDY holds out an open box of round white sweets toward the MASCOT, who sits with arms crossed, sulking, looking away. The MASCOT sighs, takes one sweet without looking and eats it angrily; then his face slowly melts into a happy smile against his will. He points a finger at BUDDY as if to say 'next time', and BUDDY laughs. Camera: push-in on the MASCOT's face changing from sulk to smile. Hold the last frame.
+SHOT 4 (16-22 s): HE'S EVERYWHERE
+Picture: BUDDY's smiling face appears at one window holding up the sweets; the MASCOT turns away, BUDDY is at the other window; he turns again, BUDDY is right behind the sofa holding out one sweet. Cartoon impossible timing, quick cuts.
+Voice: BUDDY (Bangla, right behind him, sweetly): "একটা খা!" [Just eat one!]
+Sound: a comedic 'pop' each time BUDDY appears, a gulp.
 
-SOUND (only if the tool makes audio)
-No speech and no music. Natural sounds only: morning birds, a door slam; doorbell ringing over and over, curtain swish, scrambling feet; three comedic pop sounds, a gulp; chewing, a happy 'mm'.
+SHOT 5 (22-27 s): GIVING UP
+Picture: On the sofa BUDDY holds out an open box of round white sweets. The MASCOT, arms crossed, sulking, eats one angrily; his face slowly melts into a smile against his will, and he points at BUDDY. Push-in on his face.
+Voice: MASCOT (Bangla, mouth full, half angry, half smiling): "পরের ম্যাচে দেখিস!" [Just wait for the next match!]
+Sound: chewing, a happy 'mmm', a happy chime.
+
+SHOT 6 (27-30 s): REVENGE
+Picture: BUDDY laughs and hands him a second sweet; the MASCOT takes it, still pretending to be angry. Hold the last frame.
+Voice: BUDDY (Bangla, laughing): "আচ্ছা, আচ্ছা!" [Okay, okay!]
+Text: Big centre text: "NEXT MATCH: REVENGE".
+Sound: both laughing, a cheerful jingle.
+
+FOOTBALL ON TV
+Any match on a screen is a simple stylized cartoon broadcast: night stadium, big crowd, generic cartoon players without real faces. ARGENTINA wears sky-blue-and-white vertical stripes, BRAZIL yellow with green trim. No logos, crests or shirt numbers. The score bar shows only the score given in the shot.
+
+RULES
+- No other text, letters, numbers, signs or logos anywhere (walls, shirts, banners, phone screens).
+- No real people, real players or celebrity look-alikes; no famous landmarks.
+- Keep faces and key action out of the top 15% of the frame (the title area).
+- Friendly humour; nobody gets hurt.
+- BUDDY is friendly and cheerful, never creepy: bright daylight, big smile.
+- The sweets are round white syrupy sweets (roshogolla) in plain white boxes.
+
+MUSIC
+A sad trombone for last night, horror-comedy suspense music while BUDDY hunts him, a sweet happy jingle at the end. Original music, no famous songs.
 
 ENDING
-It ends on the sofa with both friends; the restart at the front door feels like 'the next morning'.
+End on the two friends on the sofa; the video loops back to last night's final whistle.
 ```
 
 
----
+## ভিডিও বানানোর পর চেক করো
 
-## Option B: clip-by-clip prompts (to fix one shot, or if Option A does not work)
-
-If Muse has a separate *negative prompt* box, move the AVOID line there.
-
-
-### Clip 1 (0-5 s): The door
-
-Attach (optional, keeps the characters the same): your mascot image (mascot_ref.png); a screenshot of BUDDY from your Option A video (or their reference image, if you made one)
-
-```
-Vertical 9:16, 1080x1920, 5 seconds. Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy short, no dialogue. Characters look clearly different from each other on purpose (different faces, body shapes, ages, skin tones and colours); the MASCOT is the only round-headed mascot character.
-
-Characters (create each one exactly as described; if a reference image or screenshot is attached, match it):
-- MASCOT (the channel's mascot): a small, cute cartoon character with a big, perfectly round white head, no hair, large glossy black eyes, a small simple mouth and no nose; teal hoodie, orange baseball cap worn facing forward, sky-blue-and-white striped knitted scarf (he supports Argentina); small body, short arms, white hands, dark grey sneakers. Very expressive.
-- BUDDY (the MASCOT's next-door neighbour, best friend and football rival): a tall, chubby young Bangladeshi man in Pixar-like 3D style, much bigger than the MASCOT; warm brown skin, round cheeks, a big mop of curly black hair, a thin moustache, a wide grin with a small gap between his front teeth; bright yellow football shirt with a green collar (no logo, no number), green-and-yellow striped scarf, dark green shorts, rubber sandals. Loud, cheeky and confident (he supports Brazil).
-
-START FRAME: Morning sunlight; the MASCOT opens the front door of his sky-blue-and-white striped house, sleepy, a toothbrush in his mouth, his scarf drooping.
-
-MOTION: Outside the gate stands BUDDY with a huge grin, holding a tall stack of white sweet boxes tied with yellow and green ribbons. The MASCOT's eyes go wide, the toothbrush drops from his mouth, and he slams the door shut instantly. Camera: over-the-shoulder from inside, then a quick cut to the slam.
-
-FRAMING: keep the top 15% of the frame simple (sky, wall or ceiling) with no faces or important action, because a text label is added there later.
-
-SOUND: morning birds, a door slam; no music, no speech.
-
-AVOID: no text, letters, numbers or subtitles; no logos, crests, badges or flag emblems; no real people or celebrity look-alikes; no speech or lip-sync; no extra fingers or deformed hands; no changes to faces, colours or outfits between frames.
-```
+- [ ] সব লেখার বানান ঠিক: `THE MORNING AFTER YOUR TEAM LOSES`, `LAST NIGHT:`, `THE NEXT MORNING:`, `NEXT MATCH: REVENGE`
+- [ ] TV-তে খেলা আর স্কোর পরিষ্কার দেখা যায়: `ARG 0-1 BRA FULL TIME`
+- [ ] বাংলা কথাগুলো পরিষ্কার শোনা যায় আর ঠোঁট মেলে: “না… না… না…”, “মিষ্টি খা, বন্ধু!”, “মিষ্টিইইই…”, “একটা খা!”, “পরের ম্যাচে দেখিস!”, “আচ্ছা, আচ্ছা!”
+- [ ] বাডিকে কখনো ভয়ংকর লাগে না, সবসময় হাসিখুশি
+- [ ] চরিত্রের চেহারা শুরু থেকে শেষ পর্যন্ত একই; হাত-আঙুল ঠিক; কোথাও লোগো, জার্সি নম্বর বা আসল খেলোয়াড়ের মুখ নেই
+- [ ] ব্র্যাকেটের ইংরেজি অর্থ কেউ বলে না, স্ক্রিনেও আসে না
 
 
-### Clip 2 (5-10 s): Hiding mode
+## ভুল হলে (ইংরেজি লাইনটা prompt-এর একদম শেষে যোগ করে আবার বানাও)
 
-Attach (optional, keeps the characters the same): your mascot image (mascot_ref.png)
-
-```
-Vertical 9:16, 1080x1920, 5 seconds. Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy short, no dialogue. Characters look clearly different from each other on purpose (different faces, body shapes, ages, skin tones and colours); the MASCOT is the only round-headed mascot character.
-
-Characters (create each one exactly as described; if a reference image or screenshot is attached, match it):
-- MASCOT (the channel's mascot): a small, cute cartoon character with a big, perfectly round white head, no hair, large glossy black eyes, a small simple mouth and no nose; teal hoodie, orange baseball cap worn facing forward, sky-blue-and-white striped knitted scarf (he supports Argentina); small body, short arms, white hands, dark grey sneakers. Very expressive.
-
-START FRAME: Inside the living room: the MASCOT stands with his back pressed against the closed door, panting.
-
-MOTION: He runs around in a panic: snaps the curtains shut, switches off the light and dives under the sofa, leaving only his orange cap sticking out. The doorbell rings again and again. Camera: fast handheld shot following him.
-
-FRAMING: keep the top 15% of the frame simple (sky, wall or ceiling) with no faces or important action, because a text label is added there later.
-
-SOUND: doorbell ringing over and over, curtain swish, scrambling feet; no music, no speech.
-
-AVOID: no text, letters, numbers or subtitles; no logos, crests, badges or flag emblems; no real people or celebrity look-alikes; no speech or lip-sync; no extra fingers or deformed hands; no changes to faces, colours or outfits between frames.
-```
-
-
-### Clip 3 (10-15 s): He's everywhere
-
-Attach (optional, keeps the characters the same): your mascot image (mascot_ref.png); a screenshot of BUDDY from your Option A video (or their reference image, if you made one)
-
-```
-Vertical 9:16, 1080x1920, 5 seconds. Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy short, no dialogue. Characters look clearly different from each other on purpose (different faces, body shapes, ages, skin tones and colours); the MASCOT is the only round-headed mascot character.
-
-Characters (create each one exactly as described; if a reference image or screenshot is attached, match it):
-- MASCOT (the channel's mascot): a small, cute cartoon character with a big, perfectly round white head, no hair, large glossy black eyes, a small simple mouth and no nose; teal hoodie, orange baseball cap worn facing forward, sky-blue-and-white striped knitted scarf (he supports Argentina); small body, short arms, white hands, dark grey sneakers. Very expressive.
-- BUDDY (the MASCOT's next-door neighbour, best friend and football rival): a tall, chubby young Bangladeshi man in Pixar-like 3D style, much bigger than the MASCOT; warm brown skin, round cheeks, a big mop of curly black hair, a thin moustache, a wide grin with a small gap between his front teeth; bright yellow football shirt with a green collar (no logo, no number), green-and-yellow striped scarf, dark green shorts, rubber sandals. Loud, cheeky and confident (he supports Brazil).
-
-START FRAME: The darkened living room; only the MASCOT's cap and eyes peek out from under the sofa.
-
-MOTION: BUDDY's smiling face appears at the window, holding up the sweets; the MASCOT turns away, and BUDDY is now at the other window; he turns again, and BUDDY is standing right behind the sofa, smiling, holding out a sweet. Cartoon impossible timing. Camera: quick cuts between the windows and the MASCOT's horrified face.
-
-FRAMING: keep the top 15% of the frame simple (sky, wall or ceiling) with no faces or important action, because a text label is added there later.
-
-SOUND: three comedic pop sounds, a gulp; no music, no speech.
-
-AVOID: no text, letters, numbers or subtitles; no logos, crests, badges or flag emblems; no real people or celebrity look-alikes; no speech or lip-sync; no extra fingers or deformed hands; no changes to faces, colours or outfits between frames.
-```
-
-
-### Clip 4 (15-20 s): Giving up (punchline)
-
-Attach (optional, keeps the characters the same): your mascot image (mascot_ref.png); a screenshot of BUDDY from your Option A video (or their reference image, if you made one)
-
-```
-Vertical 9:16, 1080x1920, 5 seconds. Stylized 3D cartoon animation (Pixar-like), clean simple shapes, bright saturated colours, soft cinematic lighting, exaggerated and very readable facial expressions, smooth lively motion. Comedy short, no dialogue. Characters look clearly different from each other on purpose (different faces, body shapes, ages, skin tones and colours); the MASCOT is the only round-headed mascot character.
-
-Characters (create each one exactly as described; if a reference image or screenshot is attached, match it):
-- MASCOT (the channel's mascot): a small, cute cartoon character with a big, perfectly round white head, no hair, large glossy black eyes, a small simple mouth and no nose; teal hoodie, orange baseball cap worn facing forward, sky-blue-and-white striped knitted scarf (he supports Argentina); small body, short arms, white hands, dark grey sneakers. Very expressive.
-- BUDDY (the MASCOT's next-door neighbour, best friend and football rival): a tall, chubby young Bangladeshi man in Pixar-like 3D style, much bigger than the MASCOT; warm brown skin, round cheeks, a big mop of curly black hair, a thin moustache, a wide grin with a small gap between his front teeth; bright yellow football shirt with a green collar (no logo, no number), green-and-yellow striped scarf, dark green shorts, rubber sandals. Loud, cheeky and confident (he supports Brazil).
-
-START FRAME: Both sit on the sofa; BUDDY holds out an open box of round white sweets toward the MASCOT, who sits with arms crossed, sulking, looking away.
-
-MOTION: The MASCOT sighs, takes one sweet without looking and eats it angrily; then his face slowly melts into a happy smile against his will. He points a finger at BUDDY as if to say 'next time', and BUDDY laughs. Camera: push-in on the MASCOT's face changing from sulk to smile. Hold the last frame.
-
-FRAMING: keep the top 15% of the frame simple (sky, wall or ceiling) with no faces or important action, because a text label is added there later.
-
-SOUND: chewing, a happy 'mm'; no music, no words.
-
-AVOID: no text, letters, numbers or subtitles; no logos, crests, badges or flag emblems; no real people or celebrity look-alikes; no speech or lip-sync; no extra fingers or deformed hands; no changes to faces, colours or outfits between frames.
-```
-
-
----
-
-## Edit in CapCut
-
-### On-screen text (never in the AI prompt)
-
-| Time | Text | Where |
-|---|---|---|
-| 0-19 s | **THE MORNING AFTER YOUR TEAM LOSES 😭** | top, the whole video |
-| 1-4 s | **the Brazil fan next door:** | small subtitle |
-| 5-8 s | ***hiding mode*** | small subtitle |
-| 10-14 s | **he's everywhere 💀** | small subtitle |
-| 17-19 s | **next time… 😤** | small subtitle |
-
-
-Label style for the whole series: bold font, ALL CAPS, white text with a thick black outline, top of the screen, visible from the very first frame.
-
-
-### Sound effects
-
-| Time | Sound |
+| সমস্যা | যোগ করবে |
 |---|---|
-| 2 s | boom hit when he sees BUDDY |
-| 3 s | door slam |
-| 5-10 s | doorbell spam |
-| 10-15 s | 'pop' each time BUDDY appears |
-| 16 s | chewing |
-| 18 s | happy chime |
+| মিষ্টি অদ্ভুত জিনিস হয়ে গেলে | `Round white syrupy sweets in a plain white box.` |
+| জানালায় বাডিকে ভয়ংকর দেখালে | `Friendly smile, bright daylight, comedy, not horror.` |
+| মিষ্টি দেওয়ার সময় হাত ভেঙে গেলে | `Show BUDDY holding the box, then cut to the MASCOT already chewing.` |
 
 
-**Music:** Horror-comedy suspense music 5-15 s, a sweet happy jingle at 17 s. Use CapCut's library (tracks cleared for commercial use) or the YouTube Audio Library. Never a popular song: it gets muted or claimed.
+সব ভিডিওর সাধারণ সমস্যার সমাধান আছে `00_START_HERE.md`-তে (বাংলা উচ্চারণ, লেখার বানান, সাবটাইটেল)।
 
 
-### Editing tips for this video
-
-- Make a mirrored version later where Brazil loses and the MASCOT brings the sweets, so both fan groups stay happy.
-- Cut Clip 3 into three very short pieces (one per appearance) for faster comedy.
-- Freeze-frame for 0.3 s on the MASCOT's face when he sees BUDDY at the gate.
-
-
-**Loop:** It ends on the sofa with both friends; the restart at the front door feels like 'the next morning'.
-
-
-### If the AI gets it wrong
-
-- If the sweets turn into strange objects: add 'round white syrupy sweets in a plain white box'.
-- If BUDDY looks creepy at the window: add 'friendly smile, bright daylight, comedy not horror'.
-- If the hand-over of the sweet glitches: show only BUDDY holding the box and cut to the MASCOT already chewing.
-
-
----
-
-## Post
+## পোস্ট
 
 |  |  |
 |---|---|
 | YouTube Shorts title | The Morning After Your Team Loses 💀 |
-| YouTube description | 1 short line + #shorts #football #argentina #brazil #funny #relatable |
-| Facebook Reels caption | দল হারার পরের সকাল সবচেয়ে ভয়ংকর… বিশেষ করে পাশের বাসায় যদি অন্য দলের ভক্ত থাকে 😭🍬 #football #argentina #brazil #funny #relatable |
-| Pinned comment (YouTube) | Do you have a friend like this? 😂 |
-| Pinned comment (Facebook) | তোমার এমন বন্ধু আছে? সত্যি বলো 😭 |
-| Cover frame | about 2 s: BUDDY at the gate with the sweets, the MASCOT shocked with the toothbrush. |
+| YouTube description | একটা ছোট লাইন + #shorts #football #argentina #brazil #funny #relatable |
+| Facebook caption | দল হারার পরের সকাল সবচেয়ে ভয়ংকর… বিশেষ করে পাশের বাসায় যদি অন্য দলের ভক্ত থাকে 😭🍬 #football #argentina #brazil #funny #relatable |
+| পিন করার কমেন্ট (YouTube) | Do you have a friend like this? 😂 |
+| পিন করার কমেন্ট (Facebook) | তোমার এমন বন্ধু আছে? সত্যি বলো 😭 |
+| কভার ছবি | ৬ সেকেন্ড: গেটে মিষ্টি হাতে বাডি, মুখে ব্রাশ নিয়ে হতবাক মাসকট |
 
 
-Do not write 'comment YES', 'like if', 'tag 3 friends' or 'share if': Facebook lowers the reach of posts that beg for engagement. A natural question, like the pinned comments above, is fine.
+“comment YES”, “like if”, “tag 3 friends”, “share if” এসব লিখবে না: Facebook এমন পোস্টের reach কমিয়ে দেয়। ওপরের মতো স্বাভাবিক প্রশ্ন ঠিক আছে।
