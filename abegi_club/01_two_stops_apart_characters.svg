@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" width="900" height="1200">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#aeb9c4"/>
+      <stop offset="1" stop-color="#8f9ba8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- background -->
+  <rect width="900" height="1200" fill="url(#sky)"/>
+  <!-- distant buildings -->
+  <g fill="#9eaab6">
+    <rect x="0" y="330" width="170" height="730"/>
+    <rect x="190" y="210" width="150" height="850"/>
+    <rect x="520" y="270" width="190" height="790"/>
+    <rect x="740" y="380" width="160" height="680"/>
+  </g>
+  <g fill="#b7c1cb">
+    <rect x="25" y="380" width="26" height="46"/><rect x="75" y="380" width="26" height="46"/><rect x="125" y="380" width="26" height="46"/>
+    <rect x="25" y="470" width="26" height="46"/><rect x="75" y="470" width="26" height="46"/><rect x="125" y="470" width="26" height="46"/>
+    <rect x="765" y="430" width="28" height="50"/><rect x="820" y="430" width="28" height="50"/>
+    <rect x="765" y="530" width="28" height="50"/><rect x="820" y="530" width="28" height="50"/>
+    <rect x="540" y="620" width="26" height="46"/><rect x="760" y="640" width="28" height="50"/>
+  </g>
+
+  <!-- tram stop sign -->
+  <rect x="92" y="520" width="8" height="540" fill="#4d5660"/>
+  <rect x="62" y="470" width="68" height="68" rx="8" fill="#4d5660"/>
+  <rect x="78" y="490" width="36" height="20" rx="4" fill="#aeb9c4"/>
+  <circle cx="86" cy="520" r="4" fill="#aeb9c4"/><circle cx="106" cy="520" r="4" fill="#aeb9c4"/>
+
+  <!-- ground and tram rails -->
+  <rect x="0" y="1050" width="900" height="150" fill="#6c7783"/>
+  <rect x="0" y="1050" width="900" height="6" fill="#59636e"/>
+  <rect x="0" y="1110" width="900" height="5" fill="#59636e"/>
+  <rect x="0" y="1150" width="900" height="5" fill="#59636e"/>
+
+  <!-- ============ THE BOY ============ -->
+  <!-- legs -->
+  <polygon points="268,820 292,820 284,1050 266,1050" fill="#2b2f36"/>
+  <polygon points="308,820 332,820 338,1050 320,1050" fill="#2b2f36"/>
+  <!-- shoes -->
+  <polygon points="262,1046 288,1046 290,1062 232,1062" fill="#15171b"/>
+  <polygon points="318,1046 342,1046 372,1062 316,1062" fill="#15171b"/>
+  <!-- far arm (hanging) -->
+  <path d="M246,350 L222,610" stroke="#3f4b59" stroke-width="26" stroke-linecap="round" fill="none"/>
+  <circle cx="221" cy="622" r="12" fill="#e9b990"/>
+  <!-- coat -->
+  <polygon points="236,336 364,336 392,850 212,850" fill="#4a5868"/>
+  <polygon points="300,336 364,336 392,850 300,850" fill="#435060"/>
+  <!-- shirt + tie -->
+  <!-- lapels -->
+  <polygon points="282,336 300,440 258,392" fill="#374250"/>
+  <polygon points="318,336 300,440 342,392" fill="#374250"/>
+  <!-- coat buttons -->
+  <circle cx="300" cy="520" r="5" fill="#2f3945"/><circle cx="300" cy="590" r="5" fill="#2f3945"/>
+  <!-- neck -->
+  <rect x="290" y="282" width="20" height="60" fill="#dca97f"/>
+  <!-- head -->
+  <path d="M266,198 Q300,176 334,198 L327,262 Q300,304 273,262 Z" fill="#e9b990"/>
+  <!-- ears -->
+  <ellipse cx="264" cy="236" rx="6" ry="11" fill="#dca97f"/><ellipse cx="336" cy="236" rx="6" ry="11" fill="#dca97f"/>
+  <!-- hair: messy spikes -->
+  <g fill="#5a3d2b"><circle cx="268" cy="200" r="20"/><circle cx="288" cy="184" r="22"/><circle cx="312" cy="182" r="22"/><circle cx="333" cy="198" r="20"/><circle cx="300" cy="194" r="20"/><circle cx="260" cy="218" r="13"/><circle cx="341" cy="216" r="13"/></g>
+  <!-- face -->
+  <path d="M276,230 q9,7 18,0" stroke="#15171b" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M306,230 q9,7 18,0" stroke="#15171b" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M272,218 l22,-4" stroke="#15171b" stroke-width="3" stroke-linecap="round"/>
+  <path d="M306,214 l22,4" stroke="#15171b" stroke-width="3" stroke-linecap="round"/>
+  <path d="M300,236 l-7,24 l10,0" stroke="#c98f66" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M289,276 q11,7 22,0" stroke="#8a4f3c" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- glasses -->
+  <circle cx="285" cy="231" r="14" fill="none" stroke="#2b2f36" stroke-width="3"/>
+  <circle cx="315" cy="231" r="14" fill="none" stroke="#2b2f36" stroke-width="3"/>
+  <!-- scarf -->
+  <rect x="266" y="312" width="68" height="40" rx="18" fill="#cfd6dc"/>
+  <polygon points="306,340 332,340 338,476 312,476" fill="#bfc7ce"/>
+  <path d="M314,476 l0,14 M322,476 l0,14 M330,476 l0,14" stroke="#bfc7ce" stroke-width="4" stroke-linecap="round"/>
+  <!-- near arm holding the flower -->
+  <path d="M356,350 L398,490 L448,410" stroke="#374250" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <circle cx="452" cy="404" r="12" fill="#e9b990"/>
+  <!-- flower -->
+  <path d="M452,402 Q462,360 458,318" stroke="#4f6a55" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M457,362 q18,-14 26,-2 q-14,10 -26,2" fill="#4f6a55"/>
+  <g fill="#f2c230">
+    <circle cx="458" cy="290" r="13"/><circle cx="480" cy="306" r="13"/><circle cx="472" cy="332" r="13"/>
+    <circle cx="444" cy="332" r="13"/><circle cx="436" cy="306" r="13"/>
+  </g>
+  <circle cx="458" cy="313" r="11" fill="#c98a12"/>
+
+  <!-- ============ THE GIRL ============ -->
+  <!-- legs -->
+  <path d="M624,850 L620,1048" stroke="#e9b990" stroke-width="15" stroke-linecap="round"/>
+  <path d="M658,850 L664,1048" stroke="#e9b990" stroke-width="15" stroke-linecap="round"/>
+  <polygon points="608,1046 630,1046 632,1062 584,1062" fill="#15171b"/>
+  <polygon points="654,1046 676,1046 700,1062 652,1062" fill="#15171b"/>
+  <!-- umbrella shaft (behind the arm) -->
+  <rect x="708" y="150" width="6" height="470" fill="#2b2f36"/>
+  <path d="M711,618 q0,26 -18,26 q-14,0 -14,-14" stroke="#2b2f36" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <!-- far arm (hanging) -->
+  <path d="M604,514 L580,690" stroke="#e0ae1d" stroke-width="22" stroke-linecap="round" fill="none"/>
+  <circle cx="578" cy="702" r="10" fill="#e9b990"/>
+  <!-- coat -->
+  <polygon points="596,500 686,500 738,862 544,862" fill="#f2c230"/>
+  <polygon points="641,500 686,500 738,862 641,862" fill="#e8b622"/>
+  <!-- collar -->
+  <polygon points="622,500 641,560 604,528" fill="#d9a514"/>
+  <polygon points="660,500 641,560 678,528" fill="#d9a514"/>
+  <polygon points="626,500 656,500 641,548" fill="#f3f1ec"/>
+  <!-- buttons -->
+  <circle cx="641" cy="610" r="6" fill="#2b2f36"/><circle cx="641" cy="680" r="6" fill="#2b2f36"/><circle cx="641" cy="750" r="6" fill="#2b2f36"/>
+  <!-- hood -->
+  <ellipse cx="641" cy="496" rx="56" ry="24" fill="#d9a514"/>
+  <!-- neck -->
+  <rect x="633" y="452" width="16" height="54" fill="#dca97f"/>
+  <!-- head -->
+  <path d="M609,392 Q641,372 673,392 L667,440 Q641,474 615,440 Z" fill="#e9b990"/>
+  <!-- hair: sharp bob with fringe -->
+  <path d="M603,412 Q598,336 641,332 Q684,336 679,412 L671,398 Q641,380 611,398 Z" fill="#2e2019"/>
+  <!-- face -->
+  <path d="M622,416 q8,6 16,0" stroke="#15171b" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M646,416 q8,6 16,0" stroke="#15171b" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M620,417 l-5,-4 M662,417 l5,-4" stroke="#15171b" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M641,420 l-5,16 l8,0" stroke="#c98f66" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M632,449 q9,6 18,0" stroke="#a8453a" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <!-- braid -->
+  <g fill="#2e2019"><ellipse cx="607" cy="436" rx="11" ry="17"/><ellipse cx="603" cy="464" rx="11" ry="17"/><ellipse cx="600" cy="492" rx="11" ry="17"/><ellipse cx="598" cy="520" rx="10" ry="16"/><ellipse cx="597" cy="547" rx="9" ry="15"/><polygon points="590,560 604,560 597,588"/></g>
+  <rect x="589" y="556" width="16" height="7" rx="3" fill="#f3f1ec"/>
+  <!-- near arm holding the umbrella -->
+  <path d="M680,514 L732,610 L712,560" stroke="#d9a514" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <circle cx="711" cy="556" r="11" fill="#e9b990"/>
+  <!-- umbrella canopy -->
+  <path d="M541,300 Q711,96 881,300 Q838,274 796,300 Q753,274 711,300 Q668,274 626,300 Q583,274 541,300 Z" fill="#f2c230"/>
+  <path d="M711,172 Q668,220 626,300 Q668,274 711,300 Z" fill="#e8b622"/>
+  <path d="M711,172 Q760,220 796,300 Q838,274 881,300 Q820,200 711,172 Z" fill="#d9a514"/>
+  <rect x="707" y="150" width="8" height="28" fill="#2b2f36"/>
+
+  <!-- rain -->
+  <g stroke="#d5dde4" stroke-width="2.5" stroke-linecap="round" opacity="0.7">
+    <path d="M60,80 l-14,44"/><path d="M180,40 l-14,44"/><path d="M420,60 l-14,44"/><path d="M520,150 l-14,44"/>
+    <path d="M140,240 l-14,44"/><path d="M400,190 l-14,44"/><path d="M500,430 l-14,44"/><path d="M40,620 l-14,44"/>
+    <path d="M170,700 l-14,44"/><path d="M480,640 l-14,44"/><path d="M510,860 l-14,44"/><path d="M160,900 l-14,44"/>
+    <path d="M840,600 l-14,44"/><path d="M800,820 l-14,44"/><path d="M870,960 l-14,44"/><path d="M450,980 l-14,44"/>
+    <path d="M60,960 l-14,44"/><path d="M860,60 l-14,44"/><path d="M620,50 l-14,44"/><path d="M780,360 l-14,44"/>
+  </g>
+
+  <!-- palette -->
+  <g>
+    <rect x="320" y="1128" width="44" height="44" rx="6" fill="#8f9ba8" stroke="#59636e" stroke-width="2"/>
+    <rect x="374" y="1128" width="44" height="44" rx="6" fill="#4a5868"/>
+    <rect x="428" y="1128" width="44" height="44" rx="6" fill="#5a3d2b"/>
+    <rect x="482" y="1128" width="44" height="44" rx="6" fill="#e9b990"/>
+    <rect x="536" y="1128" width="44" height="44" rx="6" fill="#f2c230"/>
+  </g>
+</svg>
