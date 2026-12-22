@@ -25,20 +25,53 @@
 ## Muse প্রম্পট (পুরোটা কপি করে দিন)
 
 ```
-Create a 30-second vertical (9:16) funny and sweet animated short about a couple fighting over one blanket at night. No dialogue, no narration, no on-screen text in any language. Pure visual comedy with a tender moment.
+FORMAT
+30-second vertical video, 9:16. One continuous silent comedy about a couple fighting over one blanket at night, with a tender moment and a funny twist. No dialogue, no narration, no subtitles, no on-screen text, no logos, no watermarks.
 
-Art style: stylized 3D animation in a cozy Pixar-like look, with soft rounded shapes, big expressive eyes and faces, and exaggerated squash-and-stretch movement. Keep all characters' designs exactly the same in every shot. Setting: a small bedroom at night lit by blue moonlight from the window, later by warm golden morning light. Palette of deep night blue and soft grey, with one bright orange blanket as the accent color.
+VISUAL STYLE
+Hand-painted 2D animation that looks like a moving gouache illustration from a stylish animated feature film. Flat shapes with soft painted brush texture and simple painted shadows. Not a 3D render: no glossy plastic skin, no realistic detail. Character design language: bold, exaggerated silhouettes built from simple angular shapes; small heads on long bodies; long thin legs; simple faces with small, relaxed, half-closed eyes, a long simple nose, and thin lines for eyebrows and mouth. The characters look adult, stylish and cool, like fashion illustrations, never cute, chibi or baby-faced, and never with big round eyes. Backgrounds are soft, pale and slightly misty with simply painted shapes, so the characters stand out clearly. Exaggerated squash-and-stretch movement. Shots 1-5: blue moonlight from the window. Shots 6-8: warm golden morning light. Colors: deep night blue and soft grey, with one bright orange blanket as the only accent color.
 
-Characters: a very tall, lanky young man whose arms and feet stick out past the edges of the bed, wearing striped pajamas with a sleep mask pushed up on his forehead. A tiny, round young woman who looks like a wrapped burrito when rolled in the blanket, with only her face showing and a blissful smile while she sleeps. Also a fat, grumpy grey cat.
+CHARACTER 1 - THE MAN (identical in every shot)
+- Age and body: adult man, 29 years old. Very tall and lanky, about 195 cm. His long arms and his big feet stick out past the edges of the bed.
+- Face: long adult face with light stubble, sleepy eyes, thick eyebrows.
+- Hair: short messy dark-brown hair, flattened on one side from the pillow.
+- Clothes: pajamas with blue and white vertical stripes, and a grey sleep mask pushed up on his forehead.
+- Special feature: when he is cold, his skin turns light blue, his teeth chatter and a tiny icicle hangs from his nose.
 
-0-4s: Night. Both sleep peacefully under one orange blanket. The woman rolls over in her sleep and the blanket wraps once around her. The man's feet are now uncovered.
-4-10s: She rolls again and again. She is now a perfect blanket burrito with a blissful smile. The man lies on the bare bed, shivering, his skin turning light blue, a tiny icicle hanging from his nose.
-10-16s: He grabs a corner of the blanket and pulls. Still asleep, she yanks it back with surprising strength and he flies off the bed onto the floor. He tries to pull the fat cat over himself as a blanket; the cat swats him and walks away. Finally he lies curled up on the floor under a small doormat.
-16-23s: Warm golden morning light fills the room. She wakes, stretches, and sees him shivering on the floor under the doormat. Her face fills with guilt. She climbs down, tucks the whole orange blanket gently around him, kisses his forehead, and sits beside him.
-23-27s: He smiles peacefully in his sleep. A quiet, tender moment in the morning light.
-27-30s: One of his eyes pops open with a sneaky grin. He rolls over and wraps the entire blanket around himself, becoming the blanket burrito. She stares with her mouth open. The cat rolls its eyes.
+CHARACTER 2 - THE WOMAN (identical in every shot)
+- Age and body: adult woman, 28 years old. Petite, about 155 cm, soft and round. Adult figure and adult face, not a child.
+- Face: round adult face, rosy cheeks, long eyelashes, a blissful smile while she sleeps.
+- Hair: short wavy auburn bob, a little messy from sleep.
+- Clothes: pale pink pajamas.
+- Special feature: when she is rolled up in the blanket she looks exactly like a wrapped burrito, with only her face showing at one end.
 
-Audio: a soft lullaby that keeps getting interrupted by comedic sound effects (blanket whoosh, teeth chattering, thud, angry cat meow), a gentle warm piano in the morning, then a mischievous musical sting at the final twist. No voices.
+CHARACTER 3 - THE CAT (identical in every shot)
+A very fat grey short-haired cat with yellow eyes and a permanent grumpy frown.
+
+IMPORTANT: the man and woman are grown adults, not children or teenagers.
+
+WORLD
+A small cozy bedroom. A double bed with a wooden headboard in the middle, two white pillows, ONE thick orange blanket. A window on the left with a visible moon. A bedside table with a small lamp. A wooden floor with a small grey doormat-sized rug near the bed.
+
+SHOTS
+SHOT 1 (0-4s) NIGHT. High angle looking down at the bed. Both sleep peacefully under the orange blanket. She rolls over in her sleep and the blanket wraps once around her. His feet are now uncovered and his toes curl.
+SHOT 2 (4-7s) She rolls again and again. She is now a perfect orange blanket burrito with a blissful smile.
+SHOT 3 (7-10s) Medium shot of him on the bare mattress, hugging himself and shivering. His skin turns light blue and a tiny icicle forms on his nose.
+SHOT 4 (10-13s) He grabs a corner of the blanket and pulls. Still asleep, she yanks it back with surprising strength. He flies off the bed and lands on the floor with a thud.
+SHOT 5 (13-16s) On the floor, he tries to pull the fat cat over himself like a blanket. The cat swats his face and walks away with its tail up. He lies curled up under the small grey rug, shivering.
+SHOT 6 (16-23s) MORNING. Warm golden light fills the room. She wakes, stretches happily, then sees him shivering on the floor under the rug. Close-up of her face full of guilt. She climbs down, gently tucks the whole orange blanket around him, kisses his forehead and sits beside him.
+SHOT 7 (23-27s) Close-up of his face: he smiles peacefully in his sleep and his skin returns to its normal color. A quiet, tender moment in the morning light.
+SHOT 8 (27-30s) One of his eyes pops open and a sneaky grin spreads across his face. He rolls over and wraps the entire blanket around himself: now he is the blanket burrito. She stares with her mouth open. Final cut to the cat, which rolls its eyes. Hold.
+
+AUDIO
+No voices. A soft lullaby that keeps getting interrupted by comedic sound effects: blanket whoosh, chattering teeth, a thud, an angry cat meow. Gentle warm piano in the morning. A mischievous musical sting at the final twist.
+
+RULES
+- Keep the hand-painted 2D illustrated look in every shot. Never switch to a 3D render look.
+- All three characters keep exactly the same face, hair, clothes and colors in every shot.
+- There is only one blanket, and it is orange. Nothing else is orange.
+- Both people are adults. No children anywhere in the video.
+- No text or letters anywhere.
 ```
 
 ## পোস্ট করার সময়

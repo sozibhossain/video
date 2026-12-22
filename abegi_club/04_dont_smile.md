@@ -24,20 +24,52 @@
 ## Muse প্রম্পট (পুরোটা কপি করে দিন)
 
 ```
-Create a 30-second vertical (9:16) funny romantic animated short about a boy trying to make his angry girlfriend smile. No dialogue, no narration, no on-screen text in any language. Pure visual comedy with a sweet emotional turn.
+FORMAT
+30-second vertical video, 9:16. One continuous silent romantic comedy: a boyfriend tries to make his angry girlfriend smile. No dialogue, no narration, no subtitles, no on-screen text, no logos, no watermarks.
 
-Art style: stylized 3D animation in a bright Pixar-like look, with soft rounded shapes, big expressive eyes and faces, and bouncy, rubbery exaggerated movement. Keep both characters' designs exactly the same in every shot. Setting: a sunny city park with a bench and a round stone fountain behind it. Palette of soft pastel green and sky blue, with pink as the accent color.
+VISUAL STYLE
+Hand-painted 2D animation that looks like a moving gouache illustration from a stylish animated feature film. Flat shapes with soft painted brush texture and simple painted shadows. Not a 3D render: no glossy plastic skin, no realistic detail. Character design language: bold, exaggerated silhouettes built from simple angular shapes; small heads on long bodies; long thin legs; simple faces with small, relaxed, half-closed eyes, a long simple nose, and thin lines for eyebrows and mouth. The characters look adult, stylish and cool, like fashion illustrations, never cute, chibi or baby-faced, and never with big round eyes. Backgrounds are soft, pale and slightly misty with simply painted shapes, so the characters stand out clearly. Bouncy, rubbery, exaggerated movement. Bright sunny daylight. Colors: soft pastel green and sky blue, with pink as the accent color (her cardigan, her handbag, her cheeks).
 
-Characters: a young woman with a gigantic puffy cloud of curly hair, whose cheeks puff up like round pink balloons when she is angry or holding in a laugh. A stick-thin, very tall young man with huge round glasses and an oversized green hoodie, with long noodle-like arms and legs.
+CHARACTER 1 - THE WOMAN (identical in every shot)
+- Age and body: adult woman, 24 years old, about 165 cm, slim, adult figure.
+- Face: round adult face, brown eyes with long lashes, small nose, soft pink lipstick, gold hoop earrings.
+- Special feature: when she is angry or holding in a laugh, her cheeks inflate like two round pink balloons. The more she wants to laugh, the bigger and pinker they get.
+- Hair: an enormous round cloud of dark-brown curly hair, about twice as wide as her head.
+- Clothes: pink cropped cardigan over a white top, high-waisted light-blue jeans, white sneakers, a small pink handbag.
+- Movement: stiff and stubborn while angry, then fast and emotional.
 
-0-3s: The woman sits on the bench with her arms crossed, turned away, cheeks puffed and pink with anger. The man leans in from behind to peek at her face. She turns away even further.
-3-8s: He offers her a single flower. Without looking, she tosses it over her shoulder. He offers a giant bouquet. She tosses that too, and it lands on a pigeon's head like a hat.
-8-15s: He starts a ridiculous dance with wobbly noodle arms and legs. Close-up on her face: her lips tremble, her cheeks puff bigger and bigger as she fights not to laugh. Then he slips and falls backward into the fountain with a huge splash. He stands up soaked, with a small frog sitting on his head. Her cheeks are about to burst, but she still refuses to smile.
-15-20s: He sighs, his shoulders drop, and he slowly walks away dripping wet with his head down.
-20-25s: Her expression changes instantly. Her cheeks deflate and her eyes go wide with worry. She jumps up, runs after him and hugs him tightly from behind.
-25-30s: Close-up on his face: a slow, sneaky victorious grin spreads across it. It was his plan all along. She sees the grin, gasps, and whacks him with her handbag again and again. Then both collapse laughing on the grass. The frog is still sitting on his head.
+CHARACTER 2 - THE MAN (identical in every shot)
+- Age and body: adult man, 25 years old. Extremely tall and thin, about 195 cm, with long noodle-like arms and legs and a long neck.
+- Face: long narrow adult face, light stubble, friendly eyes behind huge round glasses with thick black frames.
+- Hair: short messy black hair.
+- Clothes: oversized green hoodie with sleeves that are too long, grey jogger trousers, white sneakers.
+- Movement: loose, wobbly and clumsy, like he is made of rubber.
 
-Audio: playful bouncy music, a rising comedic tension sound each time her cheeks puff, a big splash, a sad slow violin when he walks away, a warm swell for the hug, then a mischievous musical sting for his grin and happy music at the end. Cartoon sound effects and a frog croak as the final sound. No voices.
+EXTRA: one small bright-green frog, and one grey pigeon.
+
+IMPORTANT: both are grown adults, not children or teenagers. No oversized baby heads.
+
+WORLD
+A sunny city park. A wooden bench in the foreground. Directly behind the bench, a round stone fountain full of water. Green trees and blue sky in the background.
+
+SHOTS
+SHOT 1 (0-3s) Medium shot. The woman sits on the bench with her arms crossed, turned away, cheeks puffed and pink. The man leans in from behind the bench to peek at her face. She turns away even further.
+SHOT 2 (3-8s) He offers her a single flower. Without looking, she throws it over her shoulder. He offers a giant bouquet. She throws that too. Cut to the bouquet landing on a pigeon's head like a hat.
+SHOT 3 (8-12s) He does a ridiculous dance in front of her with wobbly noodle arms and legs. Close-up of her face: her lips tremble and her cheeks grow bigger and pinker as she fights not to laugh.
+SHOT 4 (12-15s) He slips and falls backward into the fountain with a huge splash. He stands up soaked, glasses crooked, with the small green frog sitting on his head. Close-up of her: cheeks about to burst, but she still refuses to smile.
+SHOT 5 (15-20s) He sighs. His shoulders drop. He turns and slowly walks away, dripping wet, head down. The frog stays on his head. Shot from behind him with the woman small in the background.
+SHOT 6 (20-25s) Close-up of her face: the cheeks deflate at once and her eyes go wide with worry. She jumps up, runs after him and hugs him tightly from behind.
+SHOT 7 (25-27s) Close-up of his face while she hugs him: a slow, sneaky, victorious grin spreads across it. It was his plan all along.
+SHOT 8 (27-30s) She sees the grin, gasps, and hits him with her pink handbag again and again. Then both fall onto the grass laughing. Final close-up: the frog, still on his head, croaks. Hold.
+
+AUDIO
+No voices. Playful bouncy music, a rising comedic tension sound each time her cheeks inflate, a big splash, a slow sad violin when he walks away, a warm swell for the hug, a mischievous musical sting for his grin, then happy music. The last sound is a frog croak.
+
+RULES
+- Keep the hand-painted 2D illustrated look in every shot. Never switch to a 3D render look.
+- Both characters keep exactly the same face, hair, clothes and colors in every shot.
+- Both are adults. No children anywhere in the video.
+- No text or letters anywhere.
 ```
 
 ## পোস্ট করার সময়

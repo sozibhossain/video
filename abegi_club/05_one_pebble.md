@@ -24,20 +24,49 @@
 ## Muse প্রম্পট (পুরোটা কপি করে দিন)
 
 ```
-Create a 30-second vertical (9:16) cute, funny and emotional animated short about a penguin trying to win his love. No dialogue, no narration, no on-screen text in any language. Told only through visuals, sound effects and music.
+FORMAT
+30-second vertical video, 9:16. One continuous silent story about a penguin trying to win his love: cute and funny first, emotional at the end. No dialogue, no narration, no subtitles, no on-screen text, no logos, no watermarks.
 
-Art style: soft 3D animation that looks like handmade clay stop-motion, with rounded shapes, visible soft texture and gentle lighting. Setting: a snowy Antarctic shore with ice hills under a pale pink and blue sky. Palette of white, icy blue and soft pink, with red as the only strong accent color.
+VISUAL STYLE
+Hand-painted 2D animation that looks like a moving gouache illustration from a stylish animated feature film. Flat shapes with soft painted brush texture and simple painted shadows. Not a 3D render and not clay. The penguins are built from bold, simple shapes with clear silhouettes. Backgrounds are soft, pale and slightly misty with simply painted shapes, so the characters stand out clearly. Colors: white snow, icy blue shadows and a pale pink and blue sky, with red as the only strong accent color (his scarf).
 
-Characters: a small, round, slightly clumsy male penguin wearing a red scarf that is far too long for him and keeps tangling around his feet. A slightly taller female penguin with a tiny ice flower on her head and half-closed, unimpressed eyes, secretly playful.
+CHARACTER 1 - THE MALE PENGUIN (identical in every shot)
+- Body: small and very round, like a ball with feet, about 40 cm tall. Black back and head, white belly, short orange beak, big orange feet, short flippers.
+- Face: large round shiny black eyes, hopeful and a little silly. His whole body droops when he is sad.
+- Signature item: a bright red knitted scarf that is far too long for him. It wraps twice around his neck and still drags behind him on the snow, and he keeps tripping over it.
+- Movement: clumsy waddle, eager, always trying too hard.
 
-0-4s: The male penguin shyly waddles up and places one small grey pebble at the female penguin's feet, looking hopeful. She glances at it and pushes it away with her foot.
-4-10s: He returns with a bigger stone. She shakes her head. He returns with a shiny sparkling stone. She turns her beak away. He returns puffing and sweating, rolling a boulder bigger than himself. She yawns.
-10-16s: His final attempt: he pushes an entire block of ice toward her, with a very confused seal sitting on top of it. She turns her head away. The ice block slides, and he slides with it down the hill and out of frame, his red scarf trailing behind.
-16-21s: He climbs back up, tangled in his scarf, exhausted and heartbroken. He lowers his head and slowly waddles away.
-21-27s: She grabs the end of his red scarf with her beak and stops him. She leads him behind a snow hill. Reveal: a beautiful round nest carefully built from every single stone he ever gave her. She had been collecting them all along. His eyes go wide and shine.
-27-30s: One small gap remains in the middle of the nest. She places the very first tiny pebble into it. They sit side by side in the nest, the long red scarf wrapped around both of them, as snow gently falls.
+CHARACTER 2 - THE FEMALE PENGUIN (identical in every shot)
+- Body: slimmer and a head taller than him, about 50 cm. Black back and head, white belly, small orange beak, a soft pink blush on her cheeks.
+- Face: half-closed, unimpressed eyes with long eyelashes. She always looks bored, but she is secretly playful.
+- Signature item: one tiny sparkling ice flower on top of her head.
+- Movement: slow, elegant, calm.
 
-Audio: playful light music with a comedic tuba for each rejected stone, a funny seal bark, a sad soft melody when he walks away, then a warm emotional swell of strings and piano at the nest reveal. Soft wind and snow sounds. No voices.
+EXTRA: one fat, sleepy grey seal with whiskers and a very confused face.
+
+WORLD
+A snowy Antarctic shore. Smooth white snow hills, a few blue ice blocks, the sea far in the background, a pale pink and blue sky. Soft snowflakes fall in the final shots.
+
+THE NEST (used in shots 6 and 7)
+Behind a snow hill: a neat round nest, about one meter wide, carefully built from all the stones he gave her. The small grey ones, the big one, the shiny one and the boulder are all clearly part of it. There is one small empty gap in the very middle.
+
+SHOTS
+SHOT 1 (0-4s) Medium shot. The male penguin waddles up shyly and places one small grey pebble at the female penguin's feet, then looks up hopefully. She glances down and pushes it away with her foot.
+SHOT 2 (4-7s) He returns with a bigger stone. She shakes her head. He returns with a shiny sparkling stone. She turns her beak away.
+SHOT 3 (7-10s) He returns puffing and sweating, rolling a boulder bigger than himself. She yawns.
+SHOT 4 (10-16s) His final attempt: he pushes an entire block of blue ice toward her, with the confused seal sitting on top. She turns her head away. The ice block starts to slide. He slides with it down the hill and out of frame, his red scarf trailing behind. The seal barks once.
+SHOT 5 (16-21s) He climbs back up the hill, tangled in his scarf, exhausted and heartbroken. Close-up of his sad eyes. He lowers his head and slowly waddles away from her.
+SHOT 6 (21-27s) She grabs the end of his red scarf in her beak and stops him. She leads him by the scarf behind a snow hill. Reveal: the nest. The camera moves slowly across it, showing every stone he ever gave her. Close-up of his face: his eyes go wide and shine with tears.
+SHOT 7 (27-30s) Close-up: she places the very first tiny grey pebble into the empty gap in the middle of the nest. Final shot: the two penguins sit side by side in the nest, the long red scarf wrapped around both of them, as snow gently falls. Hold.
+
+AUDIO
+No voices. Playful light music with a comedic tuba note for each rejected stone, a funny seal bark, a soft sad melody when he walks away, then a warm emotional swell of strings and piano at the nest reveal. Soft wind and crunching snow.
+
+RULES
+- Keep the hand-painted 2D illustrated look in every shot. Never switch to a 3D render look.
+- Both penguins keep exactly the same shape, size and details in every shot. He always wears the red scarf. She always has the ice flower.
+- Nothing is red except the scarf.
+- No humans. No text or letters anywhere.
 ```
 
 ## পোস্ট করার সময়
