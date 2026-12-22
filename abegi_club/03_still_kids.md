@@ -25,20 +25,51 @@
 ## Muse প্রম্পট (পুরোটা কপি করে দিন)
 
 ```
-Create a 30-second vertical (9:16) funny and deeply emotional animated short about an elderly couple. No dialogue, no narration, no on-screen text in any language. Told only through visuals and music.
+FORMAT
+30-second vertical video, 9:16. One continuous silent story about an elderly couple: funny first, deeply emotional at the end. No dialogue, no narration, no subtitles, no on-screen text, no logos, no watermarks.
 
-Art style: stylized 3D animation in a warm Pixar-like look, with soft rounded shapes, big expressive eyes and faces, and gentle golden autumn lighting. Keep both characters' designs exactly the same in every shot. Setting: a quiet park in autumn with orange and gold falling leaves and a single wooden bench. Palette of warm orange, gold and soft brown, with purple as the only accent color.
+VISUAL STYLE
+Hand-painted 2D animation that looks like a moving gouache illustration from a stylish animated feature film. Flat shapes with soft painted brush texture and simple painted shadows. Not a 3D render: no glossy plastic skin, no realistic detail. Character design language: bold, exaggerated silhouettes built from simple shapes, with each body shape exactly as described for that character below; simple faces with small, relaxed, half-closed eyes, a long simple nose, and thin lines for eyebrows and mouth. The characters look adult, stylish and cool, like fashion illustrations, never cute, chibi or baby-faced, and never with big round eyes. Backgrounds are soft, pale and slightly misty with simply painted shapes, so the characters stand out clearly. Warm golden autumn light. Colors: warm orange, gold and soft brown, with purple as the only accent color (her shawl and her yarn).
 
-Characters: a very small, stick-thin old man with a gigantic white moustache covering half his face, a flat cap, a wooden cane and a constant mischievous sparkle in his eyes. A round, soft old woman with a white hair bun, big round glasses and a purple shawl, calm on the outside but clever and playful.
+CHARACTER 1 - THE OLD MAN (identical in every shot)
+- Age and body: 75 years old. Very small and stick-thin, about 155 cm, slightly bent back, thin legs.
+- Face: wrinkled friendly face, big round nose, bushy white eyebrows, and a gigantic white walrus moustache that completely covers his mouth. Small bright eyes with a constant mischievous sparkle.
+- Head: completely bald on top, always covered by a grey tweed flat cap (until the cap flies off).
+- Clothes: white shirt, brown tweed waistcoat, mustard-yellow bow tie, brown trousers, polished brown shoes.
+- Prop: a wooden walking cane with a curved handle.
+- Movement: quick little sneaky steps, like a naughty schoolboy.
 
-0-4s: The old woman sits on the park bench knitting peacefully. The old man sneakily takes her ball of yarn, hides it under his flat cap, and whistles with an innocent face.
-4-9s: She looks around for the yarn, then notices a strand of yarn hanging down from under his cap. She pulls it. The cap flies off, revealing the ball of yarn sitting on his bald head. He grins guiltily.
-9-17s: Her revenge: she grabs his cane and walks away with it. He chases her. Both move extremely slowly, puffing and wobbling, but with intense serious faces like an action movie chase. A snail calmly overtakes them on the path.
-17-21s: Exhausted, they both collapse back onto the bench, laughing so hard they hold their bellies.
-21-27s: The old man reaches into his coat and takes out an old black-and-white photograph. Close-up of the photo: the same bench many years ago, the two of them young, the young man hiding her yarn under his cap in exactly the same way. Her eyes fill with tears behind her glasses and she smiles.
-27-30s: She rests her head on his shoulder and he holds her hand as leaves fall around them. Then she gently tugs his moustache. He jumps in surprise and they both laugh.
+CHARACTER 2 - THE OLD WOMAN (identical in every shot)
+- Age and body: 73 years old. Short, round and soft, about 150 cm.
+- Face: round wrinkled face with rosy cheeks, large round glasses with thin gold frames, gentle eyes.
+- Hair: white hair in a neat round bun on top of her head.
+- Clothes: cream dress with a small flower pattern, a big purple knitted shawl over her shoulders, grey stockings, brown flat shoes.
+- Prop: two knitting needles and a ball of purple yarn.
+- Movement: calm and slow, but clever and playful.
 
-Audio: a light playful clarinet melody during the pranks, comedic slow-motion action drums during the slow chase, then a soft emotional piano when the photograph appears, ending with one playful note. Gentle sounds of wind and leaves. No voices.
+WORLD
+A quiet park in autumn. One wooden bench under a large tree with orange and gold leaves. Leaves fall slowly the whole time. A curved path runs past the bench. Soft golden afternoon sunlight.
+
+THE PHOTOGRAPH (used in shot 6)
+An old black-and-white photo with worn white edges. It shows the same bench and the same tree many years ago, and the same two people in their twenties: the young man with a dark moustache and the same flat cap, the young woman with a dark hair bun and the same round glasses. In the photo he is hiding her ball of yarn under his cap while she knits, exactly like in shot 1.
+
+SHOTS
+SHOT 1 (0-4s) Medium shot of both on the bench. She knits peacefully. He sneakily lifts her ball of purple yarn, hides it under his flat cap, folds his hands and whistles with an innocent face.
+SHOT 2 (4-9s) She looks around for her yarn, confused. Close-up: a strand of purple yarn hangs down from under his cap. She slowly pulls it. The cap flies off and the ball of yarn sits on top of his bald head. He gives a guilty grin.
+SHOT 3 (9-13s) Her revenge. She calmly takes his walking cane, stands up and walks away with it. He jumps up with a shocked face and goes after her.
+SHOT 4 (13-17s) Wide side shot of the path. Both move extremely slowly, puffing and wobbling, but with intense, serious faces like an action movie chase. In the foreground a snail calmly overtakes both of them.
+SHOT 5 (17-21s) Exhausted, they both drop back onto the bench. They look at each other and burst out laughing, holding their bellies.
+SHOT 6 (21-27s) He reaches inside his waistcoat and takes out the old photograph. Close-up of the photograph in his wrinkled hands. Cut to her face: tears fill her eyes behind her glasses, and she smiles.
+SHOT 7 (27-30s) Two-shot from the front. She rests her head on his shoulder and he holds her hand while leaves fall around them. Then she gently tugs his moustache. He jumps, and they both laugh. Hold.
+
+AUDIO
+No voices. A light playful clarinet melody during the pranks, comedic slow-motion action drums during the slow chase, then a soft emotional piano from the moment the photograph appears, ending on one playful note. Gentle wind and rustling leaves.
+
+RULES
+- Keep the hand-painted 2D illustrated look in every shot. Never switch to a 3D render look.
+- Both characters keep exactly the same face, clothes and colors in every shot.
+- Nothing is purple except her shawl and the yarn.
+- No text or letters anywhere, including on the photograph.
 ```
 
 ## পোস্ট করার সময়

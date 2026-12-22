@@ -25,20 +25,49 @@
 ## Muse প্রম্পট (পুরোটা কপি করে দিন)
 
 ```
-Create a 30-second vertical (9:16) funny and sweet romantic animated short. No dialogue, no narration, no on-screen text in any language. Pure visual comedy with a warm emotional ending.
+FORMAT
+30-second vertical video, 9:16. One continuous silent comedy with a sweet ending. No dialogue, no narration, no subtitles, no on-screen text, no logos, no watermarks.
 
-Art style: stylized 3D animation in a warm Pixar-like look, with soft rounded shapes, big expressive eyes and faces, and smooth exaggerated cartoon movement. Keep both characters' designs exactly the same in every shot. Night scene lit by warm orange string lights from a street food stall. Palette of deep navy night and warm cream, with red as the only strong accent color.
+VISUAL STYLE
+Hand-painted 2D animation that looks like a moving gouache illustration from a stylish animated feature film. Flat shapes with soft painted brush texture and simple painted shadows. Not a 3D render: no glossy plastic skin, no realistic detail. Character design language: bold, exaggerated silhouettes built from simple shapes, with each body shape exactly as described for that character below; simple faces with small, relaxed, half-closed eyes, a long simple nose, and thin lines for eyebrows and mouth. The characters look adult, stylish and cool, like fashion illustrations, never cute, chibi or baby-faced, and never with big round eyes. Backgrounds are soft, pale and slightly misty with simply painted shapes, so the characters stand out clearly. Smooth, exaggerated cartoon acting. Night scene lit by warm orange string lights. Colors: deep navy night and warm cream light, with red as the only strong accent color (his beanie, her hair tie, her lipstick, the paper on the food tray).
 
-Characters: a huge, round, soft-bodied gentle giant of a young man, shaped like a friendly bear, with a small head, a short beard and a tiny red beanie. Beside him a very tiny, light young woman with an enormous ponytail bigger than her body and big mischievous eyes. The size contrast between them is extreme and comedic.
+CHARACTER 1 - THE BIG MAN (identical in every shot)
+- Age and body: adult man, 30 years old. Huge and round like a friendly bear, about 200 cm tall, very wide shoulders, big soft belly, thick arms, large hands. His head looks small on his giant body.
+- Face: kind round face, short dark-brown beard, small gentle eyes, thick eyebrows, round nose.
+- Hair: short dark-brown hair under a small red knitted beanie that looks too tiny for him.
+- Clothes: cream cable-knit sweater, open dark-navy jacket, dark jeans, big brown boots.
+- Movement: slow, gentle, careful. He never gets angry, only stunned.
 
-0-3s: At a glowing night food stall, the big man points at two burgers. The tiny woman waves both hands and shakes her head: she is not hungry. He shrugs and takes one tray with one burger and fries.
-3-9s: They sit on a bench. He lifts the burger for his first bite. A tiny hand sneaks in from the side and takes one fry. Then another. Then a whole handful. He slowly turns his head. She chews innocently, looking away.
-9-16s: He moves the tray to his other side; she climbs over his shoulder to reach it. He lifts the tray high above his head; she climbs up his back like a mountain and takes a huge bite of the burger. He stares at the emptying tray with a stunned face.
-16-22s: One single fry is left on the tray. Both reach for it at the same time and freeze. Extreme close-ups of their narrowed eyes, like a western movie duel. A tumbleweed-like napkin rolls past.
-22-27s: The man sighs, smiles softly, and offers the last fry to her. She takes it, breaks it in half, and feeds one half to him. She leans her head on his giant arm. Warm, tender moment under the string lights.
-27-30s: While still leaning on him sweetly, she slowly pulls the straw of his drink toward her own mouth and sips. He looks directly at the camera with a flat, defeated expression.
+CHARACTER 2 - THE TINY WOMAN (identical in every shot)
+- Age and body: adult woman, 27 years old. Very petite and slim, about 150 cm, her head reaches only his elbow. Adult figure and adult face, not a child.
+- Face: heart-shaped adult face, defined cheekbones, sharp mischievous dark eyes with winged eyeliner, red lipstick, small gold hoop earrings.
+- Hair: an enormous high ponytail of dark hair, bigger than her head, tied with a red scrunchie. It bounces when she moves.
+- Clothes: fitted dark-green bomber jacket, black jeans, white sneakers, a small black crossbody bag.
+- Movement: fast, light and sneaky like a cat.
 
-Audio: playful sneaky pizzicato strings during the stealing, a dramatic western whistle for the duel, soft warm guitar for the tender moment, and a comedic slurp sound at the end. Cartoon sound effects, no voices.
+IMPORTANT: she is a small adult woman, not a child or teenager. Keep the extreme size difference between them in every shot.
+
+WORLD
+A small street food stall at night with warm string lights and steam rising from the grill. Next to it, a wooden bench under the lights. A quiet, generic city street in the background, softly out of focus.
+
+SHOTS
+SHOT 1 (0-3s) Medium shot at the stall counter. The big man points at two burgers. The tiny woman waves both hands and shakes her head: she is not hungry. He shrugs and picks up one tray with one burger and a pile of fries.
+SHOT 2 (3-6s) They sit side by side on the bench, the tray on his lap. He lifts the burger for his first bite. A small hand slides in from the side and takes one fry. He freezes with his mouth open.
+SHOT 3 (6-9s) Close-up of the tray: the small hand takes another fry, then a whole handful. Cut to him slowly turning his head. She chews with full cheeks, looking away and whistling innocently.
+SHOT 4 (9-13s) He moves the tray to his other side. She climbs over his shoulder like a cat to reach it. He lifts the tray high above his head with one arm.
+SHOT 5 (13-16s) She climbs up his back like a mountain, sits on his shoulders and takes a huge bite out of the burger. Close-up of his stunned face looking up at the nearly empty tray.
+SHOT 6 (16-22s) One single fry is left on the tray. Both reach for it at the same time and freeze. Extreme close-up of his narrowed eyes, extreme close-up of her narrowed eyes, like a western movie duel. A paper napkin rolls past in the wind like a tumbleweed.
+SHOT 7 (22-27s) He sighs, smiles softly and holds the last fry out to her. She takes it, breaks it in half and feeds one half to him. She rests her head against his giant arm. A warm, tender two-shot under the string lights.
+SHOT 8 (27-30s) Same two-shot. Still leaning on him sweetly, she slowly pulls the straw of his drink toward her mouth and sips loudly. He turns and looks straight into the camera with a flat, defeated face. Hold.
+
+AUDIO
+No voices. Sneaky playful plucked strings during the stealing, a dramatic western whistle during the duel, soft warm guitar in the tender moment, and a loud comedic slurp at the end. Cartoon sound effects throughout.
+
+RULES
+- Keep the hand-painted 2D illustrated look in every shot. Never switch to a 3D render look.
+- Both characters keep exactly the same face, hair, clothes and colors in every shot.
+- Both are adults. No children anywhere in the video.
+- No text or letters anywhere, including on the stall, the tray and the cup.
 ```
 
 ## পোস্ট করার সময়

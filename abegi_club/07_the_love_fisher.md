@@ -25,20 +25,53 @@
 ## Muse প্রম্পট (পুরোটা কপি করে দিন)
 
 ```
-Create a 30-second vertical (9:16) funny, mischievous and heartwarming animated short about a secret matchmaker. No dialogue, no narration, no on-screen text in any language. Told through fast visual gags, sound effects and music.
+FORMAT
+30-second vertical video, 9:16. One continuous silent story about a secret matchmaker: three fast funny tricks, then an emotional twist. No dialogue, no narration, no subtitles, no on-screen text, no logos, no watermarks.
 
-Art style: stylized 3D animation in a warm Pixar-like look, with soft rounded shapes, expressive faces and rich golden-hour lighting. Setting: a charming, generic small city with a park, a street cafe and a river pier. Warm palette, with red and yellow as the signature colors.
+VISUAL STYLE
+Hand-painted 2D animation that looks like a moving gouache illustration from a stylish animated feature film. Flat shapes with soft painted brush texture and simple painted shadows. Not a 3D render: no glossy plastic skin, no realistic detail. Character design language: bold, exaggerated silhouettes built from simple shapes, with each body shape exactly as described for that character below; simple faces with small, relaxed, half-closed eyes, a long simple nose, and thin lines for eyebrows and mouth. The characters look adult, stylish and cool, like fashion illustrations, never cute, chibi or baby-faced, and never with big round eyes. Backgrounds are soft, pale and slightly misty with simply painted shapes, so the characters stand out clearly. Warm golden-hour lighting. Warm colors, with red and yellow as the signature colors of the two main characters.
 
-Main character: a short, round, pear-shaped old man with a huge fluffy white beard shaped like a cloud, eyes that are just two happy curved lines, a bright red raincoat and oversized yellow rubber boots. He always carries a long bamboo fishing rod whose line ends in a small red heart-shaped float. He is sneaky, cheerful and proud of his tricks.
+CHARACTER 1 - THE OLD MAN, "THE LOVE FISHER" (identical in every shot)
+- Age and body: 70 years old. Short, round and pear-shaped, about 150 cm, with short legs and small hands.
+- Face: a huge fluffy white beard shaped like a cloud that covers his chin, cheeks and mouth. A round red nose. His eyes are just two happy curved lines. Bushy white eyebrows.
+- Head: a small red fisherman's hat with a narrow brim.
+- Clothes: a bright red raincoat buttoned up to the neck, and oversized yellow rubber boots.
+- Signature prop: a long bamboo fishing rod, about twice his height. The line ends in a small hook and a red heart-shaped float.
+- Movement: sneaky tiptoe steps and small proud victory gestures. He is cheerful and very pleased with his own tricks.
+- His silhouette must be recognizable at a glance: round body, cloud beard, long rod.
 
-0-3s: The old man sits on the edge of a rooftop and casts his fishing line down toward a busy street as if fishing for people. The red heart float swings above the crowd. He grins.
-3-9s: In a park, a shy young man and a shy young woman sit at opposite ends of a bench. Hidden in a bush, the old man hooks the young man's hat and drops it into the woman's lap. The young man slides over to get it, they look at each other, blush and laugh. The old man does a tiny victory fist in the bush.
-9-15s: Two strangers walk their dogs past each other on a path. The old man hooks the two leashes together. The dogs circle and wrap both owners up face to face, nose to nose. They laugh awkwardly. The old man tiptoes away.
-15-20s: At a street cafe, an angry couple sits back to back with two separate milkshakes. From above, the old man hooks one milkshake away and drinks it himself, then lowers a second straw into the remaining glass. The couple reluctantly share one milkshake, then start to smile.
-20-24s: Sunset. The old man sits alone at the end of a river pier with his fishing rod. Happy couples walk by behind him. His smile fades a little and he sighs.
-24-30s: Another fishing hook suddenly swings in and lifts the hat off his head. He turns around: at the other side of the pier sits a round old woman with a white hair bun, a yellow raincoat and red boots, holding her own fishing rod, wearing his hat and winking. Final shot: the two sit side by side on the pier, and their two red heart floats drift together on the golden water to form one heart.
+CHARACTER 2 - THE OLD WOMAN (only in shots 6 and 7)
+- Age and body: 68 years old. Short and round, the same shape as him, about 148 cm.
+- Face: round friendly face with rosy cheeks, small round glasses, a playful wink.
+- Hair: white hair in a round bun.
+- Clothes: the opposite colors to his: a bright yellow raincoat and red rubber boots.
+- Prop: her own bamboo fishing rod with a red heart-shaped float.
 
-Audio: playful sneaky jazz with plucked bass and light whistling during the tricks, a comedic "boing" for each hook, a soft lonely piano at sunset, then a warm joyful swell at the ending. Cartoon sound effects, no voices.
+SUPPORTING CHARACTERS (all adults in their twenties and thirties, with adult faces and adult bodies, never children or teenagers)
+- Couple A: a shy young man in a blue sweater and a brown flat cap; a shy young woman in a green dress.
+- Couple B: a man in a grey jacket walking a small white dog; a woman in an orange coat walking a brown dog.
+- Couple C: an angry man in a white shirt and an angry woman in a striped top, each with a tall glass of milkshake.
+
+WORLD
+A charming, generic small city at golden hour: a rooftop above a busy street, a park with a bench and bushes, a street cafe with small round tables, and a wooden pier on a calm river at sunset.
+
+SHOTS
+SHOT 1 (0-3s) ROOFTOP. The old man sits on the edge of a rooftop with his boots dangling and casts his fishing line down toward the busy street as if fishing for people. The red heart float swings above the crowd. He grins.
+SHOT 2 (3-6s) PARK. Couple A sit at opposite ends of a bench, too shy to look at each other. The old man hides in a bush behind them. His hook lifts the brown flat cap off the young man's head.
+SHOT 3 (6-9s) The cap drops into the young woman's lap. The young man slides along the bench to take it. They look at each other, blush and laugh. In the bush, the old man makes a tiny victory fist.
+SHOT 4 (9-15s) PARK PATH. Couple B walk their dogs past each other. From behind a tree, the old man hooks the two leashes together. The dogs run in circles and wrap both owners up face to face, nose to nose. They laugh awkwardly. The old man tiptoes away.
+SHOT 5 (15-20s) STREET CAFE. Couple C sit back to back with two separate milkshakes. From a balcony above, the old man hooks one milkshake and lifts it away, drinks it himself, then lowers a second straw into the remaining glass. The couple reluctantly lean in and drink from the same glass, then start to smile.
+SHOT 6 (20-25s) RIVER PIER, SUNSET. Wide shot. The old man sits alone at the end of the pier with his rod in the water. Happy couples walk past behind him. His shoulders drop and he sighs. Then another fishing hook swings in from the side and lifts the red hat off his head.
+SHOT 7 (25-30s) He turns around. Medium shot of the old woman sitting further along the pier with her own fishing rod, his red hat on her head, winking at him. Final wide shot from behind: the two sit side by side on the pier, and their two red heart floats drift together on the golden water until they touch and form one heart. Hold.
+
+AUDIO
+No voices. Playful sneaky jazz with plucked bass and light whistling during the tricks, a comedic "boing" each time the hook catches something, a soft lonely piano at sunset, then a warm joyful swell at the ending. Cartoon sound effects, water and soft city sounds.
+
+RULES
+- Keep the hand-painted 2D illustrated look in every shot. Never switch to a 3D render look.
+- The old man keeps exactly the same face, beard, red raincoat, yellow boots and fishing rod in every shot.
+- Every person in the video is an adult. No children anywhere.
+- No text or letters anywhere, including on shops, signs and cups.
 ```
 
 ## পোস্ট করার সময়
