@@ -1,0 +1,67 @@
+{
+ "voice": {
+  "sentenceGap": 1.0,
+  "lowShelfDb": 4,
+  "reverbWet": 0.35,
+  "gainDb": 0,
+  "sections": [
+   {
+    "id": "s7",
+    "file": "voice/takes/s7_the_husband.mp3",
+    "words": "voice/takes/s7_the_husband.words.json",
+    "gapBefore": 3.0,
+    "pauses": {
+     "18": 1.3,
+     "30": 0.7
+    }
+   }
+  ]
+ },
+ "beds": [
+  {
+   "file": "sound/music_dark_drone.mp3",
+   "from": {
+    "t": 0
+   },
+   "gainDb": -6,
+   "duckDb": -9,
+   "fadeIn": 1.2,
+   "fadeOut": 4
+  },
+  {
+   "file": "sound/fx/wind_house.mp3",
+   "from": {
+    "t": 0
+   },
+   "gainDb": -14,
+   "duckDb": -5,
+   "fadeIn": 3,
+   "fadeOut": 5
+  }
+ ],
+ "fx": [
+  {
+   "file": "sound/fx/jail_door.mp3",
+   "at": {
+    "sec": "s7",
+    "w": 3,
+    "edge": "end",
+    "plus": 0.1
+   },
+   "gainDb": -7,
+   "fadeOut": 1.2
+  },
+  {
+   "file": "sound/fx/boom.mp3",
+   "at": {
+    "sec": "s7",
+    "w": 64,
+    "edge": "end",
+    "plus": 0.5
+   },
+   "gainDb": 1
+  }
+ ],
+ "tail": 4.6,
+ "out": "sound/short_s3"
+}

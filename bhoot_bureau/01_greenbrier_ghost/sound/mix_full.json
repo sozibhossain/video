@@ -1,0 +1,509 @@
+{
+ "voice": {
+  "sentenceGap": 1.0,
+  "lowShelfDb": 4,
+  "reverbWet": 0.35,
+  "gainDb": 0,
+  "sections": [
+   {
+    "id": "s0",
+    "file": "voice/takes/s0_cold_open.mp3",
+    "words": "voice/takes/s0_cold_open.words.json",
+    "gapBefore": 3.5,
+    "pauses": {
+     "41": 1.6,
+     "43": 0.7
+    }
+   },
+   {
+    "id": "s1",
+    "file": "voice/takes/s1_the_marriage.mp3",
+    "words": "voice/takes/s1_the_marriage.words.json",
+    "gapBefore": 8.5,
+    "pauses": {},
+    "trimEnd": 31.1
+   },
+   {
+    "id": "s2",
+    "file": "voice/takes/s2_the_death.mp3",
+    "words": "voice/takes/s2_the_death.words.json",
+    "gapBefore": 2.6,
+    "pauses": {
+     "96": 0.9,
+     "72": 1.3
+    }
+   },
+   {
+    "id": "s3",
+    "file": "voice/takes/s3_the_wake.mp3",
+    "words": "voice/takes/s3_the_wake.words.json",
+    "gapBefore": 2.4,
+    "pauses": {
+     "35": 0.8
+    }
+   },
+   {
+    "id": "s4",
+    "file": "voice/takes/s4_the_ghost.mp3",
+    "words": "voice/takes/s4_the_ghost.words.json",
+    "gapBefore": 3.2,
+    "pauses": {
+     "29": 1.6,
+     "39": 1.1,
+     "42": 1.5,
+     "77": 1.4,
+     "81": 1.9,
+     "92": 0.9,
+     "96": 1.2
+    }
+   },
+   {
+    "id": "s5",
+    "file": "voice/takes/s5_the_prosecutor.mp3",
+    "words": "voice/takes/s5_the_prosecutor.words.json",
+    "gapBefore": 4.0,
+    "pauses": {
+     "49": 1.3
+    }
+   },
+   {
+    "id": "s6",
+    "file": "voice/takes/s6_the_autopsy.mp3",
+    "words": "voice/takes/s6_the_autopsy.words.json",
+    "gapBefore": 2.8,
+    "pauses": {
+     "17": 1.5,
+     "20": 0.9,
+     "36": 1.6
+    }
+   },
+   {
+    "id": "s7",
+    "file": "voice/takes/s7_the_husband.mp3",
+    "words": "voice/takes/s7_the_husband.words.json",
+    "gapBefore": 3.0,
+    "pauses": {
+     "18": 1.3,
+     "30": 0.7
+    }
+   },
+   {
+    "id": "s8",
+    "file": "voice/takes/s8_the_trial.mp3",
+    "words": "voice/takes/s8_the_trial.words.json",
+    "gapBefore": 2.8,
+    "pauses": {
+     "44": 1.0,
+     "45": 1.2,
+     "53": 1.3
+    }
+   },
+   {
+    "id": "s9",
+    "file": "voice/takes/s9_the_question.mp3",
+    "words": "voice/takes/s9_the_question.words.json",
+    "gapBefore": 3.4,
+    "pauses": {
+     "26": 1.4,
+     "46": 1.0,
+     "59": 1.8,
+     "62": 1.4,
+     "70": 1.2
+    }
+   }
+  ]
+ },
+ "beds": [
+  {
+   "file": "sound/music_dark_drone.mp3",
+   "from": {
+    "t": 0
+   },
+   "gainDb": -6,
+   "duckDb": -9,
+   "fadeIn": 2.5,
+   "fadeOut": 3.5,
+   "to": {
+    "sec": "s4",
+    "w": 24,
+    "edge": "start",
+    "plus": 1.5
+   }
+  },
+  {
+   "file": "sound/music_dark_drone.mp3",
+   "from": {
+    "sec": "s4",
+    "w": 24,
+    "edge": "start",
+    "plus": -1.5
+   },
+   "gainDb": -14,
+   "duckDb": -6,
+   "fadeIn": 3,
+   "fadeOut": 4,
+   "to": {
+    "sec": "s4",
+    "edge": "end",
+    "plus": 4.0
+   }
+  },
+  {
+   "file": "sound/music_dark_drone.mp3",
+   "from": {
+    "sec": "s4",
+    "edge": "end",
+    "plus": 1.0
+   },
+   "gainDb": -6,
+   "duckDb": -9,
+   "fadeIn": 3.5,
+   "fadeOut": 5
+  },
+  {
+   "file": "sound/music_ghost_presence.mp3",
+   "from": {
+    "sec": "s4",
+    "w": 24,
+    "edge": "start",
+    "plus": -1.0
+   },
+   "gainDb": -7,
+   "duckDb": -7,
+   "fadeIn": 3,
+   "fadeOut": 4.5,
+   "to": {
+    "sec": "s4",
+    "edge": "end",
+    "plus": 4.5
+   }
+  },
+  {
+   "file": "sound/music_ghost_presence.mp3",
+   "from": {
+    "sec": "s9",
+    "w": 71,
+    "edge": "start",
+    "plus": -0.5
+   },
+   "gainDb": -9,
+   "duckDb": -6,
+   "fadeIn": 2.5,
+   "fadeOut": 5
+  },
+  {
+   "file": "sound/fx/wind_house.mp3",
+   "from": {
+    "t": 0
+   },
+   "gainDb": -14,
+   "duckDb": -5,
+   "fadeIn": 3,
+   "fadeOut": 5
+  },
+  {
+   "file": "sound/fx/clock_tick.mp3",
+   "from": {
+    "sec": "s2",
+    "w": 6,
+    "edge": "start",
+    "plus": -0.6
+   },
+   "gainDb": -12,
+   "duckDb": -5,
+   "fadeIn": 1.5,
+   "fadeOut": 2.5,
+   "to": {
+    "sec": "s2",
+    "edge": "end",
+    "plus": 0.5
+   }
+  },
+  {
+   "file": "sound/fx/clock_tick.mp3",
+   "from": {
+    "sec": "s5",
+    "edge": "start",
+    "plus": -0.5
+   },
+   "gainDb": -12,
+   "duckDb": -5,
+   "fadeIn": 1.5,
+   "fadeOut": 1.5,
+   "to": {
+    "sec": "s5",
+    "w": 49,
+    "edge": "end",
+    "plus": 0.6
+   }
+  },
+  {
+   "file": "sound/fx/heartbeat.mp3",
+   "from": {
+    "sec": "s4",
+    "w": 58,
+    "edge": "start",
+    "plus": 0
+   },
+   "gainDb": -6,
+   "duckDb": -4,
+   "fadeIn": 2.5,
+   "fadeOut": 0.25,
+   "to": {
+    "sec": "s4",
+    "w": 81,
+    "edge": "end",
+    "plus": 0.3
+   }
+  },
+  {
+   "file": "sound/fx/heartbeat.mp3",
+   "from": {
+    "sec": "s6",
+    "w": 18,
+    "edge": "start",
+    "plus": -0.3
+   },
+   "gainDb": -7,
+   "duckDb": -4,
+   "fadeIn": 1.5,
+   "fadeOut": 1.2,
+   "to": {
+    "sec": "s6",
+    "w": 36,
+    "edge": "end",
+    "plus": 1.2
+   }
+  }
+ ],
+ "fx": [
+  {
+   "file": "sound/fx/courtroom_murmur.mp3",
+   "at": {
+    "t": 0.4
+   },
+   "gainDb": -8,
+   "fadeIn": 1.2,
+   "fadeOut": 3.5
+  },
+  {
+   "file": "sound/fx/ghost_whisper.mp3",
+   "at": {
+    "sec": "s0",
+    "w": 41,
+    "edge": "end",
+    "plus": 0.05
+   },
+   "gainDb": -7,
+   "fadeIn": 0.3,
+   "fadeOut": 1.5,
+   "pan": -0.35
+  },
+  {
+   "file": "sound/fx/boom.mp3",
+   "at": {
+    "sec": "s0",
+    "w": 47,
+    "edge": "end",
+    "plus": 0.45
+   },
+   "gainDb": 2
+  },
+  {
+   "file": "sound/fx/anvil.mp3",
+   "at": {
+    "sec": "s1",
+    "w": 16,
+    "edge": "start",
+    "plus": -0.4
+   },
+   "gainDb": -11,
+   "fadeIn": 0.2,
+   "fadeOut": 2.0,
+   "pan": 0.3
+  },
+  {
+   "file": "sound/fx/floor_creak.mp3",
+   "at": {
+    "sec": "s2",
+    "w": 72,
+    "edge": "end",
+    "plus": 0.15
+   },
+   "gainDb": -8,
+   "fadeOut": 1.0,
+   "pan": -0.3
+  },
+  {
+   "file": "sound/fx/bell_toll.mp3",
+   "at": {
+    "sec": "s2",
+    "w": 99,
+    "edge": "end",
+    "plus": 0.3
+   },
+   "gainDb": -5,
+   "fadeOut": 2.5
+  },
+  {
+   "file": "sound/fx/floor_creak.mp3",
+   "at": {
+    "sec": "s3",
+    "w": 9,
+    "edge": "start",
+    "plus": -0.2
+   },
+   "gainDb": -10,
+   "fadeOut": 1.0,
+   "pan": 0.3
+  },
+  {
+   "file": "sound/fx/boom.mp3",
+   "at": {
+    "sec": "s3",
+    "w": 44,
+    "edge": "end",
+    "plus": 0.35
+   },
+   "gainDb": -3
+  },
+  {
+   "file": "sound/fx/ghost_whisper.mp3",
+   "at": {
+    "sec": "s4",
+    "w": 29,
+    "edge": "end",
+    "plus": 0.1
+   },
+   "gainDb": -6,
+   "fadeIn": 0.3,
+   "fadeOut": 1.5,
+   "pan": 0.35
+  },
+  {
+   "file": "sound/fx/boom.mp3",
+   "at": {
+    "sec": "s4",
+    "w": 81,
+    "edge": "end",
+    "plus": 0.3
+   },
+   "gainDb": 2
+  },
+  {
+   "file": "sound/fx/ghost_whisper.mp3",
+   "at": {
+    "sec": "s4",
+    "w": 101,
+    "edge": "end",
+    "plus": 0.4
+   },
+   "gainDb": -5,
+   "fadeIn": 0.3,
+   "fadeOut": 2.0,
+   "pan": -0.3
+  },
+  {
+   "file": "sound/fx/shovel.mp3",
+   "at": {
+    "sec": "s5",
+    "w": 53,
+    "edge": "end",
+    "plus": 0.3
+   },
+   "gainDb": -6,
+   "fadeOut": 1.5
+  },
+  {
+   "file": "sound/fx/boom.mp3",
+   "at": {
+    "sec": "s6",
+    "w": 17,
+    "edge": "end",
+    "plus": 0.25
+   },
+   "gainDb": -3
+  },
+  {
+   "file": "sound/fx/jail_door.mp3",
+   "at": {
+    "sec": "s7",
+    "w": 3,
+    "edge": "end",
+    "plus": 0.1
+   },
+   "gainDb": -7,
+   "fadeOut": 1.2
+  },
+  {
+   "file": "sound/fx/courtroom_murmur.mp3",
+   "at": {
+    "sec": "s8",
+    "edge": "start",
+    "plus": -1.2
+   },
+   "gainDb": -9,
+   "fadeIn": 1.0,
+   "fadeOut": 3.0
+  },
+  {
+   "file": "sound/fx/gavel.mp3",
+   "at": {
+    "sec": "s8",
+    "w": 45,
+    "edge": "end",
+    "plus": 0.15
+   },
+   "gainDb": -6,
+   "fadeOut": 0.8
+  },
+  {
+   "file": "sound/fx/mob.mp3",
+   "at": {
+    "sec": "s8",
+    "w": 54,
+    "edge": "start",
+    "plus": -0.3
+   },
+   "gainDb": -10,
+   "fadeIn": 0.6,
+   "fadeOut": 2.5
+  },
+  {
+   "file": "sound/fx/bell_toll.mp3",
+   "at": {
+    "sec": "s8",
+    "w": 79,
+    "edge": "end",
+    "plus": 0.4
+   },
+   "gainDb": -6,
+   "fadeOut": 2.5
+  },
+  {
+   "file": "sound/fx/ghost_whisper.mp3",
+   "at": {
+    "sec": "s9",
+    "w": 78,
+    "edge": "end",
+    "plus": 0.5
+   },
+   "gainDb": -5,
+   "fadeIn": 0.3,
+   "fadeOut": 2.0,
+   "pan": 0.3
+  },
+  {
+   "file": "sound/fx/boom.mp3",
+   "at": {
+    "sec": "s9",
+    "w": 78,
+    "edge": "end",
+    "plus": 2.6
+   },
+   "gainDb": 1
+  }
+ ],
+ "tail": 9,
+ "out": "sound/full_mix"
+}

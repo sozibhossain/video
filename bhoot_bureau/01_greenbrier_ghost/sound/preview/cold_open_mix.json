@@ -1,0 +1,72 @@
+{
+  "voice": {
+    "sentenceGap": 1.0,
+    "lowShelfDb": 4,
+    "reverbWet": 0.35,
+    "gainDb": 0,
+    "sections": [
+      {
+        "id": "s0",
+        "file": "voice/takes/s0_cold_open.mp3",
+        "words": "voice/takes/s0_cold_open.words.json",
+        "gapBefore": 3.5,
+        "pauses": {
+          "41": 1.6,
+          "43": 0.7
+        }
+      }
+    ]
+  },
+  "beds": [
+    {
+      "file": "sound/music_dark_drone.mp3",
+      "gainDb": -6,
+      "duckDb": -9,
+      "fadeIn": 2.5,
+      "fadeOut": 4
+    },
+    {
+      "file": "sound/fx/wind_house.mp3",
+      "gainDb": -14,
+      "duckDb": -5,
+      "fadeIn": 3,
+      "fadeOut": 4
+    }
+  ],
+  "fx": [
+    {
+      "file": "sound/fx/courtroom_murmur.mp3",
+      "at": {
+        "t": 0.4
+      },
+      "gainDb": -8,
+      "fadeIn": 1.2,
+      "fadeOut": 3.5
+    },
+    {
+      "file": "sound/fx/ghost_whisper.mp3",
+      "at": {
+        "sec": "s0",
+        "w": 41,
+        "edge": "end",
+        "plus": 0.05
+      },
+      "gainDb": -7,
+      "fadeIn": 0.3,
+      "fadeOut": 1.5,
+      "pan": -0.35
+    },
+    {
+      "file": "sound/fx/boom.mp3",
+      "at": {
+        "sec": "s0",
+        "w": 47,
+        "edge": "end",
+        "plus": 0.45
+      },
+      "gainDb": 2
+    }
+  ],
+  "tail": 7,
+  "out": "sound/preview/cold_open_mix"
+}

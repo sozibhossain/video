@@ -1,0 +1,256 @@
+{
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "duration": 52.7,
+ "audio": "sound/short_s2.m4a",
+ "out": "shorts/s2_the_grave.mp4",
+ "shots": [
+  {
+   "image": "images/p18_prosecutor.jpg",
+   "from": 0.0,
+   "fit": "band",
+   "z0": 1.0,
+   "z1": 1.07,
+   "x0": 0.43,
+   "x1": 0.5700000000000001,
+   "y0": 0.5,
+   "y1": 0.5,
+   "to": 5.32
+  },
+  {
+   "image": "images/p18_prosecutor.jpg",
+   "from": 5.32,
+   "fit": "band",
+   "z0": 1.22,
+   "z1": 1.3603,
+   "x0": 0.27,
+   "x1": 0.27,
+   "y0": 0.36,
+   "y1": 0.36,
+   "to": 11.6
+  },
+  {
+   "image": "images/p18_prosecutor.jpg",
+   "from": 11.6,
+   "fit": "band",
+   "z0": 1.22,
+   "z1": 1.3603,
+   "x0": 0.72,
+   "x1": 0.72,
+   "y0": 0.34,
+   "y1": 0.34,
+   "to": 19.5
+  },
+  {
+   "image": "images/p19_grave_opened.jpg",
+   "from": 19.5,
+   "fit": "band",
+   "z0": 1.0,
+   "z1": 1.07,
+   "x0": 0.5700000000000001,
+   "x1": 0.43,
+   "y0": 0.5,
+   "y1": 0.5,
+   "tone": "cold",
+   "to": 21.52
+  },
+  {
+   "image": "images/p19_grave_opened.jpg",
+   "from": 21.52,
+   "fit": "band",
+   "z0": 1.22,
+   "z1": 1.3603,
+   "x0": 0.5,
+   "x1": 0.5,
+   "y0": 0.7,
+   "y1": 0.7,
+   "tone": "cold",
+   "dark": 0.05,
+   "to": 23.29
+  },
+  {
+   "image": "images/p20_schoolhouse.jpg",
+   "from": 23.29,
+   "fit": "band",
+   "z0": 1.0,
+   "z1": 1.07,
+   "x0": 0.675,
+   "x1": 0.5349999999999999,
+   "y0": 0.5,
+   "y1": 0.5,
+   "tone": "cold",
+   "to": 33.13
+  },
+  {
+   "image": "images/p21_doctors.jpg",
+   "from": 33.13,
+   "fit": "band",
+   "z0": 1.0,
+   "z1": 1.07,
+   "x0": 0.43,
+   "x1": 0.5700000000000001,
+   "y0": 0.5,
+   "y1": 0.5,
+   "to": 36.73
+  },
+  {
+   "image": "images/p21_doctors.jpg",
+   "from": 36.73,
+   "fit": "band",
+   "z0": 1.22,
+   "z1": 1.3603,
+   "x0": 0.33,
+   "x1": 0.33,
+   "y0": 0.62,
+   "y1": 0.62,
+   "dark": 0.24,
+   "to": 45.85
+  },
+  {
+   "image": "images/p02_mother_face.jpg",
+   "from": 45.85,
+   "fit": "band",
+   "z0": 1.22,
+   "z1": 1.3603,
+   "x0": 0.5,
+   "x1": 0.5,
+   "y0": 0.34,
+   "y1": 0.34,
+   "to": 49.0
+  },
+  {
+   "image": "black",
+   "from": 49.0,
+   "fog": 1.8,
+   "tone": "none",
+   "to": 52.7
+  }
+ ],
+ "texts": [
+  {
+   "style": "quote",
+   "text": "\u201cThe neck was broken,\nand the windpipe mashed.\nOn the throat were the marks of fingers.\u201d",
+   "from": 38.76,
+   "to": 46.15,
+   "sub": "AUTOPSY REPORT  \u00b7  FEBRUARY 22, 1897"
+  },
+  {
+   "style": "caption",
+   "text": "Mary Jane went to the county prosecutor,",
+   "from": 0.6,
+   "to": 3.2
+  },
+  {
+   "style": "caption",
+   "text": "John Alfred Preston.",
+   "from": 3.2,
+   "to": 5.02
+  },
+  {
+   "style": "caption",
+   "text": "She sat in his office for hours,",
+   "from": 5.54,
+   "to": 8.02
+  },
+  {
+   "style": "caption",
+   "text": "and she would not leave until",
+   "from": 8.14,
+   "to": 9.7
+  },
+  {
+   "style": "caption",
+   "text": "he agreed to look again.",
+   "from": 9.7,
+   "to": 11.3
+  },
+  {
+   "style": "caption",
+   "text": "Preston sent his deputies to ask questions,",
+   "from": 11.82,
+   "to": 14.56
+  },
+  {
+   "style": "caption",
+   "text": "and the doctor admitted it.",
+   "from": 14.6,
+   "to": 16.32
+  },
+  {
+   "style": "caption",
+   "text": "He had never fully examined the body.",
+   "from": 16.84,
+   "to": 19.2
+  },
+  {
+   "style": "caption",
+   "text": "That was enough.",
+   "from": 19.72,
+   "to": 20.92
+  },
+  {
+   "style": "caption",
+   "text": "The grave was opened.",
+   "from": 21.74,
+   "to": 23.24
+  },
+  {
+   "style": "caption",
+   "text": "February 22nd, 1897.",
+   "from": 24.77,
+   "to": 28.13
+  },
+  {
+   "style": "caption",
+   "text": "Inside a one-room schoolhouse,",
+   "from": 28.65,
+   "to": 30.85
+  },
+  {
+   "style": "caption",
+   "text": "the autopsy lasts three hours,",
+   "from": 30.87,
+   "to": 33.15
+  },
+  {
+   "style": "caption",
+   "text": "and then the doctors find it.",
+   "from": 33.35,
+   "to": 35.93
+  },
+  {
+   "style": "caption",
+   "text": "The report reads,",
+   "from": 36.95,
+   "to": 38.41
+  },
+  {
+   "style": "caption",
+   "text": "Exactly as her mother had said.",
+   "from": 46.07,
+   "to": 48.31
+  },
+  {
+   "style": "name",
+   "text": "John Alfred Preston",
+   "sub": "county prosecutor",
+   "from": 12.2,
+   "to": 19.2
+  },
+  {
+   "style": "date",
+   "text": "A true story",
+   "sub": "West Virginia, 1897",
+   "from": 0.3,
+   "to": 48.7
+  },
+  {
+   "style": "quote",
+   "text": "How did her mother know?",
+   "from": 49.5,
+   "to": 52.6,
+   "sub": "FULL STORY ON THE CHANNEL"
+  }
+ ]
+}

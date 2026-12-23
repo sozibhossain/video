@@ -1,0 +1,349 @@
+{
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "duration": 62.3,
+ "audio": "sound/short_s1.m4a",
+ "out": "shorts/s1_the_ghost.mp4",
+ "shots": [
+  {
+   "image": "images/courthouse_1974.jpg",
+   "from": 0.0,
+   "fit": "band",
+   "z0": 1.45,
+   "z1": 1.5515,
+   "x0": 0.335,
+   "x1": 0.195,
+   "y0": 0.36,
+   "y1": 0.36,
+   "dark": 0.05,
+   "to": 6.6
+  },
+  {
+   "image": "images/courthouse_1974.jpg",
+   "from": 6.6,
+   "fit": "band",
+   "z0": 1.75,
+   "z1": 1.95125,
+   "x0": 0.3,
+   "x1": 0.3,
+   "y0": 0.33,
+   "y1": 0.33,
+   "dark": 0.07,
+   "to": 10.28
+  },
+  {
+   "image": "images/Elva_Zona_Heaster.jpg",
+   "from": 10.28,
+   "fit": "frame",
+   "z0": 1.0,
+   "z1": 1.07,
+   "to": 12.52
+  },
+  {
+   "image": "images/Elva_Zona_Heaster.jpg",
+   "from": 12.52,
+   "fit": "band",
+   "z0": 1.22,
+   "z1": 1.3603,
+   "x0": 0.5,
+   "x1": 0.5,
+   "y0": 0.32,
+   "y1": 0.32,
+   "tone": "cold",
+   "dark": 0.06,
+   "to": 17.2
+  },
+  {
+   "image": "images/p03_grave_snow.jpg",
+   "from": 17.2,
+   "fit": "band",
+   "z0": 1.0,
+   "z1": 1.07,
+   "x0": 0.39999999999999997,
+   "x1": 0.25999999999999995,
+   "y0": 0.5,
+   "y1": 0.5,
+   "tone": "cold",
+   "dark": 0.3,
+   "to": 20.61
+  },
+  {
+   "image": "images/p15_dark_room.jpg",
+   "from": 20.61,
+   "fit": "band",
+   "z0": 1.0,
+   "z1": 1.07,
+   "x0": 0.43,
+   "x1": 0.5700000000000001,
+   "y0": 0.5,
+   "y1": 0.5,
+   "tone": "cold",
+   "dark": -0.12,
+   "fog": 0.6,
+   "to": 26.84
+  },
+  {
+   "image": "images/p15_dark_room.jpg",
+   "from": 26.84,
+   "fit": "band",
+   "z0": 1.22,
+   "z1": 1.3603,
+   "x0": 0.5,
+   "x1": 0.5,
+   "y0": 0.42,
+   "y1": 0.42,
+   "tone": "cold",
+   "dark": -0.14,
+   "fog": 0.6,
+   "to": 29.26
+  },
+  {
+   "image": "images/p16_ghost.jpg",
+   "from": 29.26,
+   "fit": "band",
+   "z0": 1.0,
+   "z1": 1.07,
+   "x0": 0.53,
+   "x1": 0.6699999999999999,
+   "y0": 0.5,
+   "y1": 0.5,
+   "tone": "cold",
+   "to": 33.18
+  },
+  {
+   "image": "images/p16_ghost.jpg",
+   "from": 33.18,
+   "fit": "band",
+   "z0": 1.22,
+   "z1": 1.3603,
+   "x0": 0.72,
+   "x1": 0.72,
+   "y0": 0.36,
+   "y1": 0.36,
+   "tone": "cold",
+   "to": 38.5
+  },
+  {
+   "image": "images/p16_ghost.jpg",
+   "from": 38.5,
+   "fit": "band",
+   "z0": 1.5,
+   "z1": 1.6724999999999999,
+   "x0": 0.72,
+   "x1": 0.72,
+   "y0": 0.26,
+   "y1": 0.26,
+   "tone": "cold",
+   "dark": 0.08,
+   "to": 48.68
+  },
+  {
+   "image": "images/p17_head_turned.jpg",
+   "from": 48.68,
+   "fit": "band",
+   "z0": 1.0,
+   "z1": 1.07,
+   "x0": 0.5700000000000001,
+   "x1": 0.43,
+   "y0": 0.5,
+   "y1": 0.5,
+   "tone": "cold",
+   "dark": -0.04,
+   "fog": 0.7,
+   "to": 58.8
+  },
+  {
+   "image": "black",
+   "from": 58.8,
+   "fog": 1.8,
+   "tone": "none",
+   "to": 62.3
+  }
+ ],
+ "texts": [
+  {
+   "style": "quote",
+   "text": "Four weeks...\n ",
+   "from": 17.35,
+   "to": 19.42
+  },
+  {
+   "style": "quote",
+   "text": "Four weeks...\nafter she was buried.",
+   "from": 18.82,
+   "to": 21.44
+  },
+  {
+   "style": "caption",
+   "text": "In the summer of 1897,",
+   "from": 0.46,
+   "to": 2.98
+  },
+  {
+   "style": "caption",
+   "text": "a mother took the witness stand",
+   "from": 3.04,
+   "to": 4.48
+  },
+  {
+   "style": "caption",
+   "text": "in a West Virginia courtroom.",
+   "from": 4.48,
+   "to": 6.3
+  },
+  {
+   "style": "caption",
+   "text": "She swore to tell the truth,",
+   "from": 6.82,
+   "to": 8.64
+  },
+  {
+   "style": "caption",
+   "text": "and she told the jury",
+   "from": 8.94,
+   "to": 10.5
+  },
+  {
+   "style": "caption",
+   "text": "who had killed her daughter.",
+   "from": 10.5,
+   "to": 12.22
+  },
+  {
+   "style": "caption",
+   "text": "She knew, she said,",
+   "from": 12.74,
+   "to": 14.36
+  },
+  {
+   "style": "caption",
+   "text": "because her daughter had told her,",
+   "from": 14.36,
+   "to": 16.3
+  },
+  {
+   "style": "caption",
+   "text": "And then, she said, Zona came.",
+   "from": 21.68,
+   "to": 25.94
+  },
+  {
+   "style": "caption",
+   "text": "First, a light in the dark room,",
+   "from": 27.06,
+   "to": 29.3
+  },
+  {
+   "style": "caption",
+   "text": "then a shape,",
+   "from": 29.48,
+   "to": 30.58
+  },
+  {
+   "style": "caption",
+   "text": "then the cold.",
+   "from": 31.2,
+   "to": 32.38
+  },
+  {
+   "style": "caption",
+   "text": "For four nights,",
+   "from": 33.4,
+   "to": 34.28
+  },
+  {
+   "style": "caption",
+   "text": "her daughter stood beside her bed,",
+   "from": 34.28,
+   "to": 36.26
+  },
+  {
+   "style": "caption",
+   "text": "and she told her mother everything,",
+   "from": 36.42,
+   "to": 38.56
+  },
+  {
+   "style": "caption",
+   "text": "that her husband was a cruel man,",
+   "from": 38.72,
+   "to": 40.86
+  },
+  {
+   "style": "caption",
+   "text": "that one evening,",
+   "from": 40.9,
+   "to": 41.9
+  },
+  {
+   "style": "caption",
+   "text": "in a rage,",
+   "from": 41.9,
+   "to": 43.0
+  },
+  {
+   "style": "caption",
+   "text": "he put his hands around her throat",
+   "from": 43.0,
+   "to": 45.08
+  },
+  {
+   "style": "caption",
+   "text": "and broke her neck.",
+   "from": 46.0,
+   "to": 47.48
+  },
+  {
+   "style": "caption",
+   "text": "And then, to show her,",
+   "from": 48.9,
+   "to": 50.74
+  },
+  {
+   "style": "caption",
+   "text": "the ghost turned her head",
+   "from": 50.74,
+   "to": 52.36
+  },
+  {
+   "style": "caption",
+   "text": "slowly",
+   "from": 52.5,
+   "to": 53.46
+  },
+  {
+   "style": "caption",
+   "text": "all the way around",
+   "from": 53.88,
+   "to": 55.3
+  },
+  {
+   "style": "caption",
+   "text": "until she was looking backward.",
+   "from": 56.02,
+   "to": 58.08
+  },
+  {
+   "style": "name",
+   "text": "Zona Heaster Shue",
+   "sub": "found dead on January 23, 1897",
+   "from": 11.18,
+   "to": 16.9
+  },
+  {
+   "style": "date",
+   "text": "A true story",
+   "sub": "West Virginia, 1897",
+   "from": 0.3,
+   "to": 58.5
+  },
+  {
+   "style": "quote",
+   "text": "They opened her grave.",
+   "from": 59.3,
+   "to": 62.2,
+   "sub": "FULL STORY ON THE CHANNEL"
+  }
+ ]
+}

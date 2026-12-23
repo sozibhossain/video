@@ -1,0 +1,253 @@
+{
+  "duration" : 30.31061224489796,
+  "sections" : {
+    "s0" : [
+      3.5,
+      23.31061224489796
+    ]
+  },
+  "words" : {
+    "s0" : [
+      {
+        "end" : 3.72,
+        "start" : 3.64,
+        "text" : "In"
+      },
+      {
+        "end" : 3.88,
+        "start" : 3.76,
+        "text" : "the"
+      },
+      {
+        "end" : 4.26,
+        "start" : 3.92,
+        "text" : "summer"
+      },
+      {
+        "end" : 4.46,
+        "start" : 4.32,
+        "text" : "of"
+      },
+      {
+        "end" : 5.68,
+        "start" : 4.5,
+        "text" : "1897,"
+      },
+      {
+        "end" : 6.279999999999999,
+        "start" : 6.220000000000001,
+        "text" : "a"
+      },
+      {
+        "end" : 6.58,
+        "start" : 6.38,
+        "text" : "mother"
+      },
+      {
+        "end" : 6.82,
+        "start" : 6.68,
+        "text" : "took"
+      },
+      {
+        "end" : 6.9399999999999995,
+        "start" : 6.859999999999999,
+        "text" : "the"
+      },
+      {
+        "end" : 7.26,
+        "start" : 7,
+        "text" : "witness"
+      },
+      {
+        "end" : 7.62,
+        "start" : 7.359999999999999,
+        "text" : "stand"
+      },
+      {
+        "end" : 7.72,
+        "start" : 7.66,
+        "text" : "in"
+      },
+      {
+        "end" : 7.82,
+        "start" : 7.76,
+        "text" : "a"
+      },
+      {
+        "end" : 8.02,
+        "start" : 7.86,
+        "text" : "West"
+      },
+      {
+        "end" : 8.440000000000001,
+        "start" : 8.08,
+        "text" : "Virginia"
+      },
+      {
+        "end" : 9,
+        "start" : 8.54,
+        "text" : "courtroom."
+      },
+      {
+        "end" : 10.14,
+        "start" : 10,
+        "text" : "She"
+      },
+      {
+        "end" : 10.52,
+        "start" : 10.26,
+        "text" : "swore"
+      },
+      {
+        "end" : 10.64,
+        "start" : 10.56,
+        "text" : "to"
+      },
+      {
+        "end" : 10.84,
+        "start" : 10.7,
+        "text" : "tell"
+      },
+      {
+        "end" : 10.96,
+        "start" : 10.86,
+        "text" : "the"
+      },
+      {
+        "end" : 11.34,
+        "start" : 11.02,
+        "text" : "truth,"
+      },
+      {
+        "end" : 12.200000000000001,
+        "start" : 12.120000000000001,
+        "text" : "and"
+      },
+      {
+        "end" : 12.4,
+        "start" : 12.26,
+        "text" : "she"
+      },
+      {
+        "end" : 12.68,
+        "start" : 12.46,
+        "text" : "told"
+      },
+      {
+        "end" : 12.8,
+        "start" : 12.72,
+        "text" : "the"
+      },
+      {
+        "end" : 13.24,
+        "start" : 12.88,
+        "text" : "jury"
+      },
+      {
+        "end" : 13.92,
+        "start" : 13.68,
+        "text" : "who"
+      },
+      {
+        "end" : 14.14,
+        "start" : 13.98,
+        "text" : "had"
+      },
+      {
+        "end" : 14.4,
+        "start" : 14.200000000000001,
+        "text" : "killed"
+      },
+      {
+        "end" : 14.540000000000001,
+        "start" : 14.42,
+        "text" : "her"
+      },
+      {
+        "end" : 14.92,
+        "start" : 14.6,
+        "text" : "daughter."
+      },
+      {
+        "end" : 16.1,
+        "start" : 15.92,
+        "text" : "She"
+      },
+      {
+        "end" : 16.42,
+        "start" : 16.14,
+        "text" : "knew,"
+      },
+      {
+        "end" : 16.78,
+        "start" : 16.64,
+        "text" : "she"
+      },
+      {
+        "end" : 17.08,
+        "start" : 16.84,
+        "text" : "said,"
+      },
+      {
+        "end" : 17.8,
+        "start" : 17.54,
+        "text" : "because"
+      },
+      {
+        "end" : 17.94,
+        "start" : 17.84,
+        "text" : "her"
+      },
+      {
+        "end" : 18.3,
+        "start" : 18.04,
+        "text" : "daughter"
+      },
+      {
+        "end" : 18.520000000000003,
+        "start" : 18.36,
+        "text" : "had"
+      },
+      {
+        "end" : 18.84,
+        "start" : 18.6,
+        "text" : "told"
+      },
+      {
+        "end" : 19,
+        "start" : 18.880000000000003,
+        "text" : "her,"
+      },
+      {
+        "end" : 20.82,
+        "start" : 20.6,
+        "text" : "four"
+      },
+      {
+        "end" : 21.320000000000004,
+        "start" : 20.92,
+        "text" : "weeks"
+      },
+      {
+        "end" : 22.240000000000002,
+        "start" : 22.020000000000003,
+        "text" : "after"
+      },
+      {
+        "end" : 22.42,
+        "start" : 22.3,
+        "text" : "she"
+      },
+      {
+        "end" : 22.64,
+        "start" : 22.48,
+        "text" : "was"
+      },
+      {
+        "end" : 23.14,
+        "start" : 22.700000000000003,
+        "text" : "buried."
+      }
+    ]
+  }
+}

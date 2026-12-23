@@ -1,0 +1,209 @@
+{
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "duration": 36.77,
+ "audio": "sound/short_s3.m4a",
+ "out": "shorts/s3_the_husband.mp4",
+ "shots": [
+  {
+   "image": "images/p22_jail.jpg",
+   "from": 0.0,
+   "fit": "band",
+   "z0": 1.0,
+   "z1": 1.0262,
+   "x0": 0.48000000000000004,
+   "x1": 0.4277,
+   "y0": 0.5,
+   "y1": 0.5,
+   "to": 2.75,
+   "dark": 0.34
+  },
+  {
+   "image": "images/p22_jail.jpg",
+   "from": 2.75,
+   "fit": "band",
+   "z0": 1.0262,
+   "z1": 1.07,
+   "x0": 0.4277,
+   "x1": 0.34,
+   "y0": 0.5,
+   "y1": 0.5,
+   "to": 7.36
+  },
+  {
+   "image": "images/p23_rings.jpg",
+   "from": 7.36,
+   "fit": "band",
+   "z0": 1.0,
+   "z1": 1.07,
+   "x0": 0.43,
+   "x1": 0.5700000000000001,
+   "y0": 0.5,
+   "y1": 0.5,
+   "to": 12.22
+  },
+  {
+   "image": "images/p23_rings.jpg",
+   "from": 12.22,
+   "fit": "band",
+   "z0": 1.22,
+   "z1": 1.3603,
+   "x0": 0.33,
+   "x1": 0.33,
+   "y0": 0.58,
+   "y1": 0.58,
+   "to": 16.46
+  },
+  {
+   "image": "images/p23_rings.jpg",
+   "from": 16.46,
+   "fit": "band",
+   "z0": 1.22,
+   "z1": 1.3603,
+   "x0": 0.52,
+   "x1": 0.52,
+   "y0": 0.58,
+   "y1": 0.58,
+   "to": 22.64
+  },
+  {
+   "image": "images/p22_jail.jpg",
+   "from": 22.64,
+   "fit": "band",
+   "z0": 1.22,
+   "z1": 1.3603,
+   "x0": 0.3,
+   "x1": 0.3,
+   "y0": 0.32,
+   "y1": 0.32,
+   "to": 29.22
+  },
+  {
+   "image": "images/p23_rings.jpg",
+   "from": 29.22,
+   "fit": "band",
+   "z0": 1.22,
+   "z1": 1.3603,
+   "x0": 0.7,
+   "x1": 0.7,
+   "y0": 0.55,
+   "y1": 0.55,
+   "dark": 0.05,
+   "to": 33.07
+  },
+  {
+   "image": "black",
+   "from": 33.07,
+   "fog": 1.8,
+   "tone": "none",
+   "to": 36.77
+  }
+ ],
+ "texts": [
+  {
+   "style": "caption",
+   "text": "Edward Shue is arrested,",
+   "from": 3.12,
+   "to": 5.22
+  },
+  {
+   "style": "caption",
+   "text": "and his past comes out.",
+   "from": 5.3,
+   "to": 7.06
+  },
+  {
+   "style": "caption",
+   "text": "Zona was not his first wife.",
+   "from": 7.58,
+   "to": 9.68
+  },
+  {
+   "style": "caption",
+   "text": "She was his third.",
+   "from": 10.2,
+   "to": 11.62
+  },
+  {
+   "style": "caption",
+   "text": "The first had divorced him,",
+   "from": 12.44,
+   "to": 14.06
+  },
+  {
+   "style": "caption",
+   "text": "accusing him of great cruelty.",
+   "from": 14.06,
+   "to": 16.16
+  },
+  {
+   "style": "caption",
+   "text": "The second",
+   "from": 16.68,
+   "to": 18.16
+  },
+  {
+   "style": "caption",
+   "text": "died mysteriously less than",
+   "from": 18.38,
+   "to": 20.84
+  },
+  {
+   "style": "caption",
+   "text": "a year after the wedding.",
+   "from": 20.84,
+   "to": 22.34
+  },
+  {
+   "style": "caption",
+   "text": "In jail, Shue is cheerful.",
+   "from": 22.86,
+   "to": 25.04
+  },
+  {
+   "style": "caption",
+   "text": "He tells reporters there is too",
+   "from": 25.56,
+   "to": 27.12
+  },
+  {
+   "style": "caption",
+   "text": "little evidence to convict him.",
+   "from": 27.12,
+   "to": 28.92
+  },
+  {
+   "style": "caption",
+   "text": "He says he still",
+   "from": 29.44,
+   "to": 30.42
+  },
+  {
+   "style": "caption",
+   "text": "plans to marry seven women.",
+   "from": 30.42,
+   "to": 32.36
+  },
+  {
+   "style": "date",
+   "text": "A true story",
+   "sub": "West Virginia, 1897",
+   "from": 0.3,
+   "to": 32.77
+  },
+  {
+   "style": "quote",
+   "text": "His wife was found dead in 1897.",
+   "from": 0.3,
+   "to": 2.75
+  },
+  {
+   "style": "quote",
+   "text": "Then a ghost testified against him.",
+   "from": 33.57,
+   "to": 36.67,
+   "sub": "FULL STORY ON THE CHANNEL"
+  }
+ ]
+}
