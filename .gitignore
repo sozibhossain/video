@@ -1,5 +1,6 @@
 .DS_Store
-.env
 
 # over GitHub's 100 MB file limit; rebuild with bhoot_bureau/studio/render
 bhoot_bureau/01_greenbrier_ghost/long/greenbrier_ghost.mp4
+config.bat
+node_modules

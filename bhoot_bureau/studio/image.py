@@ -5,6 +5,7 @@ usage: image.py "<prompt>" <out.jpg> [--model gemini-3.1-flash-lite-image] [--ra
 Starts the generation, waits for it, downloads the picture and saves it as JPEG.
 Reads ELEVENLABS_API_KEY from bhoot_bureau/.env. Never prints the key.
 """
+import utils.session
 import argparse, json, os, subprocess, sys, time, urllib.request, urllib.error
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
